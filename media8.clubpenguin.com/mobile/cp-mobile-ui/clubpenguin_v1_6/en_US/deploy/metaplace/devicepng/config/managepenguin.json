@@ -1,0 +1,4088 @@
+{
+  "sourceWidth": 1024,
+  "components": [
+    {
+      "originX": 0,
+      "originY": 0,
+      "height": 768,
+      "name": "membership_checkout",
+      "dynamic": {
+        "labels": [
+          {
+            "originX": 481,
+            "hint_scaleComponent": 0,
+            "originY": 116,
+            "name": "confirmpayment_text",
+            "hint_xOffset": 30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.confirmpayment_text",
+            "color": "#fecb4e",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 525,
+            "hint_scale_text": 0,
+            "height": 100
+          }
+        ]
+      },
+      "width": 1024,
+      "layout": {
+        "buttons": [
+          {
+            "originX": 971,
+            "originY": 12,
+            "name": "close_btn",
+            "hint_xOffset": -15,
+            "hint_yOffset": 5,
+            "imageDisabled": "global/close_btn_disabled.png",
+            "hint_scale": 1.5,
+            "hint_floatRight": 1,
+            "imageUp": "global/close_btn_up.png",
+            "width": 40,
+            "imageDown": "global/close_btn_down.png",
+            "height": 40
+          },
+          {
+            "originX": 8,
+            "originY": 15,
+            "name": "back_btn",
+            "hint_xOffset": 15,
+            "hint_yOffset": 10,
+            "imageDisabled": "global/back_btn_disabled.png",
+            "hint_scale": 1.5,
+            "imageDown": "global/back_btn_down.png",
+            "hint_floatLeft": 1,
+            "imageUp": "global/back_btn_up.png",
+            "width": 64,
+            "height": 34
+          },
+          {
+            "originX": 756,
+            "tAlignDisabled": "center",
+            "tAlignUp": "center",
+            "originY": 672,
+            "tAlignDown": "center",
+            "tSizeDisabled": 18,
+            "tColorDisabled": "#6a4e27",
+            "tColorDown": "#6a4e27",
+            "tSizeDown": 18,
+            "nineSliceRectBottom": 11,
+            "tColorUp": "#6a4e27",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.membership_checkout_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_disabled_text",
+            "tokenDown": "managepenguin.membership_checkout_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_down_text",
+            "name": "ylw_btn",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "tokenUp": "managepenguin.membership_checkout_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_up_text",
+            "imageDisabled": "global/ylw_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "nineSliceRectTop": 9.8,
+            "nineSliceRectLeft": 11.75,
+            "imageUp": "global/ylw_btn_up.png",
+            "width": 253,
+            "imageDown": "global/ylw_btn_down.png",
+            "nineSliceRectRight": 11.050000000000011,
+            "height": 49
+          },
+          {
+            "originX": 480,
+            "tAlignDisabled": "center",
+            "tAlignUp": "center",
+            "originY": 672,
+            "tAlignDown": "center",
+            "tSizeDisabled": 18,
+            "tColorDisabled": "#cccccc",
+            "tColorDown": "#35a5f0",
+            "tSizeDown": 18,
+            "nineSliceRectBottom": 10.75,
+            "tColorUp": "#35a5f0",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.activation_cancel_btn.__common_librarybuttonslib_white_btn.white_btn_disabled_text",
+            "tokenDown": "managepenguin.activation_cancel_btn.__common_librarybuttonslib_white_btn.white_btn_down_text",
+            "name": "white_btn",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "tokenUp": "managepenguin.activation_cancel_btn.__common_librarybuttonslib_white_btn.white_btn_up_text",
+            "imageDisabled": "global/white_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "nineSliceRectTop": 8.95,
+            "nineSliceRectLeft": 11.6,
+            "imageUp": "global/white_btn_up.png",
+            "width": 254,
+            "imageDown": "global/white_btn_down.png",
+            "nineSliceRectRight": 9.150000000000006,
+            "height": 49
+          },
+          {
+            "originX": 477,
+            "originY": 221,
+            "name": "terms_of_use_confirm_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "hint_xOffset": 35,
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 233,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 40
+          },
+          {
+            "originX": 477,
+            "originY": 268,
+            "name": "clubpenguin_rules_confirm_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "hint_xOffset": 35,
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 270,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 40
+          },
+          {
+            "originX": 479,
+            "originY": 429,
+            "name": "privacy_policy_confirm_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "hint_xOffset": 35,
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 270,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 40
+          }
+        ],
+        "labels": [
+          {
+            "originX": 168,
+            "hint_scaleComponent": 0,
+            "originY": 11,
+            "name": "confirmpenguin_title_text",
+            "hint_xOffset": 15,
+            "size": 24,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.confirmpenguin_title_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 547.95,
+            "hint_scale_text": 1.4,
+            "height": 50
+          },
+          {
+            "originX": 21,
+            "hint_scaleComponent": 0,
+            "originY": 550,
+            "name": "penguin_name_text",
+            "hint_xOffset": -30,
+            "size": 26,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.penguin_name_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 403.95,
+            "hint_scale_text": 1.4,
+            "height": 50
+          },
+          {
+            "originX": 765,
+            "size": 16,
+            "originY": 21,
+            "name": "noloc_membership_price_text",
+            "hint_xOffset": -30,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 1,
+            "token": "",
+            "color": "#0b4071",
+            "hint_scale": 0,
+            "width": 175.95,
+            "align": "center",
+            "height": 28.85
+          },
+          {
+            "originX": 481,
+            "hint_scaleComponent": 0,
+            "originY": 227.6,
+            "name": "terms_of_use_confirm_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.terms_of_use_confirm_text",
+            "color": "#fcbb47",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 327.5,
+            "hint_scale_text": 1.2,
+            "height": 26
+          },
+          {
+            "originX": 481,
+            "hint_scaleComponent": 0,
+            "originY": 274.6,
+            "name": "clubpenguin_rules_confirm_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.clubpenguin_rules_confirm_text",
+            "color": "#fcbb47",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 327.5,
+            "hint_scale_text": 1.2,
+            "height": 26
+          },
+          {
+            "originX": 483,
+            "hint_scaleComponent": 0,
+            "originY": 541,
+            "name": "accept_cp_offers_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.accept_cp_offers_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 525,
+            "hint_scale_text": 0,
+            "height": 62.6
+          },
+          {
+            "originX": 484,
+            "hint_scaleComponent": 0,
+            "originY": 604,
+            "name": "accept_disney_offers_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.accept_disney_offers_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 525,
+            "hint_scale_text": 0,
+            "height": 62.6
+          },
+          {
+            "originX": 481,
+            "hint_scaleComponent": 0,
+            "originY": 197,
+            "name": "click_tos_text",
+            "hint_xOffset": 30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.click_tos_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 525,
+            "hint_scale_text": 0,
+            "height": 23.2
+          },
+          {
+            "originX": 484,
+            "hint_scaleComponent": 0,
+            "originY": 355,
+            "name": "we_collect_tos_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.we_collect_tos_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 525,
+            "hint_scale_text": 0,
+            "height": 69
+          },
+          {
+            "originX": 483,
+            "hint_scaleComponent": 0,
+            "originY": 465,
+            "name": "accept_tos_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.accept_tos_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 525,
+            "hint_scale_text": 0,
+            "height": 70
+          },
+          {
+            "originX": 484.25,
+            "hint_scaleComponent": 0,
+            "originY": 322.6,
+            "name": "privacy_practices_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.privacy_practices_text",
+            "color": "#fcbb47",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 327.5,
+            "hint_scale_text": 1.2,
+            "height": 26
+          },
+          {
+            "originX": 483,
+            "hint_scaleComponent": 0,
+            "originY": 435.6,
+            "name": "privacy_policy_confirm_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.membership_checkout.privacy_policy_confirm_text",
+            "color": "#fcbb47",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 327.5,
+            "hint_scale_text": 1.1,
+            "height": 22.8
+          }
+        ],
+        "images": [
+          {
+            "originX": 98,
+            "width": 65,
+            "originY": 8,
+            "name": "lib_memberbadge_level1_icon",
+            "image": "global/lib_memberbadge_level1_icon.png",
+            "hint_xOffset": 15,
+            "height": 55,
+            "hint_floatLeft": 1
+          },
+          {
+            "originX": 720,
+            "width": 225,
+            "hint_floatRight": 1,
+            "originY": 12,
+            "name": "lib_membershipchoice_icon",
+            "image": "global/lib_membershipchoice_icon.png",
+            "hint_xOffset": -30,
+            "height": 45
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "lib_gen_bkg_header",
+            "image": "global/lib_gen_bkg_header.png",
+            "width": 1024,
+            "height": 73
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "blue_bg",
+            "image": "global/blue_bg.png",
+            "width": 1024,
+            "height": 768
+          }
+        ],
+        "frames": [
+          {
+            "originX": 20,
+            "width": 405,
+            "originY": 146,
+            "name": "avatar_frame",
+            "hint_xOffset": -30,
+            "height": 405
+          }
+        ]
+      },
+      "components": [
+        {
+          "originX": 444,
+          "originY": 549,
+          "name": "accept_cp_offers_checkbox",
+          "hint_scale": 1.1,
+          "width": 33,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        },
+        {
+          "originX": 445,
+          "originY": 621,
+          "name": "accept_disney_offers_checkbox",
+          "hint_scale": 1.1,
+          "width": 33,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        },
+        {
+          "originX": 444,
+          "width": 33,
+          "originY": 223,
+          "name": "terms_of_use_confirm_text_checkbox",
+          "hint_scale": 1.1,
+          "hint_xOffset": 25,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        },
+        {
+          "originX": 444,
+          "width": 33,
+          "originY": 319,
+          "name": "privacy_practices_confirm_text_checkbox",
+          "hint_scale": 1.1,
+          "hint_xOffset": 25,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        },
+        {
+          "originX": 444,
+          "width": 33,
+          "originY": 271,
+          "name": "clubpenguin_rules_confirm_text_checkbox",
+          "hint_scale": 1.1,
+          "hint_xOffset": 25,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "originX": 0,
+      "originY": 0,
+      "name": "new_membership_activated",
+      "width": 1024,
+      "layout": {
+        "buttons": [
+          {
+            "originX": 971,
+            "originY": 12,
+            "name": "close_btn",
+            "hint_xOffset": -15,
+            "hint_yOffset": 5,
+            "imageDisabled": "global/close_btn_disabled.png",
+            "hint_scale": 1.5,
+            "hint_floatRight": 1,
+            "imageUp": "global/close_btn_up.png",
+            "width": 40,
+            "imageDown": "global/close_btn_down.png",
+            "height": 40
+          },
+          {
+            "originX": 8,
+            "originY": 15,
+            "name": "mainmenu_btn",
+            "hint_xOffset": 15,
+            "hint_yOffset": 10,
+            "imageDisabled": "global/mainmenu_btn_disabled.png",
+            "hint_scale": 1.5,
+            "imageDown": "global/mainmenu_btn_down.png",
+            "hint_floatLeft": 1,
+            "imageUp": "global/mainmenu_btn_up.png",
+            "width": 64,
+            "height": 34
+          },
+          {
+            "originX": 355,
+            "tAlignDisabled": "center",
+            "tAlignUp": "center",
+            "originY": 643,
+            "tAlignDown": "center",
+            "tSizeDisabled": 18,
+            "tColorDisabled": "#6a4e27",
+            "tColorDown": "#6a4e27",
+            "tSizeDown": 18,
+            "nineSliceRectBottom": 11,
+            "tColorUp": "#6a4e27",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.new_playnow_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_disabled_text",
+            "tokenDown": "managepenguin.new_playnow_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_down_text",
+            "name": "ylw_btn",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "tokenUp": "managepenguin.new_playnow_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_up_text",
+            "imageDisabled": "global/ylw_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "nineSliceRectTop": 9.8,
+            "nineSliceRectLeft": 11.75,
+            "imageUp": "global/ylw_btn_up.png",
+            "width": 314,
+            "imageDown": "global/ylw_btn_down.png",
+            "nineSliceRectRight": 11.050000000000011,
+            "height": 49
+          }
+        ],
+        "labels": [
+          {
+            "originX": 188,
+            "hint_scaleComponent": 0,
+            "originY": 1,
+            "name": "menbershipactivated_title_text",
+            "hint_xOffset": 0,
+            "size": 24,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.new_membership_activated.menbershipactivated_title_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 700.95,
+            "hint_scale_text": 1.3,
+            "height": 42
+          },
+          {
+            "originX": 212,
+            "hint_scaleComponent": 0,
+            "originY": 496,
+            "name": "penguin_name_text",
+            "hint_xOffset": 0,
+            "size": 26,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.new_membership_activated.penguin_name_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 600.95,
+            "hint_scale_text": 1.4,
+            "height": 50
+          },
+          {
+            "originX": 188,
+            "hint_scaleComponent": 0,
+            "originY": 44,
+            "name": "readytoplay_text",
+            "hint_xOffset": 0,
+            "size": 17,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 0,
+            "token": "managepenguin.new_membership_activated.readytoplay_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 770.95,
+            "hint_scale_text": 1.25,
+            "height": 27.5
+          }
+        ],
+        "images": [
+          {
+            "originX": 118,
+            "originY": 8,
+            "name": "lib_memberbadge_level1_icon",
+            "image": "global/lib_memberbadge_level1_icon.png",
+            "width": 65,
+            "height": 55,
+            "hint_floatLeft": 1
+          },
+          {
+            "originX": 336,
+            "originY": 147,
+            "name": "new_penguin_excited",
+            "image": "managepenguin/new_penguin_excited.png",
+            "width": 350,
+            "height": 350
+          },
+          {
+            "originX": 29,
+            "originY": 566,
+            "name": "lib_divider_long",
+            "image": "global/lib_divider_long.png",
+            "width": 966,
+            "height": 53
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "lib_gen_bkg_header",
+            "image": "global/lib_gen_bkg_header.png",
+            "width": 1024,
+            "height": 73
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "blue_bg",
+            "image": "global/blue_bg.png",
+            "width": 1024,
+            "height": 768
+          }
+        ]
+      },
+      "height": 768
+    },
+    {
+      "originX": 0,
+      "originY": 102,
+      "height": 554,
+      "name": "privacy",
+      "width": 1024,
+      "layout": {
+        "frames": [
+          {
+            "originX": 21,
+            "width": 975,
+            "originY": 54,
+            "height": 500,
+            "name": "privacy_frame"
+          }
+        ],
+        "buttons": [
+          {
+            "originX": 981,
+            "width": 40,
+            "imageDown": "global/close_btn_down.png",
+            "originY": 0,
+            "name": "close_btn",
+            "hint_scale": 1.5,
+            "hint_xOffset": 20,
+            "height": 41,
+            "imageUp": "global/close_btn_up.png",
+            "imageDisabled": "global/close_btn_disabled.png"
+          }
+        ]
+      },
+      "components": [
+        {
+          "originX": 482,
+          "originY": 255,
+          "name": "privacy_loader",
+          "width": 74,
+          "layout": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "lib_arrow_lg",
+                "image": "global/lib_arrow_lg.png",
+                "width": 74,
+                "height": 65
+              }
+            ]
+          },
+          "height": 65
+        }
+      ]
+    },
+    {
+      "originX": 0,
+      "originY": 82,
+      "height": 554,
+      "name": "terms",
+      "width": 1024,
+      "layout": {
+        "frames": [
+          {
+            "originX": 21,
+            "width": 975,
+            "originY": 54,
+            "height": 500,
+            "name": "terms_frame"
+          }
+        ],
+        "buttons": [
+          {
+            "originX": 980,
+            "width": 40,
+            "imageDown": "global/close_btn_down.png",
+            "originY": 0,
+            "name": "close_btn",
+            "hint_scale": 1.5,
+            "hint_xOffset": 20,
+            "height": 41,
+            "imageUp": "global/close_btn_up.png",
+            "imageDisabled": "global/close_btn_disabled.png"
+          }
+        ]
+      },
+      "components": [
+        {
+          "originX": 482,
+          "originY": 201,
+          "name": "terms_loader",
+          "width": 75,
+          "layout": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "lib_arrow_lg",
+                "image": "global/lib_arrow_lg.png",
+                "width": 75,
+                "height": 66
+              }
+            ]
+          },
+          "height": 66
+        }
+      ]
+    },
+    {
+      "originX": 0,
+      "originY": 0,
+      "height": 768,
+      "name": "check_email_activation",
+      "dynamic": {
+        "images": [
+          {
+            "originX": 632,
+            "width": 382,
+            "hint_floatRight": 1,
+            "originY": 179,
+            "name": "create_unlimited_igloos_tall",
+            "image": "managepenguin/create_unlimited_igloos_tall.png",
+            "hint_xOffset": -30,
+            "height": 418
+          },
+          {
+            "originX": 630,
+            "width": 384,
+            "hint_floatRight": 1,
+            "originY": 129,
+            "name": "new_experiences_weekly_tall",
+            "image": "managepenguin/new_experiences_weekly_tall.png",
+            "hint_xOffset": -30,
+            "height": 436
+          },
+          {
+            "originX": 631,
+            "width": 376,
+            "hint_floatRight": 1,
+            "originY": 129,
+            "name": "personalize_your_penguin_tall",
+            "image": "managepenguin/personalize_your_penguin_tall.png",
+            "hint_xOffset": -30,
+            "height": 436
+          }
+        ]
+      },
+      "width": 1024,
+      "layout": {
+        "buttons": [
+          {
+            "originX": 8,
+            "originY": 15,
+            "name": "mainmenu_btn",
+            "hint_xOffset": 15,
+            "hint_yOffset": 10,
+            "imageDisabled": "global/mainmenu_btn_disabled.png",
+            "hint_scale": 1.5,
+            "imageDown": "global/mainmenu_btn_down.png",
+            "hint_floatLeft": 1,
+            "imageUp": "global/mainmenu_btn_up.png",
+            "width": 64,
+            "height": 34
+          },
+          {
+            "originX": 662,
+            "width": 334,
+            "tAlignUp": "center",
+            "originY": 670,
+            "tAlignDown": "center",
+            "hint_xOffset": -30,
+            "tColorDisabled": "#6a4e27",
+            "tColorDown": "#6a4e27",
+            "tSizeDown": 18,
+            "tSizeDisabled": 18,
+            "hint_floatRight": 1,
+            "nineSliceRectBottom": 11,
+            "tColorUp": "#6a4e27",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.about_membership_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_disabled_text",
+            "tokenDown": "managepenguin.about_membership_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_down_text",
+            "name": "ylw_btn",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "tokenUp": "managepenguin.about_membership_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_up_text",
+            "imageDisabled": "global/ylw_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "imageDown": "global/ylw_btn_down.png",
+            "nineSliceRectLeft": 11.75,
+            "imageUp": "global/ylw_btn_up.png",
+            "tAlignDisabled": "center",
+            "nineSliceRectTop": 9.8,
+            "nineSliceRectRight": 11.050000000000011,
+            "height": 49
+          },
+          {
+            "originX": 641,
+            "width": 46,
+            "hint_floatRight": 1,
+            "originY": 270,
+            "name": "checkemail_lt_arrow_btn",
+            "imageUp": "global/lt_arrow_btn_up.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/lt_arrow_btn_down.png",
+            "height": 45,
+            "imageDisabled": "global/lt_arrow_btn_disabled.png"
+          },
+          {
+            "originX": 965,
+            "width": 46,
+            "hint_floatRight": 1,
+            "originY": 270,
+            "name": "checkemail_rt_arrow_btn",
+            "imageUp": "global/rt_arrow_btn_up.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/rt_arrow_btn_down.png",
+            "height": 45,
+            "imageDisabled": "global/rt_arrow_btn_disabled.png"
+          }
+        ],
+        "labels": [
+          {
+            "originX": 93,
+            "hint_scaleComponent": 0,
+            "originY": 11,
+            "name": "activate_title_text",
+            "hint_xOffset": 40,
+            "size": 28,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.check_email_activation.activate_title_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 888.95,
+            "hint_scale_text": 1.3,
+            "height": 50
+          },
+          {
+            "originX": 44,
+            "hint_scaleComponent": 0,
+            "originY": 496.95,
+            "name": "penguin_name_text",
+            "hint_xOffset": 30,
+            "size": 24,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.check_email_activation.penguin_name_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 542.95,
+            "hint_scale_text": 1.4,
+            "height": 35.25
+          },
+          {
+            "originX": 74,
+            "hint_scaleComponent": 0,
+            "originY": 660,
+            "name": "spam_text",
+            "hint_xOffset": 30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.check_email_activation.spam_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 519.95,
+            "hint_scale_text": 1.3,
+            "height": 61.4
+          },
+          {
+            "originX": 43,
+            "hint_scaleComponent": 0,
+            "originY": 535,
+            "name": "approval_text",
+            "hint_xOffset": 30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.check_email_activation.approval_text",
+            "color": "#afdbf6",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 547.95,
+            "hint_scale_text": 1.3,
+            "height": 80.7
+          },
+          {
+            "originX": 341,
+            "hint_scaleComponent": 0,
+            "originY": 205,
+            "name": "parent_email_text",
+            "hint_xOffset": 45,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.check_email_activation.parent_email_text",
+            "color": "#35a5f0",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 264.1,
+            "hint_scale_text": 1.2,
+            "height": 57
+          },
+          {
+            "originX": 340,
+            "hint_scaleComponent": 0,
+            "originY": 128,
+            "name": "email_sent_text",
+            "hint_xOffset": 45,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 1,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.check_email_activation.email_sent_text",
+            "color": "#1654ad",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 264,
+            "hint_scale_text": 1.2,
+            "height": 76.55
+          },
+          {
+            "originX": 632,
+            "hint_scaleComponent": 0,
+            "originY": 460,
+            "name": "personalize1_text",
+            "hint_xOffset": -30,
+            "size": 18,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 1,
+            "token": "managepenguin.create_unlimited_igloos_tall.personalize1_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 382,
+            "hint_scale_text": 1.2,
+            "height": 47.15
+          },
+          {
+            "originX": 632,
+            "hint_scaleComponent": 0,
+            "originY": 509,
+            "name": "personalizedetails1_text",
+            "hint_xOffset": -30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 1,
+            "token": "managepenguin.create_unlimited_igloos_tall.personalizedetails1_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 382,
+            "hint_scale_text": 1.1,
+            "height": 87.95
+          },
+          {
+            "originX": 630,
+            "hint_scaleComponent": 0,
+            "originY": 431,
+            "name": "personalize3_text",
+            "hint_xOffset": -30,
+            "size": 18,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 1,
+            "token": "managepenguin.new_experiences_weekly_tall.personalize3_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 384,
+            "hint_scale_text": 1.2,
+            "height": 47.15
+          },
+          {
+            "originX": 630,
+            "hint_scaleComponent": 0,
+            "originY": 481,
+            "name": "personalizedetails3_text",
+            "hint_xOffset": -30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 1,
+            "token": "managepenguin.new_experiences_weekly_tall.personalizedetails3_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 382,
+            "hint_scale_text": 1.1,
+            "height": 83.35
+          },
+          {
+            "originX": 631,
+            "hint_scaleComponent": 0,
+            "originY": 431,
+            "name": "personalize4_text",
+            "hint_xOffset": -30,
+            "size": 18,
+            "hint_yOffset": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 1,
+            "token": "managepenguin.personalize_your_penguin_tall.personalize4_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 376,
+            "hint_scale_text": 1.2,
+            "height": 47.15
+          },
+          {
+            "originX": 631,
+            "hint_scaleComponent": 0,
+            "originY": 481,
+            "name": "personalizedetails4_text",
+            "hint_xOffset": -30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "font": "cpBurbankSmall",
+            "hint_floatRight": 1,
+            "token": "managepenguin.personalize_your_penguin_tall.personalizedetails4_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 375,
+            "hint_scale_text": 1.1,
+            "height": 83.35
+          }
+        ],
+        "images": [
+          {
+            "originX": 27,
+            "width": 37,
+            "originY": 667,
+            "name": "email_sent_lightbulb",
+            "image": "managepenguin/email_sent_lightbulb.png",
+            "hint_xOffset": 30,
+            "height": 44,
+            "hint_floatLeft": 1
+          },
+          {
+            "originX": 81,
+            "width": 527,
+            "originY": 119,
+            "name": "email_sent_graphic",
+            "image": "managepenguin/email_sent_graphic.png",
+            "hint_xOffset": 30,
+            "height": 350,
+            "hint_floatLeft": 1
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "activation_bg",
+            "image": "managepenguin/activation_bg.png",
+            "width": 1024,
+            "height": 768
+          }
+        ]
+      }
+    },
+    {
+      "originX": 0,
+      "originY": 0,
+      "height": 768,
+      "name": "saved_penguin_login",
+      "width": 1024,
+      "layout": {
+        "buttons": [
+          {
+            "originX": 8,
+            "originY": 15,
+            "name": "back_btn",
+            "hint_xOffset": 15,
+            "hint_yOffset": 10,
+            "imageDisabled": "global/back_btn_disabled.png",
+            "hint_scale": 1.5,
+            "imageDown": "global/back_btn_down.png",
+            "hint_floatLeft": 1,
+            "imageUp": "global/back_btn_up.png",
+            "width": 64,
+            "height": 34
+          },
+          {
+            "originX": 463,
+            "tAlignDisabled": "center",
+            "tAlignUp": "center",
+            "originY": 305,
+            "height": 50,
+            "tSizeDisabled": 18,
+            "tColorDisabled": "#cccccc",
+            "tColorDown": "#ffffff",
+            "tSizeDown": 18,
+            "nineSliceRectBottom": 11.9,
+            "tColorUp": "#ffffff",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.saved_loginpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+            "tokenDown": "managepenguin.saved_loginpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+            "hint_scale_text": 1.3,
+            "tokenUp": "managepenguin.saved_loginpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "name": "saved_loginpenguin_btn",
+            "imageDisabled": "global/blue_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "imageDown": "global/blue_btn_down.png",
+            "nineSliceRectLeft": 10.95,
+            "imageUp": "global/blue_btn_up.png",
+            "width": 303,
+            "nineSliceRectTop": 9.2,
+            "nineSliceRectRight": 11.5,
+            "tAlignDown": "center"
+          },
+          {
+            "originX": 463,
+            "originY": 204,
+            "name": "forgot_password_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 304,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 40
+          },
+          {
+            "originX": 304,
+            "originY": 707,
+            "name": "cp_rules_saved_penguin_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 419,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 40
+          }
+        ],
+        "labels": [
+          {
+            "originX": 130,
+            "hint_scaleComponent": 0,
+            "originY": 13,
+            "name": "create_title_text",
+            "hint_xOffset": 0,
+            "size": 28,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.saved_penguin_login.create_title_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 801.95,
+            "hint_scale_text": 1.4,
+            "height": 50
+          },
+          {
+            "originX": 505,
+            "hint_scaleComponent": 0,
+            "originY": 251,
+            "name": "savepassword_text",
+            "hint_xOffset": 10,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.saved_penguin_login.savepassword_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 421.95,
+            "hint_scale_text": 1.2,
+            "height": 35
+          },
+          {
+            "originX": 147,
+            "hint_scaleComponent": 0,
+            "originY": 323,
+            "name": "penguin_name_text",
+            "hint_xOffset": 0,
+            "size": 18,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.saved_penguin_login.penguin_name_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 242.95,
+            "hint_scale_text": 1.3,
+            "height": 25.15
+          },
+          {
+            "originX": 464,
+            "hint_scaleComponent": 0,
+            "originY": 111,
+            "name": "password_text",
+            "hint_xOffset": 0,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.saved_penguin_login.password_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 404.95,
+            "hint_scale_text": 1.4,
+            "height": 35
+          },
+          {
+            "originX": 404.05,
+            "hint_scaleComponent": 0,
+            "originY": 205.25,
+            "name": "forgot_password_btn_up_text",
+            "hint_xOffset": 0,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.saved_penguin_login.forgot_password_btn_up_text",
+            "color": "#fecb4e",
+            "align": "right",
+            "hint_scale": 0,
+            "width": 355.95,
+            "hint_scale_text": 1.3,
+            "height": 30
+          },
+          {
+            "originX": 187.5,
+            "hint_scaleComponent": 0,
+            "originY": 708.25,
+            "name": "cp_rules_switch_penguin_text",
+            "hint_xOffset": 0,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.saved_penguin_login.cp_rules_switch_penguin_text",
+            "color": "#fecb4e",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 653.05,
+            "hint_scale_text": 1.3,
+            "height": 27.5
+          }
+        ],
+        "images": [
+          {
+            "originX": 141,
+            "originY": 101,
+            "name": "avatar_bg_large",
+            "image": "managepenguin/avatar_bg_large.png",
+            "width": 258,
+            "height": 258
+          },
+          {
+            "originX": 29,
+            "originY": 666,
+            "name": "lib_divider_long",
+            "image": "global/lib_divider_long.png",
+            "width": 966,
+            "height": 53
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "lib_gen_bkg_header",
+            "image": "global/lib_gen_bkg_header.png",
+            "width": 1024,
+            "height": 73
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "blue_bg",
+            "image": "global/blue_bg.png",
+            "width": 1024,
+            "height": 768
+          }
+        ],
+        "frames": [
+          {
+            "originX": 143,
+            "width": 250,
+            "originY": 102,
+            "height": 250,
+            "name": "avatar_frame_large"
+          }
+        ]
+      },
+      "components": [
+        {
+          "originX": 686,
+          "originY": 106,
+          "name": "saved_password_error",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 319,
+                "originY": 54,
+                "name": "error_arrow_right",
+                "image": "global/error_arrow_right.png",
+                "width": 12,
+                "height": 25
+              },
+              {
+                "originX": 0,
+                "originY": 54,
+                "name": "error_arrow_left",
+                "image": "global/error_arrow_left.png",
+                "width": 13,
+                "height": 25
+              },
+              {
+                "originX": 154,
+                "originY": 0,
+                "name": "error_arrow_up",
+                "image": "global/error_arrow_up.png",
+                "width": 25,
+                "height": 13
+              },
+              {
+                "originX": 154,
+                "originY": 122,
+                "name": "error_arrow_down",
+                "image": "global/error_arrow_down.png",
+                "width": 25,
+                "height": 12
+              }
+            ]
+          },
+          "width": 331,
+          "layout": {
+            "labels": [
+              {
+                "originX": 16,
+                "hint_scaleComponent": 0,
+                "originY": 18,
+                "name": "error_text",
+                "hint_xOffset": 0,
+                "size": 14,
+                "hint_yOffset": 0,
+                "hint_floatLeft": 0,
+                "font": "cpBurbankSmallBold",
+                "hint_floatRight": 0,
+                "token": "managepenguin.saved_password_error.__common_librarytextlib_error_text.error_text",
+                "color": "#1654ad",
+                "align": "center",
+                "hint_scale": 0,
+                "width": 300,
+                "hint_scale_text": 1.2,
+                "height": 100
+              }
+            ],
+            "images": [
+              {
+                "originX": 11,
+                "width": 310,
+                "nineSliceRectTop": 16.85,
+                "originY": 12,
+                "nineSliceRectLeft": 18.9,
+                "name": "error_text_base",
+                "image": "global/error_text_base.png",
+                "nineSliceRectBottom": 17.5,
+                "nineSliceRectRight": 18.55000000000001,
+                "height": 110
+              }
+            ]
+          },
+          "height": 134
+        },
+        {
+          "originX": 464,
+          "originY": 252,
+          "name": "savedlogin_save_password_checkbox",
+          "hint_scale": 1.5,
+          "width": 33,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        },
+        {
+          "originX": 462,
+          "originY": 144,
+          "name": "saved_password_input",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 267,
+                "originY": 14,
+                "name": "lib_checkmark_blue",
+                "image": "global/lib_checkmark_blue.png",
+                "width": 26,
+                "height": 21
+              },
+              {
+                "originX": 270,
+                "originY": 15,
+                "name": "lib_crossmark_yellow",
+                "image": "global/lib_crossmark_yellow.png",
+                "width": 21,
+                "height": 21
+              },
+              {
+                "originX": 0,
+                "width": 304,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.8,
+                "name": "inputfield_up",
+                "image": "global/inputfield_up.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.5,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 304,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_down",
+                "image": "global/inputfield_down.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 304,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_selected",
+                "image": "global/inputfield_selected.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.25,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 304,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.25,
+                "name": "inputfield_error",
+                "image": "global/inputfield_error.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 304,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 11,
+                "name": "inputfield_disabled",
+                "image": "global/inputfield_disabled.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              }
+            ]
+          },
+          "width": 305,
+          "layout": {
+            "textFields": [
+              {
+                "originX": 8.550000000000011,
+                "alignSelected": "left",
+                "originY": 6,
+                "alignDisabled": "left",
+                "hint_xOffset": 0,
+                "hint_yOffset": 0,
+                "alignDown": "left",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_scaleComponent": 0,
+                "sizeDisabled": 18,
+                "hint_scale_text": 1.3,
+                "colorError": "#0052af",
+                "tokenDisabled": "managepenguin.saved_password_input.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                "colorSelected": "#0052af",
+                "tokenDown": "managepenguin.saved_password_input.__common_librarytextlib_inputfield.inputfield_text_down",
+                "alignUp": "left",
+                "tokenSelected": "managepenguin.saved_password_input.__common_librarytextlib_inputfield.inputfield_text_selected",
+                "sizeUp": 18,
+                "colorDisabled": "#cccccc",
+                "fontError": "cpBurbankSmallBold",
+                "sizeDown": 18,
+                "fontSelected": "cpBurbankSmallBold",
+                "colorDown": "#cccccc",
+                "fontDisabled": "cpBurbankSmallBold",
+                "name": "inputfield_text",
+                "fontDown": "cpBurbankSmallBold",
+                "colorUp": "#cccccc",
+                "sizeSelected": 18,
+                "fontUp": "cpBurbankSmallBold",
+                "tokenUp": "managepenguin.saved_password_input.__common_librarytextlib_inputfield.inputfield_text_up",
+                "width": 286.9,
+                "height": 38,
+                "sizeError": 18,
+                "alignError": "left",
+                "tokenError": "managepenguin.saved_password_input.__common_librarytextlib_inputfield.inputfield_text_error"
+              }
+            ]
+          },
+          "height": 49
+        }
+      ]
+    },
+    {
+      "originX": 0,
+      "originY": 0,
+      "height": 768,
+      "name": "switch_penguin",
+      "dynamic": {
+        "buttons": [
+          {
+            "originX": 414,
+            "imageDown": "managepenguin/addaccount_btn_down.png",
+            "originY": 148,
+            "name": "addaccount_btn",
+            "imageUp": "managepenguin/addaccount_btn_up.png",
+            "width": 184,
+            "height": 185,
+            "imageDisabled": "managepenguin/addaccount_btn_disabled.png"
+          }
+        ]
+      },
+      "width": 1024,
+      "layout": {
+        "buttons": [
+          {
+            "originX": 8,
+            "originY": 15,
+            "name": "back_btn",
+            "hint_xOffset": 15,
+            "hint_yOffset": 10,
+            "imageDisabled": "global/back_btn_disabled.png",
+            "hint_scale": 1.5,
+            "imageDown": "global/back_btn_down.png",
+            "hint_floatLeft": 1,
+            "imageUp": "global/back_btn_up.png",
+            "width": 64,
+            "height": 34
+          },
+          {
+            "originX": 304,
+            "originY": 707,
+            "name": "cp_rules_switch_penguin_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 419,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 40
+          }
+        ],
+        "scrollViews": [
+          {
+            "originX": 200,
+            "width": 610,
+            "originY": 150,
+            "height": 410,
+            "name": "avatar_selector_frame"
+          }
+        ],
+        "labels": [
+          {
+            "originX": 120,
+            "hint_scaleComponent": 0,
+            "originY": 11,
+            "name": "create_title_text",
+            "hint_xOffset": 0,
+            "size": 28,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.switch_penguin.create_title_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 830.95,
+            "hint_scale_text": 1.4,
+            "height": 50
+          },
+          {
+            "originX": 187.5,
+            "hint_scaleComponent": 0,
+            "originY": 708.25,
+            "name": "cp_rules_switch_penguin_text",
+            "hint_xOffset": 0,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.switch_penguin.cp_rules_switch_penguin_text",
+            "color": "#fecb4e",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 653.05,
+            "hint_scale_text": 1.3,
+            "height": 27.5
+          }
+        ],
+        "images": [
+          {
+            "originX": 29,
+            "originY": 666,
+            "name": "lib_divider_long",
+            "image": "global/lib_divider_long.png",
+            "width": 966,
+            "height": 53
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "lib_gen_bkg_header",
+            "image": "global/lib_gen_bkg_header.png",
+            "width": 1024,
+            "height": 73
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "blue_bg",
+            "image": "global/blue_bg.png",
+            "width": 1024,
+            "height": 768
+          }
+        ]
+      },
+      "components": [
+        {
+          "originX": 200,
+          "originY": 150,
+          "height": 185,
+          "name": "avatar_port01_btn",
+          "width": 184,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 120,
+                "imageDown": "managepenguin/delete_btn_down.png",
+                "originY": 2,
+                "name": "delete_btn",
+                "imageUp": "managepenguin/delete_btn_up.png",
+                "width": 60,
+                "height": 51
+              },
+              {
+                "originX": 0,
+                "imageDown": "managepenguin/avatar_port01_btn_down.png",
+                "originY": 0,
+                "name": "avatar_port01_btn",
+                "imageUp": "managepenguin/avatar_port01_btn_up.png",
+                "width": 184,
+                "height": 185,
+                "imageDisabled": "managepenguin/avatar_port01_btn_disabled.png"
+              }
+            ],
+            "labels": [
+              {
+                "originX": 2,
+                "width": 176.95,
+                "originY": 156,
+                "token": "managepenguin.avatar_port01_btn.penguin_name_text",
+                "color": "#ffffff",
+                "name": "penguin_name_text",
+                "font": "cpBurbankSmallBold",
+                "size": 16,
+                "align": "center",
+                "height": 22.8
+              }
+            ],
+            "frames": [
+              {
+                "originX": 0,
+                "width": 180,
+                "originY": 0,
+                "height": 180,
+                "name": "avatar_thumb_frame"
+              }
+            ]
+          },
+          "components": [
+            {
+              "originX": 0,
+              "originY": 0,
+              "name": "delete_penguin_prompt",
+              "width": 184,
+              "layout": {
+                "buttons": [
+                  {
+                    "originX": 122,
+                    "imageDown": "global/confirm_btn_down.png",
+                    "originY": 122,
+                    "name": "confirm_btn",
+                    "hint_scale": 1.25,
+                    "width": 45,
+                    "height": 46,
+                    "imageUp": "global/confirm_btn_up.png",
+                    "imageDisabled": "global/confirm_btn_disabled.png"
+                  },
+                  {
+                    "originX": 15,
+                    "imageDown": "global/cancel_btn_down.png",
+                    "originY": 122,
+                    "name": "cancel_btn",
+                    "hint_scale": 1.25,
+                    "width": 45,
+                    "height": 46,
+                    "imageUp": "global/cancel_btn_up.png",
+                    "imageDisabled": "global/cancel_btn_disabled.png"
+                  }
+                ],
+                "labels": [
+                  {
+                    "originX": 2,
+                    "hint_scaleComponent": 0,
+                    "originY": 79,
+                    "name": "penguin_name_text",
+                    "hint_xOffset": 0,
+                    "size": 16,
+                    "hint_yOffset": 0,
+                    "hint_floatLeft": 0,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatRight": 0,
+                    "token": "managepenguin.delete_penguin_prompt.penguin_name_text",
+                    "color": "#ffffff",
+                    "align": "center",
+                    "hint_scale": 0,
+                    "width": 180,
+                    "hint_scale_text": 0,
+                    "height": 22.8
+                  },
+                  {
+                    "originX": 2,
+                    "hint_scaleComponent": 0,
+                    "originY": 9,
+                    "name": "remove_text",
+                    "hint_xOffset": 0,
+                    "size": 14,
+                    "hint_yOffset": 0,
+                    "hint_floatLeft": 0,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatRight": 0,
+                    "token": "managepenguin.delete_penguin_prompt.remove_text",
+                    "color": "#ffffff",
+                    "align": "center",
+                    "hint_scale": 0,
+                    "width": 176,
+                    "hint_scale_text": 0,
+                    "height": 52.85
+                  }
+                ],
+                "images": [
+                  {
+                    "originX": 0,
+                    "originY": 0,
+                    "name": "delete_penguin_base",
+                    "image": "managepenguin/delete_penguin_base.png",
+                    "width": 184,
+                    "height": 185
+                  }
+                ]
+              },
+              "height": 185
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "originX": 0,
+      "originY": 0,
+      "height": 768,
+      "name": "createpenguin",
+      "width": 1024,
+      "layout": {
+        "buttons": [
+          {
+            "originX": 8,
+            "originY": 15,
+            "name": "back_btn",
+            "hint_xOffset": 15,
+            "hint_yOffset": 10,
+            "imageDisabled": "global/back_btn_disabled.png",
+            "hint_scale": 1.5,
+            "imageDown": "global/back_btn_down.png",
+            "hint_floatLeft": 1,
+            "imageUp": "global/back_btn_up.png",
+            "width": 64,
+            "height": 34
+          },
+          {
+            "originX": 58,
+            "originY": 522,
+            "name": "dark_blue_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#182c67",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 58,
+            "originY": 592,
+            "name": "orange_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#f66b00",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 58,
+            "originY": 662,
+            "name": "dark_green_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#076900",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 138,
+            "originY": 522,
+            "name": "green_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#0f9e00",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 138,
+            "originY": 592,
+            "name": "yellow_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#f7d300",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 138,
+            "originY": 662,
+            "name": "turqouise_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#3b93cd",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 218,
+            "originY": 522,
+            "name": "pink_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#f9239a",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 218,
+            "originY": 592,
+            "name": "purple_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#69009b",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 218,
+            "originY": 662,
+            "name": "lime_green_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#88ef00",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 298,
+            "originY": 522,
+            "name": "black_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#333333",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 298,
+            "originY": 592,
+            "name": "brown_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#946a00",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 298,
+            "originY": 662,
+            "name": "dark_turquoise_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#2da897",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 378,
+            "originY": 522,
+            "name": "red_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#c50e00",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 378,
+            "originY": 592,
+            "name": "light_pink_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#f76864",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 378,
+            "originY": 662,
+            "name": "white_btn",
+            "imageMask": "global/choose_color_btn_mask.png",
+            "imageSelected": "global/choose_color_btn_selected.png",
+            "tintColor": "#f0f0d9",
+            "imageDisabled": "global/choose_color_btn_disabled.png",
+            "hint_xOffset": -30,
+            "imageDown": "global/choose_color_btn_down.png",
+            "imageUp": "global/choose_color_btn_up.png",
+            "width": 52,
+            "height": 52
+          },
+          {
+            "originX": 554,
+            "originY": 559,
+            "name": "terms_of_use_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "hint_xOffset": 35,
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 234,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 41
+          },
+          {
+            "originX": 554,
+            "originY": 600,
+            "name": "clubpenguin_rules_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "hint_xOffset": 35,
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 234,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 41
+          },
+          {
+            "originX": 554,
+            "originY": 643,
+            "name": "privacy_policy_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "hint_xOffset": 35,
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 234,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 41
+          },
+          {
+            "originX": 535,
+            "tAlignDisabled": "center",
+            "tAlignUp": "center",
+            "originY": 703,
+            "height": 50,
+            "tSizeDisabled": 18,
+            "tColorDisabled": "#cccccc",
+            "tColorDown": "#ffffff",
+            "tSizeDown": 18,
+            "hint_xOffset": 30,
+            "nineSliceRectBottom": 11.9,
+            "tColorUp": "#ffffff",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.createpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+            "tokenDown": "managepenguin.createpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+            "hint_scale_text": 1.3,
+            "tokenUp": "managepenguin.createpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "name": "createpenguin_btn",
+            "imageDisabled": "global/blue_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "imageDown": "global/blue_btn_down.png",
+            "nineSliceRectLeft": 10.95,
+            "imageUp": "global/blue_btn_up.png",
+            "width": 398,
+            "nineSliceRectTop": 9.2,
+            "nineSliceRectRight": 11.5,
+            "tAlignDown": "center"
+          }
+        ],
+        "labels": [
+          {
+            "originX": 81,
+            "hint_scaleComponent": 0,
+            "originY": 12,
+            "name": "create_title_text",
+            "hint_xOffset": 0,
+            "size": 28,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.create_title_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 916.95,
+            "hint_scale_text": 1.4,
+            "height": 50
+          },
+          {
+            "originX": 558.25,
+            "hint_scaleComponent": 0,
+            "originY": 564.6,
+            "name": "terms_of_use_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.terms_of_use_text",
+            "color": "#fcbb47",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 327.5,
+            "hint_scale_text": 1.1,
+            "height": 26
+          },
+          {
+            "originX": 558.25,
+            "hint_scaleComponent": 0,
+            "originY": 605.6,
+            "name": "clubpenguin_rules_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.clubpenguin_rules_text",
+            "color": "#fcbb47",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 327.5,
+            "hint_scale_text": 1.1,
+            "height": 26
+          },
+          {
+            "originX": 558.25,
+            "hint_scaleComponent": 0,
+            "originY": 648.6,
+            "name": "privacy_policy_btn_up_text",
+            "hint_xOffset": 35,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.privacy_policy_btn_up_text",
+            "color": "#fcbb47",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 327.5,
+            "hint_scale_text": 1.1,
+            "height": 26
+          },
+          {
+            "originX": 524,
+            "hint_scaleComponent": 0,
+            "originY": 98,
+            "name": "namepenguin_text",
+            "hint_xOffset": 30,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.namepenguin_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 481.95,
+            "hint_scale_text": 1.4,
+            "height": 35
+          },
+          {
+            "originX": 524,
+            "hint_scaleComponent": 0,
+            "originY": 531.65,
+            "name": "i_agree_text",
+            "hint_xOffset": 30,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.i_agree_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 457,
+            "hint_scale_text": 1.1,
+            "height": 22.8
+          },
+          {
+            "originX": 524,
+            "hint_scaleComponent": 0,
+            "originY": 207,
+            "name": "make_password_text",
+            "hint_xOffset": 30,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.make_password_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 479.95,
+            "hint_scale_text": 1.4,
+            "height": 35
+          },
+          {
+            "originX": 524,
+            "hint_scaleComponent": 0,
+            "originY": 433,
+            "name": "parent_email_text",
+            "hint_xOffset": 30,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.parent_email_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 471.95,
+            "hint_scale_text": 1.4,
+            "height": 35
+          },
+          {
+            "originX": 566,
+            "hint_scaleComponent": 0,
+            "originY": 386,
+            "name": "show_pw_text",
+            "hint_xOffset": 35,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.show_pw_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 433.95,
+            "hint_scale_text": 1.2,
+            "height": 35
+          },
+          {
+            "originX": 80,
+            "hint_scaleComponent": 0,
+            "originY": 474,
+            "name": "choosecolor_text",
+            "hint_xOffset": -30,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.createpenguin.choosecolor_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 329.95,
+            "hint_scale_text": 1.4,
+            "height": 35
+          }
+        ],
+        "images": [
+          {
+            "originX": 162,
+            "originY": 125,
+            "name": "penguin_active_outline",
+            "image": "managepenguin/penguin_active_outline.png",
+            "width": 180,
+            "height": 272
+          },
+          {
+            "originX": 164,
+            "originY": 126,
+            "name": "penguin_active_tint",
+            "image": "managepenguin/penguin_active_tint.png",
+            "width": 176,
+            "height": 220
+          },
+          {
+            "originX": 77,
+            "originY": 81,
+            "name": "penguin_active_bg",
+            "image": "managepenguin/penguin_active_bg.png",
+            "width": 351,
+            "height": 359
+          },
+          {
+            "originX": 19,
+            "width": 50,
+            "originY": 464,
+            "name": "bubble_1",
+            "image": "managepenguin/bubble_1.png",
+            "hint_xOffset": -30,
+            "height": 52
+          },
+          {
+            "originX": 449,
+            "width": 50,
+            "originY": 94,
+            "name": "bubble_2",
+            "image": "managepenguin/bubble_2.png",
+            "hint_xOffset": 30,
+            "height": 52
+          },
+          {
+            "originX": 449,
+            "width": 50,
+            "originY": 197,
+            "name": "bubble_3",
+            "image": "managepenguin/bubble_3.png",
+            "hint_xOffset": 30,
+            "height": 52
+          },
+          {
+            "originX": 449,
+            "width": 50,
+            "originY": 423,
+            "name": "bubble_4",
+            "image": "managepenguin/bubble_4.png",
+            "hint_xOffset": 30,
+            "height": 52
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "lib_gen_bkg_header",
+            "image": "global/lib_gen_bkg_header.png",
+            "width": 1024,
+            "height": 73
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "blue_bg",
+            "image": "global/blue_bg.png",
+            "width": 1024,
+            "height": 768
+          }
+        ]
+      },
+      "components": [
+        {
+          "originX": 297,
+          "originY": 156,
+          "name": "create_password_error",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 319,
+                "originY": 54,
+                "name": "error_arrow_right",
+                "image": "global/error_arrow_right.png",
+                "width": 12,
+                "height": 25
+              },
+              {
+                "originX": 0,
+                "originY": 54,
+                "name": "error_arrow_left",
+                "image": "global/error_arrow_left.png",
+                "width": 13,
+                "height": 25
+              },
+              {
+                "originX": 154,
+                "originY": 0,
+                "name": "error_arrow_up",
+                "image": "global/error_arrow_up.png",
+                "width": 25,
+                "height": 13
+              },
+              {
+                "originX": 154,
+                "originY": 122,
+                "name": "error_arrow_down",
+                "image": "global/error_arrow_down.png",
+                "width": 25,
+                "height": 12
+              }
+            ]
+          },
+          "width": 332,
+          "layout": {
+            "labels": [
+              {
+                "originX": 16,
+                "hint_scaleComponent": 0,
+                "originY": 18,
+                "name": "error_text",
+                "hint_xOffset": 0,
+                "size": 14,
+                "hint_yOffset": 0,
+                "hint_floatLeft": 0,
+                "font": "cpBurbankSmallBold",
+                "hint_floatRight": 0,
+                "token": "managepenguin.create_password_error.__common_librarytextlib_error_text.error_text",
+                "color": "#1654ad",
+                "align": "center",
+                "hint_scale": 0,
+                "width": 300,
+                "hint_scale_text": 1.2,
+                "height": 100
+              }
+            ],
+            "images": [
+              {
+                "originX": 11,
+                "width": 310,
+                "nineSliceRectTop": 16.85,
+                "originY": 12,
+                "nineSliceRectLeft": 18.9,
+                "name": "error_text_base",
+                "image": "global/error_text_base.png",
+                "nineSliceRectBottom": 17.5,
+                "nineSliceRectRight": 18.55000000000001,
+                "height": 110
+              }
+            ]
+          },
+          "height": 135
+        },
+        {
+          "originX": 520,
+          "width": 483,
+          "originY": 136,
+          "name": "create_namepenguin_input",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 440,
+                "originY": 14,
+                "name": "lib_checkmark_blue",
+                "image": "global/lib_checkmark_blue.png",
+                "width": 26,
+                "height": 21
+              },
+              {
+                "originX": 443,
+                "originY": 15,
+                "name": "lib_crossmark_yellow",
+                "image": "global/lib_crossmark_yellow.png",
+                "width": 21,
+                "height": 21
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.8,
+                "name": "inputfield_up",
+                "image": "global/inputfield_up.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.5,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_down",
+                "image": "global/inputfield_down.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_selected",
+                "image": "global/inputfield_selected.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.25,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.25,
+                "name": "inputfield_error",
+                "image": "global/inputfield_error.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 11,
+                "name": "inputfield_disabled",
+                "image": "global/inputfield_disabled.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              }
+            ]
+          },
+          "hint_xOffset": 30,
+          "layout": {
+            "textFields": [
+              {
+                "originX": 14.299999999999956,
+                "alignSelected": "left",
+                "originY": 6,
+                "alignDisabled": "left",
+                "hint_xOffset": 0,
+                "hint_yOffset": 0,
+                "alignDown": "left",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_scaleComponent": 0,
+                "sizeDisabled": 18,
+                "hint_scale_text": 1.3,
+                "colorError": "#0052af",
+                "tokenDisabled": "managepenguin.create_namepenguin_input.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                "colorSelected": "#0052af",
+                "tokenDown": "managepenguin.create_namepenguin_input.__common_librarytextlib_inputfield.inputfield_text_down",
+                "alignUp": "left",
+                "tokenSelected": "managepenguin.create_namepenguin_input.__common_librarytextlib_inputfield.inputfield_text_selected",
+                "sizeUp": 18,
+                "colorDisabled": "#cccccc",
+                "fontError": "cpBurbankSmallBold",
+                "sizeDown": 18,
+                "fontSelected": "cpBurbankSmallBold",
+                "colorDown": "#cccccc",
+                "fontDisabled": "cpBurbankSmallBold",
+                "name": "inputfield_text",
+                "fontDown": "cpBurbankSmallBold",
+                "colorUp": "#cccccc",
+                "sizeSelected": 18,
+                "fontUp": "cpBurbankSmallBold",
+                "tokenUp": "managepenguin.create_namepenguin_input.__common_librarytextlib_inputfield.inputfield_text_up",
+                "width": 454.25,
+                "height": 38,
+                "sizeError": 18,
+                "alignError": "left",
+                "tokenError": "managepenguin.create_namepenguin_input.__common_librarytextlib_inputfield.inputfield_text_error"
+              }
+            ]
+          },
+          "height": 49
+        },
+        {
+          "originX": 520,
+          "width": 483,
+          "originY": 244,
+          "name": "create_password_input",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 440,
+                "originY": 14,
+                "name": "lib_checkmark_blue",
+                "image": "global/lib_checkmark_blue.png",
+                "width": 26,
+                "height": 21
+              },
+              {
+                "originX": 443,
+                "originY": 15,
+                "name": "lib_crossmark_yellow",
+                "image": "global/lib_crossmark_yellow.png",
+                "width": 21,
+                "height": 21
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.8,
+                "name": "inputfield_up",
+                "image": "global/inputfield_up.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.5,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_down",
+                "image": "global/inputfield_down.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_selected",
+                "image": "global/inputfield_selected.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.25,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.25,
+                "name": "inputfield_error",
+                "image": "global/inputfield_error.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 11,
+                "name": "inputfield_disabled",
+                "image": "global/inputfield_disabled.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              }
+            ]
+          },
+          "hint_xOffset": 30,
+          "layout": {
+            "textFields": [
+              {
+                "originX": 14.299999999999956,
+                "alignSelected": "left",
+                "originY": 6,
+                "alignDisabled": "left",
+                "hint_xOffset": 0,
+                "hint_yOffset": 0,
+                "alignDown": "left",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_scaleComponent": 0,
+                "sizeDisabled": 18,
+                "hint_scale_text": 1.3,
+                "colorError": "#0052af",
+                "tokenDisabled": "managepenguin.create_password_input.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                "colorSelected": "#0052af",
+                "tokenDown": "managepenguin.create_password_input.__common_librarytextlib_inputfield.inputfield_text_down",
+                "alignUp": "left",
+                "tokenSelected": "managepenguin.create_password_input.__common_librarytextlib_inputfield.inputfield_text_selected",
+                "sizeUp": 18,
+                "colorDisabled": "#cccccc",
+                "fontError": "cpBurbankSmallBold",
+                "sizeDown": 18,
+                "fontSelected": "cpBurbankSmallBold",
+                "colorDown": "#cccccc",
+                "fontDisabled": "cpBurbankSmallBold",
+                "name": "inputfield_text",
+                "fontDown": "cpBurbankSmallBold",
+                "colorUp": "#cccccc",
+                "sizeSelected": 18,
+                "fontUp": "cpBurbankSmallBold",
+                "tokenUp": "managepenguin.create_password_input.__common_librarytextlib_inputfield.inputfield_text_up",
+                "width": 454.25,
+                "height": 38,
+                "sizeError": 18,
+                "alignError": "left",
+                "tokenError": "managepenguin.create_password_input.__common_librarytextlib_inputfield.inputfield_text_error"
+              }
+            ]
+          },
+          "height": 49
+        },
+        {
+          "originX": 520,
+          "width": 483,
+          "originY": 475,
+          "name": "create_parents_email",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 440,
+                "originY": 14,
+                "name": "lib_checkmark_blue",
+                "image": "global/lib_checkmark_blue.png",
+                "width": 26,
+                "height": 21
+              },
+              {
+                "originX": 443,
+                "originY": 15,
+                "name": "lib_crossmark_yellow",
+                "image": "global/lib_crossmark_yellow.png",
+                "width": 21,
+                "height": 21
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.8,
+                "name": "inputfield_up",
+                "image": "global/inputfield_up.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.5,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_down",
+                "image": "global/inputfield_down.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_selected",
+                "image": "global/inputfield_selected.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.25,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.25,
+                "name": "inputfield_error",
+                "image": "global/inputfield_error.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 11,
+                "name": "inputfield_disabled",
+                "image": "global/inputfield_disabled.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              }
+            ]
+          },
+          "hint_xOffset": 30,
+          "layout": {
+            "textFields": [
+              {
+                "originX": 14.299999999999956,
+                "alignSelected": "left",
+                "originY": 6,
+                "alignDisabled": "left",
+                "hint_xOffset": 0,
+                "hint_yOffset": 0,
+                "alignDown": "left",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_scaleComponent": 0,
+                "sizeDisabled": 18,
+                "hint_scale_text": 1.3,
+                "colorError": "#0052af",
+                "tokenDisabled": "managepenguin.create_parents_email.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                "colorSelected": "#0052af",
+                "tokenDown": "managepenguin.create_parents_email.__common_librarytextlib_inputfield.inputfield_text_down",
+                "alignUp": "left",
+                "tokenSelected": "managepenguin.create_parents_email.__common_librarytextlib_inputfield.inputfield_text_selected",
+                "sizeUp": 18,
+                "colorDisabled": "#cccccc",
+                "fontError": "cpBurbankSmallBold",
+                "sizeDown": 18,
+                "fontSelected": "cpBurbankSmallBold",
+                "colorDown": "#cccccc",
+                "fontDisabled": "cpBurbankSmallBold",
+                "name": "inputfield_text",
+                "fontDown": "cpBurbankSmallBold",
+                "colorUp": "#cccccc",
+                "sizeSelected": 18,
+                "fontUp": "cpBurbankSmallBold",
+                "tokenUp": "managepenguin.create_parents_email.__common_librarytextlib_inputfield.inputfield_text_up",
+                "width": 454.25,
+                "height": 38,
+                "sizeError": 18,
+                "alignError": "left",
+                "tokenError": "managepenguin.create_parents_email.__common_librarytextlib_inputfield.inputfield_text_error"
+              }
+            ]
+          },
+          "height": 49
+        },
+        {
+          "originX": 520,
+          "width": 483,
+          "originY": 314,
+          "name": "create_password_confirm_input",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 440,
+                "originY": 14,
+                "name": "lib_checkmark_blue",
+                "image": "global/lib_checkmark_blue.png",
+                "width": 26,
+                "height": 21
+              },
+              {
+                "originX": 443,
+                "originY": 15,
+                "name": "lib_crossmark_yellow",
+                "image": "global/lib_crossmark_yellow.png",
+                "width": 21,
+                "height": 21
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.8,
+                "name": "inputfield_up",
+                "image": "global/inputfield_up.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.5,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_down",
+                "image": "global/inputfield_down.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_selected",
+                "image": "global/inputfield_selected.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.25,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.25,
+                "name": "inputfield_error",
+                "image": "global/inputfield_error.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 483,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 11,
+                "name": "inputfield_disabled",
+                "image": "global/inputfield_disabled.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              }
+            ]
+          },
+          "hint_xOffset": 30,
+          "layout": {
+            "textFields": [
+              {
+                "originX": 14.299999999999956,
+                "alignSelected": "left",
+                "originY": 6,
+                "alignDisabled": "left",
+                "hint_xOffset": 0,
+                "hint_yOffset": 0,
+                "alignDown": "left",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_scaleComponent": 0,
+                "sizeDisabled": 18,
+                "hint_scale_text": 1.3,
+                "colorError": "#0052af",
+                "tokenDisabled": "managepenguin.create_password_confirm_input.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                "colorSelected": "#0052af",
+                "tokenDown": "managepenguin.create_password_confirm_input.__common_librarytextlib_inputfield.inputfield_text_down",
+                "alignUp": "left",
+                "tokenSelected": "managepenguin.create_password_confirm_input.__common_librarytextlib_inputfield.inputfield_text_selected",
+                "sizeUp": 18,
+                "colorDisabled": "#cccccc",
+                "fontError": "cpBurbankSmallBold",
+                "sizeDown": 18,
+                "fontSelected": "cpBurbankSmallBold",
+                "colorDown": "#cccccc",
+                "fontDisabled": "cpBurbankSmallBold",
+                "name": "inputfield_text",
+                "fontDown": "cpBurbankSmallBold",
+                "colorUp": "#cccccc",
+                "sizeSelected": 18,
+                "fontUp": "cpBurbankSmallBold",
+                "tokenUp": "managepenguin.create_password_confirm_input.__common_librarytextlib_inputfield.inputfield_text_up",
+                "width": 454.25,
+                "height": 38,
+                "sizeError": 18,
+                "alignError": "left",
+                "tokenError": "managepenguin.create_password_confirm_input.__common_librarytextlib_inputfield.inputfield_text_error"
+              }
+            ]
+          },
+          "height": 49
+        },
+        {
+          "originX": 524,
+          "width": 33,
+          "originY": 385,
+          "name": "create_show_password_checkbox",
+          "hint_scale": 1.5,
+          "hint_xOffset": 30,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        },
+        {
+          "originX": 518,
+          "width": 34,
+          "originY": 561,
+          "name": "terms_of_use_checkbox",
+          "hint_scale": 1.1,
+          "hint_xOffset": 30,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 34,
+                "height": 34,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 34,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 34,
+                "height": 34
+              }
+            ]
+          }
+        },
+        {
+          "originX": 518,
+          "width": 34,
+          "originY": 603,
+          "name": "clubpenguin_rules_checkbox",
+          "hint_scale": 1.1,
+          "hint_xOffset": 30,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 34,
+                "height": 34,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 34,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 34,
+                "height": 34
+              }
+            ]
+          }
+        },
+        {
+          "originX": 518,
+          "width": 34,
+          "originY": 645,
+          "name": "privacy_policy_checkbox",
+          "hint_scale": 1.1,
+          "hint_xOffset": 30,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 34,
+                "height": 34,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 34,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 34,
+                "height": 34
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "originX": 0,
+      "originY": 0,
+      "height": 768,
+      "name": "logincreate",
+      "width": 1024,
+      "layout": {
+        "buttons": [
+          {
+            "originX": 8,
+            "originY": 15,
+            "name": "back_btn",
+            "hint_xOffset": 15,
+            "hint_yOffset": 10,
+            "imageDisabled": "global/back_btn_disabled.png",
+            "hint_scale": 1.5,
+            "imageDown": "global/back_btn_down.png",
+            "hint_floatLeft": 1,
+            "imageUp": "global/back_btn_up.png",
+            "width": 64,
+            "height": 34
+          },
+          {
+            "originX": 109,
+            "originY": 362,
+            "name": "forgot_password_login_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "hint_xOffset": -30,
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 357,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 41
+          },
+          {
+            "originX": 361,
+            "originY": 726,
+            "name": "support_clubpenguin_btn",
+            "imageMask": "global/href_underline_btn_mask.png",
+            "tintColor": "#FECB4E",
+            "imageDown": "global/href_underline_btn_down.png",
+            "nineSliceRectBottom": 9,
+            "nineSliceRectLeft": 8.5,
+            "imageUp": "global/href_underline_btn_up.png",
+            "width": 307,
+            "nineSliceRectTop": 26.75,
+            "nineSliceRectRight": 9,
+            "height": 40
+          },
+          {
+            "originX": 124,
+            "tAlignDisabled": "center",
+            "tAlignUp": "center",
+            "originY": 563,
+            "height": 50,
+            "tSizeDisabled": 18,
+            "tColorDisabled": "#cccccc",
+            "tColorDown": "#ffffff",
+            "tSizeDown": 18,
+            "hint_xOffset": -30,
+            "nineSliceRectBottom": 11.9,
+            "tColorUp": "#ffffff",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.loginaccount_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+            "tokenDown": "managepenguin.loginaccount_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+            "hint_scale_text": 1.3,
+            "tokenUp": "managepenguin.loginaccount_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "name": "loginaccount_btn",
+            "imageDisabled": "global/blue_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "imageDown": "global/blue_btn_down.png",
+            "nineSliceRectLeft": 10.95,
+            "imageUp": "global/blue_btn_up.png",
+            "width": 282,
+            "nineSliceRectTop": 9.2,
+            "nineSliceRectRight": 11.5,
+            "tAlignDown": "center"
+          },
+          {
+            "originX": 618,
+            "tAlignDisabled": "center",
+            "tAlignUp": "center",
+            "originY": 563,
+            "height": 50,
+            "tSizeDisabled": 18,
+            "tColorDisabled": "#cccccc",
+            "tColorDown": "#ffffff",
+            "tSizeDown": 18,
+            "hint_xOffset": 30,
+            "nineSliceRectBottom": 11.9,
+            "tColorUp": "#ffffff",
+            "tSizeUp": 18,
+            "tokenDisabled": "managepenguin.createnewpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+            "tokenDown": "managepenguin.createnewpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+            "hint_scale_text": 1.3,
+            "tokenUp": "managepenguin.createnewpenguin_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tFontDown": "cpBurbankSmallBold",
+            "name": "createnewpenguin_btn",
+            "imageDisabled": "global/blue_btn_disabled.png",
+            "tFontUp": "cpBurbankSmallBold",
+            "imageDown": "global/blue_btn_down.png",
+            "nineSliceRectLeft": 10.95,
+            "imageUp": "global/blue_btn_up.png",
+            "width": 282,
+            "nineSliceRectTop": 9.2,
+            "nineSliceRectRight": 11.5,
+            "tAlignDown": "center"
+          }
+        ],
+        "labels": [
+          {
+            "originX": 77,
+            "hint_scaleComponent": 0,
+            "originY": 12,
+            "name": "create_title_text",
+            "hint_xOffset": 0,
+            "size": 28,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.create_title_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 877.95,
+            "hint_scale_text": 1.4,
+            "height": 50
+          },
+          {
+            "originX": 7,
+            "width": 1013.95,
+            "originY": 667,
+            "token": "managepenguin.logincreate.footer_legal_text",
+            "color": "#a1ddf6",
+            "name": "footer_legal_text",
+            "font": "cpBurbankSmallBold",
+            "size": 14,
+            "align": "center",
+            "height": 71.3
+          },
+          {
+            "originX": 67.8,
+            "hint_scaleComponent": 0,
+            "originY": 363.25,
+            "name": "forgot_password_text",
+            "hint_xOffset": -30,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.forgot_password_text",
+            "color": "#fecb4e",
+            "align": "right",
+            "hint_scale": 0,
+            "width": 394.45,
+            "hint_scale_text": 1.1,
+            "height": 30
+          },
+          {
+            "originX": 365,
+            "hint_scaleComponent": 0,
+            "originY": 733,
+            "name": "support_clubpenguin_text",
+            "hint_xOffset": 0,
+            "size": 14,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.support_clubpenguin_text",
+            "color": "#fecb4e",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 300,
+            "hint_scale_text": 1.1,
+            "height": 22
+          },
+          {
+            "originX": 64,
+            "hint_scaleComponent": 0,
+            "originY": 166,
+            "name": "name_text",
+            "hint_xOffset": -30,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.name_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 388.95,
+            "hint_scale_text": 1.3,
+            "height": 35
+          },
+          {
+            "originX": 64,
+            "hint_scaleComponent": 0,
+            "originY": 264,
+            "name": "password_text",
+            "hint_xOffset": -30,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.password_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 388.95,
+            "hint_scale_text": 1.3,
+            "height": 35
+          },
+          {
+            "originX": 44,
+            "hint_scaleComponent": 0,
+            "originY": 105,
+            "name": "member_title_text",
+            "hint_xOffset": -30,
+            "size": 22,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.member_title_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 438.95,
+            "hint_scale_text": 1.2,
+            "height": 55
+          },
+          {
+            "originX": 104,
+            "hint_scaleComponent": 0,
+            "originY": 417,
+            "name": "savepw_text",
+            "hint_xOffset": -20,
+            "size": 20,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.savepw_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 359.95,
+            "hint_scale_text": 1.2,
+            "height": 35
+          },
+          {
+            "originX": 104,
+            "hint_scaleComponent": 0,
+            "originY": 452,
+            "name": "savepw_warning_text",
+            "hint_xOffset": -20,
+            "size": 16,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.savepw_warning_text",
+            "color": "#ffffff",
+            "align": "left",
+            "hint_scale": 0,
+            "width": 359.95,
+            "hint_scale_text": 1.2,
+            "height": 100
+          },
+          {
+            "originX": 536.95,
+            "hint_scaleComponent": 0,
+            "originY": 105,
+            "name": "newplayer_title_text",
+            "hint_xOffset": 30,
+            "size": 22,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmallBold",
+            "hint_floatRight": 0,
+            "token": "managepenguin.logincreate.newplayer_title_text",
+            "color": "#ffffff",
+            "align": "center",
+            "hint_scale": 0,
+            "width": 439,
+            "hint_scale_text": 1.2,
+            "height": 55
+          }
+        ],
+        "images": [
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "lib_gen_bkg_header",
+            "image": "global/lib_gen_bkg_header.png",
+            "width": 1024,
+            "height": 73
+          },
+          {
+            "originX": 29,
+            "originY": 656,
+            "name": "lib_divider_long",
+            "image": "global/lib_divider_long.png",
+            "width": 966,
+            "height": 53
+          },
+          {
+            "originX": 40,
+            "width": 450,
+            "originY": 105,
+            "name": "login_bg_left",
+            "image": "managepenguin/login_bg_left.png",
+            "hint_xOffset": -30,
+            "height": 525
+          },
+          {
+            "originX": 534,
+            "width": 450,
+            "originY": 105,
+            "name": "login_bg_right",
+            "image": "managepenguin/login_bg_right.png",
+            "hint_xOffset": 30,
+            "height": 525
+          },
+          {
+            "originX": 0,
+            "originY": 0,
+            "name": "blue_bg",
+            "image": "global/blue_bg.png",
+            "width": 1024,
+            "height": 768
+          }
+        ]
+      },
+      "components": [
+        {
+          "originX": 466,
+          "originY": 260,
+          "name": "login_password_error",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 319,
+                "originY": 54,
+                "name": "error_arrow_right",
+                "image": "global/error_arrow_right.png",
+                "width": 12,
+                "height": 25
+              },
+              {
+                "originX": 0,
+                "originY": 54,
+                "name": "error_arrow_left",
+                "image": "global/error_arrow_left.png",
+                "width": 13,
+                "height": 25
+              },
+              {
+                "originX": 154,
+                "originY": 0,
+                "name": "error_arrow_up",
+                "image": "global/error_arrow_up.png",
+                "width": 25,
+                "height": 13
+              },
+              {
+                "originX": 154,
+                "originY": 122,
+                "name": "error_arrow_down",
+                "image": "global/error_arrow_down.png",
+                "width": 25,
+                "height": 12
+              }
+            ]
+          },
+          "width": 332,
+          "layout": {
+            "labels": [
+              {
+                "originX": 16,
+                "hint_scaleComponent": 0,
+                "originY": 18,
+                "name": "error_text",
+                "hint_xOffset": 0,
+                "size": 14,
+                "hint_yOffset": 0,
+                "hint_floatLeft": 0,
+                "font": "cpBurbankSmallBold",
+                "hint_floatRight": 0,
+                "token": "managepenguin.login_password_error.__common_librarytextlib_error_text.error_text",
+                "color": "#1654ad",
+                "align": "center",
+                "hint_scale": 0,
+                "width": 300,
+                "hint_scale_text": 1.2,
+                "height": 100
+              }
+            ],
+            "images": [
+              {
+                "originX": 11,
+                "width": 310,
+                "nineSliceRectTop": 16.85,
+                "originY": 12,
+                "nineSliceRectLeft": 18.9,
+                "name": "error_text_base",
+                "image": "global/error_text_base.png",
+                "nineSliceRectBottom": 17.5,
+                "nineSliceRectRight": 18.55000000000001,
+                "height": 110
+              }
+            ]
+          },
+          "height": 135
+        },
+        {
+          "originX": 61,
+          "width": 407,
+          "originY": 201,
+          "name": "login_name_input",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 366,
+                "originY": 14,
+                "name": "lib_checkmark_blue",
+                "image": "global/lib_checkmark_blue.png",
+                "width": 26,
+                "height": 21
+              },
+              {
+                "originX": 369,
+                "originY": 15,
+                "name": "lib_crossmark_yellow",
+                "image": "global/lib_crossmark_yellow.png",
+                "width": 21,
+                "height": 21
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.8,
+                "name": "inputfield_up",
+                "image": "global/inputfield_up.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.5,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_down",
+                "image": "global/inputfield_down.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_selected",
+                "image": "global/inputfield_selected.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.25,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.25,
+                "name": "inputfield_error",
+                "image": "global/inputfield_error.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 11,
+                "name": "inputfield_disabled",
+                "image": "global/inputfield_disabled.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              }
+            ]
+          },
+          "hint_xOffset": -30,
+          "layout": {
+            "textFields": [
+              {
+                "originX": 11.700000000000005,
+                "alignSelected": "left",
+                "originY": 6,
+                "alignDisabled": "left",
+                "hint_xOffset": 0,
+                "hint_yOffset": 0,
+                "alignDown": "left",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_scaleComponent": 0,
+                "sizeDisabled": 18,
+                "hint_scale_text": 1.3,
+                "colorError": "#0052af",
+                "tokenDisabled": "managepenguin.login_name_input.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                "colorSelected": "#0052af",
+                "tokenDown": "managepenguin.login_name_input.__common_librarytextlib_inputfield.inputfield_text_down",
+                "alignUp": "left",
+                "tokenSelected": "managepenguin.login_name_input.__common_librarytextlib_inputfield.inputfield_text_selected",
+                "sizeUp": 18,
+                "colorDisabled": "#cccccc",
+                "fontError": "cpBurbankSmallBold",
+                "sizeDown": 18,
+                "fontSelected": "cpBurbankSmallBold",
+                "colorDown": "#cccccc",
+                "fontDisabled": "cpBurbankSmallBold",
+                "name": "inputfield_text",
+                "fontDown": "cpBurbankSmallBold",
+                "colorUp": "#cccccc",
+                "sizeSelected": 18,
+                "fontUp": "cpBurbankSmallBold",
+                "tokenUp": "managepenguin.login_name_input.__common_librarytextlib_inputfield.inputfield_text_up",
+                "width": 383.5,
+                "height": 38,
+                "sizeError": 18,
+                "alignError": "left",
+                "tokenError": "managepenguin.login_name_input.__common_librarytextlib_inputfield.inputfield_text_error"
+              }
+            ]
+          },
+          "height": 49
+        },
+        {
+          "originX": 61,
+          "width": 407,
+          "originY": 299,
+          "name": "login_password_input",
+          "dynamic": {
+            "images": [
+              {
+                "originX": 366,
+                "originY": 14,
+                "name": "lib_checkmark_blue",
+                "image": "global/lib_checkmark_blue.png",
+                "width": 26,
+                "height": 21
+              },
+              {
+                "originX": 369,
+                "originY": 15,
+                "name": "lib_crossmark_yellow",
+                "image": "global/lib_crossmark_yellow.png",
+                "width": 21,
+                "height": 21
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.8,
+                "name": "inputfield_up",
+                "image": "global/inputfield_up.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.5,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_down",
+                "image": "global/inputfield_down.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10,
+                "name": "inputfield_selected",
+                "image": "global/inputfield_selected.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10.25,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 10.25,
+                "name": "inputfield_error",
+                "image": "global/inputfield_error.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              },
+              {
+                "originX": 0,
+                "width": 406,
+                "nineSliceRectTop": 10.5,
+                "originY": 0,
+                "nineSliceRectLeft": 11,
+                "name": "inputfield_disabled",
+                "image": "global/inputfield_disabled.png",
+                "nineSliceRectBottom": 10.5,
+                "nineSliceRectRight": 10,
+                "height": 49
+              }
+            ]
+          },
+          "hint_xOffset": -30,
+          "layout": {
+            "textFields": [
+              {
+                "originX": 11.700000000000005,
+                "alignSelected": "left",
+                "originY": 6,
+                "alignDisabled": "left",
+                "hint_xOffset": 0,
+                "hint_yOffset": 0,
+                "alignDown": "left",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_scaleComponent": 0,
+                "sizeDisabled": 18,
+                "hint_scale_text": 1.3,
+                "colorError": "#0052af",
+                "tokenDisabled": "managepenguin.login_password_input.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                "colorSelected": "#0052af",
+                "tokenDown": "managepenguin.login_password_input.__common_librarytextlib_inputfield.inputfield_text_down",
+                "alignUp": "left",
+                "tokenSelected": "managepenguin.login_password_input.__common_librarytextlib_inputfield.inputfield_text_selected",
+                "sizeUp": 18,
+                "colorDisabled": "#cccccc",
+                "fontError": "cpBurbankSmallBold",
+                "sizeDown": 18,
+                "fontSelected": "cpBurbankSmallBold",
+                "colorDown": "#cccccc",
+                "fontDisabled": "cpBurbankSmallBold",
+                "name": "inputfield_text",
+                "fontDown": "cpBurbankSmallBold",
+                "colorUp": "#cccccc",
+                "sizeSelected": 18,
+                "fontUp": "cpBurbankSmallBold",
+                "tokenUp": "managepenguin.login_password_input.__common_librarytextlib_inputfield.inputfield_text_up",
+                "width": 383.5,
+                "height": 38,
+                "sizeError": 18,
+                "alignError": "left",
+                "tokenError": "managepenguin.login_password_input.__common_librarytextlib_inputfield.inputfield_text_error"
+              }
+            ]
+          },
+          "height": 49
+        },
+        {
+          "originX": 64,
+          "width": 33,
+          "originY": 418,
+          "name": "login_save_password_checkbox",
+          "hint_scale": 1.5,
+          "hint_xOffset": -30,
+          "layout": {
+            "buttons": [
+              {
+                "originX": 0,
+                "imageDown": "global/checkbox_normal_btn_down.png",
+                "originY": 0,
+                "name": "checkbox_normal_btn",
+                "imageUp": "global/checkbox_normal_btn_up.png",
+                "width": 33,
+                "height": 33,
+                "imageDisabled": "global/checkbox_normal_btn_disabled.png"
+              }
+            ]
+          },
+          "height": 33,
+          "dynamic": {
+            "images": [
+              {
+                "originX": 0,
+                "originY": 0,
+                "name": "checkbox_normal_btn_check",
+                "image": "global/checkbox_normal_btn_check.png",
+                "width": 33,
+                "height": 33
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sourceHeight": 768
+}

@@ -1,0 +1,556 @@
+{"frames": [
+
+{
+	"filename": "dog_selected_anim_0000.png",
+	"frame": {"x":2,"y":902,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0001.png",
+	"frame": {"x":2,"y":902,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0002.png",
+	"frame": {"x":2,"y":902,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0003.png",
+	"frame": {"x":346,"y":294,"w":159,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":159,"h":141},
+	"sourceSize": {"w":159,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0004.png",
+	"frame": {"x":346,"y":294,"w":159,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":159,"h":141},
+	"sourceSize": {"w":159,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0005.png",
+	"frame": {"x":344,"y":437,"w":161,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":35,"w":161,"h":139},
+	"sourceSize": {"w":161,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0006.png",
+	"frame": {"x":344,"y":437,"w":161,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":35,"w":161,"h":139},
+	"sourceSize": {"w":161,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0007.png",
+	"frame": {"x":173,"y":457,"w":165,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":18,"y":39,"w":165,"h":141},
+	"sourceSize": {"w":165,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0008.png",
+	"frame": {"x":173,"y":318,"w":169,"h":137},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":13,"y":43,"w":169,"h":137},
+	"sourceSize": {"w":169,"h":137}
+},
+{
+	"filename": "dog_selected_anim_0009.png",
+	"frame": {"x":173,"y":318,"w":169,"h":137},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":13,"y":43,"w":169,"h":137},
+	"sourceSize": {"w":169,"h":137}
+},
+{
+	"filename": "dog_selected_anim_0010.png",
+	"frame": {"x":316,"y":1005,"w":151,"h":137},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":17,"y":49,"w":151,"h":137},
+	"sourceSize": {"w":151,"h":137}
+},
+{
+	"filename": "dog_selected_anim_0011.png",
+	"frame": {"x":161,"y":600,"w":157,"h":147},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":11,"y":43,"w":157,"h":147},
+	"sourceSize": {"w":157,"h":147}
+},
+{
+	"filename": "dog_selected_anim_0012.png",
+	"frame": {"x":159,"y":1035,"w":149,"h":137},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":10,"y":44,"w":149,"h":137},
+	"sourceSize": {"w":149,"h":137}
+},
+{
+	"filename": "dog_selected_anim_0013.png",
+	"frame": {"x":145,"y":1277,"w":141,"h":137},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":11,"y":46,"w":141,"h":137},
+	"sourceSize": {"w":141,"h":137}
+},
+{
+	"filename": "dog_selected_anim_0014.png",
+	"frame": {"x":370,"y":149,"w":143,"h":135},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":18,"y":53,"w":143,"h":135},
+	"sourceSize": {"w":143,"h":135}
+},
+{
+	"filename": "dog_selected_anim_0015.png",
+	"frame": {"x":2,"y":1043,"w":147,"h":129},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":13,"y":52,"w":147,"h":129},
+	"sourceSize": {"w":147,"h":129}
+},
+{
+	"filename": "dog_selected_anim_0016.png",
+	"frame": {"x":288,"y":1277,"w":139,"h":135},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":22,"y":51,"w":139,"h":135},
+	"sourceSize": {"w":139,"h":135}
+},
+{
+	"filename": "dog_selected_anim_0017.png",
+	"frame": {"x":2,"y":469,"w":157,"h":147},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":12,"y":43,"w":157,"h":147},
+	"sourceSize": {"w":157,"h":147}
+},
+{
+	"filename": "dog_selected_anim_0018.png",
+	"frame": {"x":159,"y":1035,"w":149,"h":137},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":10,"y":44,"w":149,"h":137},
+	"sourceSize": {"w":149,"h":137}
+},
+{
+	"filename": "dog_selected_anim_0019.png",
+	"frame": {"x":2,"y":1277,"w":141,"h":137},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":11,"y":46,"w":141,"h":137},
+	"sourceSize": {"w":141,"h":137}
+},
+{
+	"filename": "dog_selected_anim_0020.png",
+	"frame": {"x":370,"y":2,"w":145,"h":135},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":18,"y":53,"w":145,"h":135},
+	"sourceSize": {"w":145,"h":135}
+},
+{
+	"filename": "dog_selected_anim_0021.png",
+	"frame": {"x":310,"y":1144,"w":143,"h":131},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":10,"y":49,"w":143,"h":131},
+	"sourceSize": {"w":143,"h":131}
+},
+{
+	"filename": "dog_selected_anim_0022.png",
+	"frame": {"x":187,"y":2,"w":181,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":18,"y":37,"w":181,"h":149},
+	"sourceSize": {"w":181,"h":149}
+},
+{
+	"filename": "dog_selected_anim_0023.png",
+	"frame": {"x":187,"y":2,"w":181,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":18,"y":37,"w":181,"h":149},
+	"sourceSize": {"w":181,"h":149}
+},
+{
+	"filename": "dog_selected_anim_0024.png",
+	"frame": {"x":2,"y":310,"w":157,"h":169},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":24,"y":15,"w":157,"h":169},
+	"sourceSize": {"w":157,"h":169}
+},
+{
+	"filename": "dog_selected_anim_0025.png",
+	"frame": {"x":2,"y":310,"w":157,"h":169},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":24,"y":15,"w":157,"h":169},
+	"sourceSize": {"w":157,"h":169}
+},
+{
+	"filename": "dog_selected_anim_0026.png",
+	"frame": {"x":2,"y":153,"w":155,"h":171},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":13,"y":12,"w":155,"h":171},
+	"sourceSize": {"w":155,"h":171}
+},
+{
+	"filename": "dog_selected_anim_0027.png",
+	"frame": {"x":2,"y":153,"w":155,"h":171},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":13,"y":12,"w":155,"h":171},
+	"sourceSize": {"w":155,"h":171}
+},
+{
+	"filename": "dog_selected_anim_0028.png",
+	"frame": {"x":2,"y":2,"w":149,"h":183},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":14,"y":2,"w":149,"h":183},
+	"sourceSize": {"w":149,"h":183}
+},
+{
+	"filename": "dog_selected_anim_0029.png",
+	"frame": {"x":175,"y":153,"w":169,"h":163},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":1,"y":18,"w":169,"h":163},
+	"sourceSize": {"w":169,"h":163}
+},
+{
+	"filename": "dog_selected_anim_0030.png",
+	"frame": {"x":175,"y":153,"w":169,"h":163},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":1,"y":18,"w":169,"h":163},
+	"sourceSize": {"w":169,"h":163}
+},
+{
+	"filename": "dog_selected_anim_0031.png",
+	"frame": {"x":340,"y":578,"w":163,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":10,"y":41,"w":163,"h":141},
+	"sourceSize": {"w":163,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0032.png",
+	"frame": {"x":340,"y":578,"w":163,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":10,"y":41,"w":163,"h":141},
+	"sourceSize": {"w":163,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0033.png",
+	"frame": {"x":161,"y":749,"w":155,"h":143},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":16,"y":36,"w":155,"h":143},
+	"sourceSize": {"w":155,"h":143}
+},
+{
+	"filename": "dog_selected_anim_0034.png",
+	"frame": {"x":161,"y":749,"w":155,"h":143},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":16,"y":36,"w":155,"h":143},
+	"sourceSize": {"w":155,"h":143}
+},
+{
+	"filename": "dog_selected_anim_0035.png",
+	"frame": {"x":320,"y":721,"w":157,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":34,"w":157,"h":141},
+	"sourceSize": {"w":157,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0036.png",
+	"frame": {"x":320,"y":721,"w":157,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":34,"w":157,"h":141},
+	"sourceSize": {"w":157,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0037.png",
+	"frame": {"x":2,"y":618,"w":157,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":32,"w":157,"h":141},
+	"sourceSize": {"w":157,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0038.png",
+	"frame": {"x":2,"y":618,"w":157,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":32,"w":157,"h":141},
+	"sourceSize": {"w":157,"h":141}
+},
+{
+	"filename": "dog_selected_anim_0039.png",
+	"frame": {"x":159,"y":894,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0040.png",
+	"frame": {"x":159,"y":894,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0041.png",
+	"frame": {"x":318,"y":864,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0042.png",
+	"frame": {"x":318,"y":864,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0043.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0044.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0045.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0046.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0047.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0048.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0049.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0050.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0051.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0052.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0053.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0054.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0055.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0056.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0057.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0058.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0059.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0060.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0061.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0062.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0063.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0064.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0065.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0066.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+},
+{
+	"filename": "dog_selected_anim_0067.png",
+	"frame": {"x":2,"y":761,"w":155,"h":139},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":15,"y":33,"w":155,"h":139},
+	"sourceSize": {"w":155,"h":139}
+}],
+"meta": {
+	"app": "http://www.texturepacker.com",
+	"version": "1.0",
+	"image": "dog_selected_anim.png",
+	"format": "RGBA5555",
+	"size": {"w":507,"h":1416},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:a8c05bcdb538e7167372061b4dca22d9$"
+}
+}

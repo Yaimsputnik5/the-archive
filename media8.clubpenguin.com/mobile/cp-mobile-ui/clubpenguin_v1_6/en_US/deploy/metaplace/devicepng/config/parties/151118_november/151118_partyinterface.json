@@ -1,0 +1,107 @@
+{
+    "layout": {
+        "buttons": [
+            {
+                "height": 40,
+                "hint_floatRight": 1,
+                "hint_scaleComponent": 2,
+                "hint_xOffset": -10,
+                "hint_yOffset": 10,
+                "imageDisabled": "parties/151118_november/151118_partyinterface/close_btn_disabled.png",
+                "imageDown": "parties/151118_november/151118_partyinterface/close_btn_down.png",
+                "imageUp": "parties/151118_november/151118_partyinterface/close_btn_up.png",
+                "name": "close_btn",
+                "originX": 971,
+                "originY": 19,
+                "width": 40
+            },
+            {
+                "autoClose": true,
+                "height": 52,
+                "imageDown": "parties/151118_november/151118_partyinterface/adoptbtn_down.png",
+                "imageUp": "parties/151118_november/151118_partyinterface/adoptbtn_up.png",
+                "luaCommand": "player_showPopup",
+                "luaCommandArgs": "puffles/adoption/color/adoptpufflealien",
+                "name": "adoptBtn",
+                "originX": 116,
+                "originY": 688,
+                "width": 236
+            },
+            {
+                "height": 52,
+                "imageDown": "parties/151118_november/151118_partyinterface/transformbtn_down.png",
+                "imageUp": "parties/151118_november/151118_partyinterface/transformbtn_up.png",
+                "luaCommand": "player_gotoRoom",
+                "luaCommandArgs": "party1, 1",
+                "name": "transformBtn",
+                "originX": 723,
+                "originY": 618,
+                "width": 236
+            }
+        ],
+        "images": [
+            {
+                "height": 768.4,
+                "image": "parties/151118_november/151118_partyinterface/questbg.png",
+                "name": "questbg",
+                "originX": -170,
+                "originY": 0,
+                "width": 1365
+            }
+        ],
+        "labels": [
+            {
+                "align": "center",
+                "color": "#ccff00",
+                "font": "cpProximaNovaCndXBold",
+                "height": 40.55,
+                "name": "titleText",
+                "originX": 24,
+                "originY": 24,
+                "size": 30,
+                "token": "november2015.questui.description.task1",
+                "width": 933
+            },
+            {
+                "align": "center",
+                "color": "#d1ff03",
+                "font": "cpProximaNovaBold",
+                "height": 36,
+                "name": "adoptTextBtn",
+                "originX": 124,
+                "originY": 694,
+                "size": 26,
+                "token": "puffleadoption.adopt_btn.__common_librarybuttonslib_gold_btn.gold_btn_up_text",
+                "width": 220
+            },
+            {
+                "align": "center",
+                "color": "#cbff01",
+                "font": "cpProximaNovaCndBoldItal",
+                "height": 40,
+                "hint_scale_text": 1.1,
+                "name": "goThereTextBtn1",
+                "originX": 735,
+                "originY": 622,
+                "size": 24,
+                "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+                "width": 212
+            }
+        ],
+        "scrollViews": [
+            {
+                "height": 400,
+                "name": "scrollView",
+                "originX": 0,
+                "originY": 60,
+                "width": 1024
+            }
+        ]
+    },
+    "name": "151118_partyinterface",
+    "namespace": "151118_partyinterface",
+    "project-id": "cpUI",
+    "source-path": "/parties/151118_november/",
+    "sourceHeight": 768,
+    "sourceWidth": 1024
+}

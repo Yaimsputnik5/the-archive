@@ -1,0 +1,4491 @@
+{
+  "dynamic" : {
+    "images" : [ {
+      "name" : "penstyle_icon",
+      "originX" : 89,
+      "originY" : 35,
+      "width" : 47,
+      "height" : 49,
+      "image" : "catalog/penstyle/penstyle_icon.png"
+    } ]
+  },
+  "layout" : {
+    "labels" : [ {
+      "color" : "#6a4e27",
+      "originX" : 133,
+      "originY" : 43,
+      "width" : 273.8,
+      "size" : "20",
+      "name" : "penstyle_text",
+      "token" : "penstyle.catalog_header.penstyle_text",
+      "align" : "center",
+      "height" : 29.85,
+      "font" : "cpBurbankSmallBold"
+    } ],
+    "frames" : [ {
+      "name" : "penstyle",
+      "originX" : 15,
+      "originY" : 81,
+      "width" : 993,
+      "height" : 618,
+      "configurator_id" : 0
+    } ]
+  },
+  "sourceWidth" : 1024,
+  "sourceHeight" : 768,
+  "configurator" : [ {
+    "is_member" : "false",
+    "prompt" : "Blue",
+    "category" : "paper_item",
+    "id" : "1",
+    "label" : "Blue",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Green",
+    "category" : "paper_item",
+    "id" : "2",
+    "label" : "Green",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Pink",
+    "category" : "paper_item",
+    "id" : "3",
+    "label" : "Pink",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Black",
+    "category" : "paper_item",
+    "id" : "4",
+    "label" : "Black",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Red",
+    "category" : "paper_item",
+    "id" : "5",
+    "label" : "Red",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Orange",
+    "category" : "paper_item",
+    "id" : "6",
+    "label" : "Orange",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Yellow",
+    "category" : "paper_item",
+    "id" : "7",
+    "label" : "Yellow",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Purple",
+    "category" : "paper_item",
+    "id" : "8",
+    "label" : "Purple",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Brown",
+    "category" : "paper_item",
+    "id" : "9",
+    "label" : "Brown",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Peach",
+    "category" : "paper_item",
+    "id" : "10",
+    "label" : "Peach",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Dark Green",
+    "category" : "paper_item",
+    "id" : "11",
+    "label" : "Dark Green",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Light Blue",
+    "category" : "paper_item",
+    "id" : "12",
+    "label" : "Light Blue",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Lime Green",
+    "category" : "paper_item",
+    "id" : "13",
+    "label" : "Lime Green",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Aqua",
+    "category" : "paper_item",
+    "id" : "15",
+    "label" : "Aqua",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Arctic White",
+    "category" : "paper_item",
+    "id" : "16",
+    "label" : "Arctic White",
+    "cost" : "20",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Eerie Library Background",
+    "category" : "paper_item",
+    "id" : "9282",
+    "label" : "Eerie Library Background",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Ghostly Gates Background",
+    "category" : "paper_item",
+    "id" : "9281",
+    "label" : "Ghostly Gates Background",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Ghostly Grin",
+    "category" : "paper_item",
+    "id" : "9044",
+    "label" : "Ghostly Grin",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Trick Or Treat BG",
+    "category" : "paper_item",
+    "id" : "9111",
+    "label" : "Trick Or Treat BG",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Ancient Cavern",
+    "category" : "paper_item",
+    "id" : "9157",
+    "label" : "Ancient Cavern",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Adventurer's Backgro",
+    "category" : "paper_item",
+    "id" : "9061",
+    "label" : "Adventurer's Backgro",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Pink Flamingos",
+    "category" : "paper_item",
+    "id" : "9283",
+    "label" : "Pink Flamingos",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Autumn Plaid Background",
+    "category" : "paper_item",
+    "id" : "9284",
+    "label" : "Autumn Plaid Background",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Shirt Butterfly",
+    "category" : "paper_item",
+    "id" : "203",
+    "label" : "Shirt Butterfly",
+    "cost" : "200",
+    "type" : "5"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Shirt Star",
+    "category" : "paper_item",
+    "id" : "210",
+    "label" : "Shirt Star",
+    "cost" : "200",
+    "type" : "5"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Green Ball Cap",
+    "category" : "paper_item",
+    "id" : "1539",
+    "label" : "Green Ball Cap",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Baseball Glove",
+    "category" : "paper_item",
+    "id" : "717",
+    "label" : "Baseball Glove",
+    "cost" : "300",
+    "type" : "6"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Hair - Pigtails",
+    "category" : "paper_item",
+    "id" : "653",
+    "label" : "Hair - Pigtails",
+    "cost" : "500",
+    "type" : "2"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Purse Pink",
+    "category" : "paper_item",
+    "id" : "713",
+    "label" : "Purse Pink",
+    "cost" : "300",
+    "type" : "6"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Red Bandana",
+    "category" : "paper_item",
+    "id" : "3154",
+    "label" : "Red Bandana",
+    "cost" : "150",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Straw Fedora",
+    "category" : "paper_item",
+    "id" : "1936",
+    "label" : "Straw Fedora",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Popstar",
+    "category" : "paper_item",
+    "id" : "1938",
+    "label" : "The Popstar",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Plaid Hoodie Outfit",
+    "category" : "paper_item",
+    "id" : "24215",
+    "label" : "Plaid Hoodie Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Salty Dog Outfit",
+    "category" : "paper_item",
+    "id" : "24218",
+    "label" : "Salty Dog Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Black Kicks",
+    "category" : "paper_item",
+    "id" : "6237",
+    "label" : "Black Kicks",
+    "cost" : "100",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Pumpkin Sneakers",
+    "category" : "paper_item",
+    "id" : "6239",
+    "label" : "Pumpkin Sneakers",
+    "cost" : "100",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Strawberry Braid",
+    "category" : "paper_item",
+    "id" : "1937",
+    "label" : "The Strawberry Braid",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Savvy",
+    "category" : "paper_item",
+    "id" : "1939",
+    "label" : "The Savvy",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Autumn Floral Outfit",
+    "category" : "paper_item",
+    "id" : "24216",
+    "label" : "Autumn Floral Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "High Seas Fashion",
+    "category" : "paper_item",
+    "id" : "24217",
+    "label" : "High Seas Fashion",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Grey Glasses",
+    "category" : "paper_item",
+    "id" : "2164",
+    "label" : "Grey Glasses",
+    "cost" : "150",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Black Flats",
+    "category" : "paper_item",
+    "id" : "6240",
+    "label" : "Black Flats",
+    "cost" : "100",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Wheel Necklace",
+    "category" : "paper_item",
+    "id" : "3221",
+    "label" : "Wheel Necklace",
+    "cost" : "150",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Autumn Scarf",
+    "category" : "paper_item",
+    "id" : "3222",
+    "label" : "Autumn Scarf",
+    "cost" : "175",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Leather Purse",
+    "category" : "paper_item",
+    "id" : "3225",
+    "label" : "Leather Purse",
+    "cost" : "200",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Houndstooth Bag",
+    "category" : "paper_item",
+    "id" : "3226",
+    "label" : "Houndstooth Bag",
+    "cost" : "200",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Plaid Shell Purse",
+    "category" : "paper_item",
+    "id" : "3227",
+    "label" : "Plaid Shell Purse",
+    "cost" : "175",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Anchor Charm",
+    "category" : "paper_item",
+    "id" : "5489",
+    "label" : "Anchor Charm",
+    "cost" : "150",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Puffle Umbrella",
+    "category" : "paper_item",
+    "id" : "5491",
+    "label" : "Puffle Umbrella",
+    "cost" : "200",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Slider Cell",
+    "category" : "paper_item",
+    "id" : "5506",
+    "label" : "Slider Cell",
+    "cost" : "100",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Watermelon Mohawk",
+    "category" : "paper_item",
+    "id" : "1445",
+    "label" : "Watermelon Mohawk",
+    "cost" : "350",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Pearl",
+    "category" : "paper_item",
+    "id" : "1941",
+    "label" : "The Pearl",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Paradise Punk",
+    "category" : "paper_item",
+    "id" : "1943",
+    "label" : "The Paradise Punk",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Pearl Mermaid Costume",
+    "category" : "paper_item",
+    "id" : "24220",
+    "label" : "Pearl Mermaid Costume",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Lost Sailor's Outfit",
+    "category" : "paper_item",
+    "id" : "24223",
+    "label" : "Lost Sailor's Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Merguin Fin",
+    "category" : "paper_item",
+    "id" : "24224",
+    "label" : "Merguin Fin",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Island Scraps",
+    "category" : "paper_item",
+    "id" : "24226",
+    "label" : "Island Scraps",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Rascal",
+    "category" : "paper_item",
+    "id" : "1282",
+    "label" : "The Rascal",
+    "cost" : "300",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "String of Shells",
+    "category" : "paper_item",
+    "id" : "3224",
+    "label" : "String of Shells",
+    "cost" : "100",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Leather Bangle",
+    "category" : "paper_item",
+    "id" : "5490",
+    "label" : "Leather Bangle",
+    "cost" : "150",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Swabbie",
+    "category" : "paper_item",
+    "id" : "1944",
+    "label" : "The Swabbie",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Bosun",
+    "category" : "paper_item",
+    "id" : "1945",
+    "label" : "The Bosun",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Continental",
+    "category" : "paper_item",
+    "id" : "1951",
+    "label" : "The Continental",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "First Maiden Outfit",
+    "category" : "paper_item",
+    "id" : "24219",
+    "label" : "First Maiden Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Ship Shape Outfit",
+    "category" : "paper_item",
+    "id" : "24221",
+    "label" : "Ship Shape Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Captain's Greatcoat",
+    "category" : "paper_item",
+    "id" : "24222",
+    "label" : "Captain's Greatcoat",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Pirette",
+    "category" : "paper_item",
+    "id" : "24225",
+    "label" : "Pirette",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Shipshape",
+    "category" : "paper_item",
+    "id" : "1276",
+    "label" : "The Shipshape",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Navy Officer",
+    "category" : "paper_item",
+    "id" : "1279",
+    "label" : "The Navy Officer",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Navy Suit",
+    "category" : "paper_item",
+    "id" : "4387",
+    "label" : "Navy Suit",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Seafarer's Gown",
+    "category" : "paper_item",
+    "id" : "4225",
+    "label" : "Seafarer's Gown",
+    "cost" : "450",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Commander Boots",
+    "category" : "paper_item",
+    "id" : "6045",
+    "label" : "Commander Boots",
+    "cost" : "275",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Bonny Curls",
+    "category" : "paper_item",
+    "id" : "1151",
+    "label" : "The Bonny Curls",
+    "cost" : "400",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Commander Coat",
+    "category" : "paper_item",
+    "id" : "24231",
+    "label" : "Commander Coat",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Diva Glam Eyes",
+    "category" : "paper_item",
+    "id" : "2108",
+    "label" : "Diva Glam Eyes",
+    "cost" : "150",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Kitty Cat Eyes",
+    "category" : "paper_item",
+    "id" : "2109",
+    "label" : "Kitty Cat Eyes",
+    "cost" : "150",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Wide Awake Eyes",
+    "category" : "paper_item",
+    "id" : "2110",
+    "label" : "Wide Awake Eyes",
+    "cost" : "150",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Starlet Eyes",
+    "category" : "paper_item",
+    "id" : "2111",
+    "label" : "Starlet Eyes",
+    "cost" : "150",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Apron Blacksmith",
+    "category" : "paper_item",
+    "id" : "798",
+    "label" : "Apron Blacksmith",
+    "cost" : "100",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Shadow Tail",
+    "category" : "paper_item",
+    "id" : "1925",
+    "label" : "The Shadow Tail",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Lemon Button Blouse",
+    "category" : "paper_item",
+    "id" : "24207",
+    "label" : "Lemon Button Blouse",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Leopard Print Scarf",
+    "category" : "paper_item",
+    "id" : "3217",
+    "label" : "Leopard Print Scarf",
+    "cost" : "150",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Sparkle Sneakers",
+    "category" : "paper_item",
+    "id" : "6234",
+    "label" : "Sparkle Sneakers",
+    "cost" : "250",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Shadowy Spike",
+    "category" : "paper_item",
+    "id" : "1929",
+    "label" : "The Shadowy Spike",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Spider Poof",
+    "category" : "paper_item",
+    "id" : "1930",
+    "label" : "The Spider Poof",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Halloween Tee",
+    "category" : "paper_item",
+    "id" : "24210",
+    "label" : "Halloween Tee",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Happy Punk O'Ween",
+    "category" : "paper_item",
+    "id" : "24211",
+    "label" : "Happy Punk O'Ween",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Jagged Purple Necklace",
+    "category" : "paper_item",
+    "id" : "3218",
+    "label" : "Jagged Purple Necklace",
+    "cost" : "100",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Surf Star",
+    "category" : "paper_item",
+    "id" : "1926",
+    "label" : "The Surf Star",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Fall Leather Jacket",
+    "category" : "paper_item",
+    "id" : "24208",
+    "label" : "Fall Leather Jacket",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Sneaky Sneakers",
+    "category" : "paper_item",
+    "id" : "6235",
+    "label" : "Sneaky Sneakers",
+    "cost" : "250",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Villain Do",
+    "category" : "paper_item",
+    "id" : "1715",
+    "label" : "The Villain Do",
+    "cost" : "150",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Frankenpenguin Hat",
+    "category" : "paper_item",
+    "id" : "1013",
+    "label" : "Frankenpenguin Hat",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Frankenpenguin Costu",
+    "category" : "paper_item",
+    "id" : "4016",
+    "label" : "Frankenpenguin Costu",
+    "cost" : "450",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Vampire Grin",
+    "category" : "paper_item",
+    "id" : "2162",
+    "label" : "Vampire Grin",
+    "cost" : "150",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Hair - Faery Wig",
+    "category" : "paper_item",
+    "id" : "1014",
+    "label" : "Hair - Faery Wig",
+    "cost" : "450",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Wings Faery",
+    "category" : "paper_item",
+    "id" : "3006",
+    "label" : "Wings Faery",
+    "cost" : "350",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Faery Costume",
+    "category" : "paper_item",
+    "id" : "4017",
+    "label" : "Faery Costume",
+    "cost" : "550",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Werewolf Ears",
+    "category" : "paper_item",
+    "id" : "1927",
+    "label" : "Werewolf Ears",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Classic Vampire Costume",
+    "category" : "paper_item",
+    "id" : "4966",
+    "label" : "Classic Vampire Costume",
+    "cost" : "200",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Creepy Doll Makeup",
+    "category" : "paper_item",
+    "id" : "2080",
+    "label" : "Creepy Doll Makeup",
+    "cost" : "120",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Skull Mask",
+    "category" : "paper_item",
+    "id" : "2088",
+    "label" : "Skull Mask",
+    "cost" : "250",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Countess Makeup",
+    "category" : "paper_item",
+    "id" : "2129",
+    "label" : "Countess Makeup",
+    "cost" : "150",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Count Mask",
+    "category" : "paper_item",
+    "id" : "2130",
+    "label" : "Count Mask",
+    "cost" : "100",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Mystery",
+    "category" : "paper_item",
+    "id" : "2084",
+    "label" : "The Mystery",
+    "cost" : "100",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Phantom",
+    "category" : "paper_item",
+    "id" : "2086",
+    "label" : "The Phantom",
+    "cost" : "100",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Enchantress",
+    "category" : "paper_item",
+    "id" : "1928",
+    "label" : "The Enchantress",
+    "cost" : "275",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Witch's Broom",
+    "category" : "paper_item",
+    "id" : "5487",
+    "label" : "Witch's Broom",
+    "cost" : "150",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Enchantdress",
+    "category" : "paper_item",
+    "id" : "24209",
+    "label" : "Enchantdress",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Sparkly Amber Shoes",
+    "category" : "paper_item",
+    "id" : "6236",
+    "label" : "Sparkly Amber Shoes",
+    "cost" : "250",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Candy Wing Warmers",
+    "category" : "paper_item",
+    "id" : "5486",
+    "label" : "Candy Wing Warmers",
+    "cost" : "100",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Dragon Costume Blue",
+    "category" : "paper_item",
+    "id" : "4082",
+    "label" : "Dragon Costume Blue",
+    "cost" : "400",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Blue Dragon Feet",
+    "category" : "paper_item",
+    "id" : "6068",
+    "label" : "Blue Dragon Feet",
+    "cost" : "250",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Werewolf Feet",
+    "category" : "paper_item",
+    "id" : "6089",
+    "label" : "Werewolf Feet",
+    "cost" : "250",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Unicorn Hooves",
+    "category" : "paper_item",
+    "id" : "6091",
+    "label" : "Unicorn Hooves",
+    "cost" : "200",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Unicorn Costume",
+    "category" : "paper_item",
+    "id" : "4430",
+    "label" : "Unicorn Costume",
+    "cost" : "530",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Werewolf Costume",
+    "category" : "paper_item",
+    "id" : "4435",
+    "label" : "Werewolf Costume",
+    "cost" : "500",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Werewolf Mask",
+    "category" : "paper_item",
+    "id" : "1307",
+    "label" : "Werewolf Mask",
+    "cost" : "350",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Unicorn Horn",
+    "category" : "paper_item",
+    "id" : "1309",
+    "label" : "Unicorn Horn",
+    "cost" : "150",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Pegasus Wings",
+    "category" : "paper_item",
+    "id" : "3089",
+    "label" : "Pegasus Wings",
+    "cost" : "400",
+    "type" : "4"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Candy Corn Costume",
+    "category" : "paper_item",
+    "id" : "4433",
+    "label" : "Candy Corn Costume",
+    "cost" : "100",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Skeleton Costume",
+    "category" : "paper_item",
+    "id" : "246",
+    "label" : "Skeleton Costume",
+    "cost" : "450",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Kitty Costume",
+    "category" : "paper_item",
+    "id" : "4735",
+    "label" : "Kitty Costume",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Brown Bat Costume",
+    "category" : "paper_item",
+    "id" : "4724",
+    "label" : "Brown Bat Costume",
+    "cost" : "450",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Brown Bat Wings",
+    "category" : "paper_item",
+    "id" : "3135",
+    "label" : "Brown Bat Wings",
+    "cost" : "400",
+    "type" : "4"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Canada",
+    "category" : "paper_item",
+    "id" : "500",
+    "label" : "Canada",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "USA",
+    "category" : "paper_item",
+    "id" : "501",
+    "label" : "USA",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Australia",
+    "category" : "paper_item",
+    "id" : "502",
+    "label" : "Australia",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "United Kingdom",
+    "category" : "paper_item",
+    "id" : "503",
+    "label" : "United Kingdom",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Belgium",
+    "category" : "paper_item",
+    "id" : "504",
+    "label" : "Belgium",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Brazil",
+    "category" : "paper_item",
+    "id" : "505",
+    "label" : "Brazil",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "China",
+    "category" : "paper_item",
+    "id" : "506",
+    "label" : "China",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Denmark",
+    "category" : "paper_item",
+    "id" : "507",
+    "label" : "Denmark",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Finland",
+    "category" : "paper_item",
+    "id" : "508",
+    "label" : "Finland",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "France",
+    "category" : "paper_item",
+    "id" : "509",
+    "label" : "France",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Germany",
+    "category" : "paper_item",
+    "id" : "510",
+    "label" : "Germany",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Israel",
+    "category" : "paper_item",
+    "id" : "511",
+    "label" : "Israel",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Japan",
+    "category" : "paper_item",
+    "id" : "512",
+    "label" : "Japan",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Korea",
+    "category" : "paper_item",
+    "id" : "513",
+    "label" : "Korea",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Netherlands",
+    "category" : "paper_item",
+    "id" : "514",
+    "label" : "Netherlands",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Norway",
+    "category" : "paper_item",
+    "id" : "515",
+    "label" : "Norway",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Poland",
+    "category" : "paper_item",
+    "id" : "516",
+    "label" : "Poland",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Russia",
+    "category" : "paper_item",
+    "id" : "517",
+    "label" : "Russia",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Spain",
+    "category" : "paper_item",
+    "id" : "518",
+    "label" : "Spain",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Sweden",
+    "category" : "paper_item",
+    "id" : "519",
+    "label" : "Sweden",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Switzerland",
+    "category" : "paper_item",
+    "id" : "520",
+    "label" : "Switzerland",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Turkey",
+    "category" : "paper_item",
+    "id" : "521",
+    "label" : "Turkey",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Mexico",
+    "category" : "paper_item",
+    "id" : "522",
+    "label" : "Mexico",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "New Zealand",
+    "category" : "paper_item",
+    "id" : "523",
+    "label" : "New Zealand",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Ireland",
+    "category" : "paper_item",
+    "id" : "524",
+    "label" : "Ireland",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Portugal",
+    "category" : "paper_item",
+    "id" : "525",
+    "label" : "Portugal",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "South Africa",
+    "category" : "paper_item",
+    "id" : "526",
+    "label" : "South Africa",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "India",
+    "category" : "paper_item",
+    "id" : "527",
+    "label" : "India",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Italy",
+    "category" : "paper_item",
+    "id" : "528",
+    "label" : "Italy",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Belize",
+    "category" : "paper_item",
+    "id" : "529",
+    "label" : "Belize",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Egypt",
+    "category" : "paper_item",
+    "id" : "530",
+    "label" : "Egypt",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Hungary",
+    "category" : "paper_item",
+    "id" : "531",
+    "label" : "Hungary",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Argentina",
+    "category" : "paper_item",
+    "id" : "533",
+    "label" : "Argentina",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Jamaica",
+    "category" : "paper_item",
+    "id" : "534",
+    "label" : "Jamaica",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Chile",
+    "category" : "paper_item",
+    "id" : "535",
+    "label" : "Chile",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Colombia",
+    "category" : "paper_item",
+    "id" : "536",
+    "label" : "Colombia",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Puerto Rico",
+    "category" : "paper_item",
+    "id" : "537",
+    "label" : "Puerto Rico",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Peru",
+    "category" : "paper_item",
+    "id" : "538",
+    "label" : "Peru",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Venezuela",
+    "category" : "paper_item",
+    "id" : "539",
+    "label" : "Venezuela",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Costa Rica",
+    "category" : "paper_item",
+    "id" : "540",
+    "label" : "Costa Rica",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Guatemala",
+    "category" : "paper_item",
+    "id" : "541",
+    "label" : "Guatemala",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Singapore",
+    "category" : "paper_item",
+    "id" : "542",
+    "label" : "Singapore",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Malaysia",
+    "category" : "paper_item",
+    "id" : "543",
+    "label" : "Malaysia",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Philippines",
+    "category" : "paper_item",
+    "id" : "544",
+    "label" : "Philippines",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Haiti",
+    "category" : "paper_item",
+    "id" : "545",
+    "label" : "Haiti",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Dominican Republic",
+    "category" : "paper_item",
+    "id" : "546",
+    "label" : "Dominican Republic",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Uruguay",
+    "category" : "paper_item",
+    "id" : "547",
+    "label" : "Uruguay",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Ecuador",
+    "category" : "paper_item",
+    "id" : "548",
+    "label" : "Ecuador",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Liechtenstein",
+    "category" : "paper_item",
+    "id" : "7095",
+    "label" : "Liechtenstein",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Austria",
+    "category" : "paper_item",
+    "id" : "7096",
+    "label" : "Austria",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Romania",
+    "category" : "paper_item",
+    "id" : "7148",
+    "label" : "Romania",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Greece",
+    "category" : "paper_item",
+    "id" : "7182",
+    "label" : "Greece",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Croatia",
+    "category" : "paper_item",
+    "id" : "7183",
+    "label" : "Croatia",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Czech Republic",
+    "category" : "paper_item",
+    "id" : "7184",
+    "label" : "Czech Republic",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Pakistan",
+    "category" : "paper_item",
+    "id" : "7185",
+    "label" : "Pakistan",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Latvia",
+    "category" : "paper_item",
+    "id" : "7186",
+    "label" : "Latvia",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Slovenia",
+    "category" : "paper_item",
+    "id" : "7187",
+    "label" : "Slovenia",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Gibraltar",
+    "category" : "paper_item",
+    "id" : "7188",
+    "label" : "Gibraltar",
+    "cost" : "20",
+    "type" : "8"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Malta",
+    "category" : "paper_item",
+    "id" : "7189",
+    "label" : "Malta",
+    "cost" : "20",
+    "type" : "8"
+  } ],
+  "components" : [ {
+    "name" : "penstyle_fc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/464f6de6-28fb-47ea-8d00-7f8ae628116a_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page01",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Blue",
+        "originX" : 307,
+        "originY" : 451,
+        "width" : 75,
+        "height" : 89,
+        "configurator_id" : 1,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Green",
+        "originX" : 126,
+        "originY" : 72,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 2,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pink",
+        "originX" : 216,
+        "originY" : 72,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 3,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Black",
+        "originX" : 305,
+        "originY" : 72,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 4,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red",
+        "originX" : 126,
+        "originY" : 356,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 5,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Orange",
+        "originX" : 216,
+        "originY" : 356,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 6,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Yellow",
+        "originX" : 305,
+        "originY" : 356,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 7,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Dark Purple",
+        "originX" : 126,
+        "originY" : 449,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 8,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Brown",
+        "originX" : 216,
+        "originY" : 449,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 9,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Peach",
+        "originX" : 126,
+        "originY" : 165,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 10,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Dark Green",
+        "originX" : 216,
+        "originY" : 165,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 11,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Light Blue",
+        "originX" : 305,
+        "originY" : 165,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 12,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Lime Green",
+        "originX" : 126,
+        "originY" : 257,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 13,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Aqua",
+        "originX" : 216,
+        "originY" : 257,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 15,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Arctic White",
+        "originX" : 305,
+        "originY" : 257,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 16,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/7b177a2e-33b7-41fa-b397-768ac8471a2e_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page02",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Blue",
+        "originX" : -190,
+        "originY" : 451,
+        "width" : 75,
+        "height" : 89,
+        "configurator_id" : 1,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Green",
+        "originX" : -371,
+        "originY" : 72,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 2,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pink",
+        "originX" : -281,
+        "originY" : 72,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 3,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Black",
+        "originX" : -192,
+        "originY" : 72,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 4,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red",
+        "originX" : -371,
+        "originY" : 356,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 5,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Orange",
+        "originX" : -281,
+        "originY" : 356,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 6,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Yellow",
+        "originX" : -192,
+        "originY" : 356,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 7,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Dark Purple",
+        "originX" : -371,
+        "originY" : 449,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 8,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Brown",
+        "originX" : -281,
+        "originY" : 449,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 9,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Peach",
+        "originX" : -371,
+        "originY" : 165,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 10,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Dark Green",
+        "originX" : -281,
+        "originY" : 165,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 11,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Light Blue",
+        "originX" : -192,
+        "originY" : 165,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 12,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Lime Green",
+        "originX" : -371,
+        "originY" : 257,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 13,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Aqua",
+        "originX" : -281,
+        "originY" : 257,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 15,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Arctic White",
+        "originX" : -192,
+        "originY" : 257,
+        "width" : 76,
+        "height" : 90,
+        "configurator_id" : 16,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/7b177a2e-33b7-41fa-b397-768ac8471a2e_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page03",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Ancient Cavern",
+        "originX" : 98,
+        "originY" : 309,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9157,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Adventure Background",
+        "originX" : 267,
+        "originY" : 309,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9061,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pink Flamingos",
+        "originX" : 98,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9283,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Autumn Plaid Background",
+        "originX" : 267,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9284,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/0fea70c7-7eca-4444-a0e2-82fde9c9f1f9_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page04",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Eerie Library Background",
+        "originX" : 108,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9282,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Ghostly Gates Background",
+        "originX" : 280,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9281,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Ghost Background",
+        "originX" : 108,
+        "originY" : 309,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9044,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Trick Or Treat BG",
+        "originX" : 280,
+        "originY" : 309,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9111,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Ancient Cavern",
+        "originX" : -399,
+        "originY" : 309,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9157,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Adventure Background",
+        "originX" : -230,
+        "originY" : 309,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9061,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pink Flamingos",
+        "originX" : -399,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9283,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Autumn Plaid Background",
+        "originX" : -230,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 9284,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/0fea70c7-7eca-4444-a0e2-82fde9c9f1f9_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page05",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9afca240-a705-451f-a364-f69695bc7287_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page06",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Butterfly T-Shirt",
+        "originX" : 129,
+        "originY" : 306,
+        "width" : 97,
+        "height" : 115,
+        "configurator_id" : 203,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Star T-Shirt",
+        "originX" : 262,
+        "originY" : 182,
+        "width" : 97,
+        "height" : 115,
+        "configurator_id" : 210,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Green Ball Cap",
+        "originX" : 262,
+        "originY" : 59,
+        "width" : 97,
+        "height" : 115,
+        "configurator_id" : 1539,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Baseball Glove",
+        "originX" : 262,
+        "originY" : 306,
+        "width" : 97,
+        "height" : 115,
+        "configurator_id" : 717,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Funster",
+        "originX" : 129,
+        "originY" : 59,
+        "width" : 97,
+        "height" : 115,
+        "configurator_id" : 653,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pink Purse",
+        "originX" : 129,
+        "originY" : 182,
+        "width" : 97,
+        "height" : 115,
+        "configurator_id" : 713,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red Bandana",
+        "originX" : 262,
+        "originY" : 429,
+        "width" : 97,
+        "height" : 115,
+        "configurator_id" : 3154,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9afca240-a705-451f-a364-f69695bc7287_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page07",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/751d2e7f-c918-4bca-b9cf-822e5197e8da_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page08",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Straw Fedora",
+        "originX" : 284,
+        "originY" : 51,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1936,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Popstar",
+        "originX" : 100,
+        "originY" : 52,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1938,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Plaid Hoodie Outfit",
+        "originX" : 271,
+        "originY" : 204,
+        "width" : 150,
+        "height" : 169,
+        "configurator_id" : 24215,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Salty Dog Outfit",
+        "originX" : 85,
+        "originY" : 205,
+        "width" : 148,
+        "height" : 170,
+        "configurator_id" : 24218,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Black Kicks",
+        "originX" : 285,
+        "originY" : 406,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 6237,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pumpkin Sneakers",
+        "originX" : 98,
+        "originY" : 407,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 6239,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/751d2e7f-c918-4bca-b9cf-822e5197e8da_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page09",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/6a7cbf13-f0d4-4f22-b072-8c28b35a441b_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page10",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/6a7cbf13-f0d4-4f22-b072-8c28b35a441b_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page11",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Strawberry Braid",
+        "originX" : 268,
+        "originY" : 34,
+        "width" : 134,
+        "height" : 158,
+        "configurator_id" : 1937,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Savvy",
+        "originX" : 79,
+        "originY" : 180,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1939,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Autumn Floral Outfit",
+        "originX" : 259,
+        "originY" : 207,
+        "width" : 151,
+        "height" : 162,
+        "configurator_id" : 24216,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "High Seas Fashion",
+        "originX" : 62,
+        "originY" : 325,
+        "width" : 150,
+        "height" : 167,
+        "configurator_id" : 24217,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Grey Glasses",
+        "originX" : 85,
+        "originY" : 45,
+        "width" : 118,
+        "height" : 125,
+        "configurator_id" : 2164,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Black Flats",
+        "originX" : 267,
+        "originY" : 382,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 6240,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/e7eb6b71-0032-453b-9776-77ebefa4ecd0_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page12",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Strawberry Braid",
+        "originX" : -228,
+        "originY" : 34,
+        "width" : 134,
+        "height" : 158,
+        "configurator_id" : 1937,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Savvy",
+        "originX" : -418,
+        "originY" : 180,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1939,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Autumn Floral Outfit",
+        "originX" : -238,
+        "originY" : 207,
+        "width" : 151,
+        "height" : 162,
+        "configurator_id" : 24216,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "High Seas Fashion",
+        "originX" : -435,
+        "originY" : 325,
+        "width" : 150,
+        "height" : 167,
+        "configurator_id" : 24217,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Grey Glasses",
+        "originX" : -412,
+        "originY" : 45,
+        "width" : 118,
+        "height" : 125,
+        "configurator_id" : 2164,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Black Flats",
+        "originX" : -230,
+        "originY" : 382,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 6240,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/e7eb6b71-0032-453b-9776-77ebefa4ecd0_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page13",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Wheel Necklace",
+        "originX" : 290,
+        "originY" : 380,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3221,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Leather Purse",
+        "originX" : 274,
+        "originY" : 138,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3225,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Houndstooth Bag",
+        "originX" : 86,
+        "originY" : 321,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3226,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Plaid Shell Purse",
+        "originX" : 55,
+        "originY" : 86,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3227,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/c66740b7-18cd-44d6-8bb4-dd0984a423b1_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page14",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Wheel Necklace",
+        "originX" : -207,
+        "originY" : 380,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3221,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Autumn Scarf",
+        "originX" : 99,
+        "originY" : 138,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3222,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Leather Purse",
+        "originX" : -223,
+        "originY" : 138,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3225,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Houndstooth Bag",
+        "originX" : -411,
+        "originY" : 321,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3226,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Plaid Shell Purse",
+        "originX" : -442,
+        "originY" : 86,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3227,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Anchor Charm",
+        "originX" : 294,
+        "originY" : 86,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5489,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Puffle Umbrella",
+        "originX" : 296,
+        "originY" : 321,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5491,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Slider Cell",
+        "originX" : 93,
+        "originY" : 380,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5506,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/c66740b7-18cd-44d6-8bb4-dd0984a423b1_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page15",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Pearl",
+        "originX" : 260,
+        "originY" : 44,
+        "width" : 133,
+        "height" : 168,
+        "configurator_id" : 1941,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Paradise Punk",
+        "originX" : 67,
+        "originY" : 109,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1943,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pearl Mermaid Costume",
+        "originX" : 255,
+        "originY" : 241,
+        "width" : 144,
+        "height" : 165,
+        "configurator_id" : 24220,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Merguin Fin",
+        "originX" : 53,
+        "originY" : 266,
+        "width" : 143,
+        "height" : 156,
+        "configurator_id" : 24224,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "String of Shells",
+        "originX" : 262,
+        "originY" : 425,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3224,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/fb0d3e86-4052-4c0d-802a-60f6311c2099_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page16",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Watermelon Mohawk",
+        "originX" : 267,
+        "originY" : 72,
+        "width" : 159,
+        "height" : 185,
+        "configurator_id" : 1445,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Pearl",
+        "originX" : -237,
+        "originY" : 44,
+        "width" : 133,
+        "height" : 168,
+        "configurator_id" : 1941,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Paradise Punk",
+        "originX" : -430,
+        "originY" : 109,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1943,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pearl Mermaid Costume",
+        "originX" : -242,
+        "originY" : 241,
+        "width" : 144,
+        "height" : 165,
+        "configurator_id" : 24220,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Lost Sailor's Outfit",
+        "originX" : 272,
+        "originY" : 276,
+        "width" : 143,
+        "height" : 165,
+        "configurator_id" : 24223,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Merguin Fin",
+        "originX" : -444,
+        "originY" : 266,
+        "width" : 143,
+        "height" : 156,
+        "configurator_id" : 24224,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Island Scraps",
+        "originX" : 57,
+        "originY" : 194,
+        "width" : 157,
+        "height" : 172,
+        "configurator_id" : 24226,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Rascal",
+        "originX" : 74,
+        "originY" : 48,
+        "width" : 118,
+        "height" : 124,
+        "configurator_id" : 1282,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "String of Shells",
+        "originX" : -235,
+        "originY" : 425,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3224,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Leather Bangle",
+        "originX" : 72,
+        "originY" : 395,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5490,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/fb0d3e86-4052-4c0d-802a-60f6311c2099_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page17",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Continental",
+        "originX" : 206,
+        "originY" : 74,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1951,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "First Maiden Outfit",
+        "originX" : 267,
+        "originY" : 315,
+        "width" : 142,
+        "height" : 166,
+        "configurator_id" : 24219,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Captain's Greatcoat",
+        "originX" : 62,
+        "originY" : 236,
+        "width" : 151,
+        "height" : 170,
+        "configurator_id" : 24222,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/cdaa733c-7c5b-437b-b6eb-5ea5fc5b2be4_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page18",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Swabbie",
+        "originX" : 264,
+        "originY" : 138,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1944,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Bosun",
+        "originX" : 62,
+        "originY" : 138,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1945,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Continental",
+        "originX" : -291,
+        "originY" : 74,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1951,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "First Maiden Outfit",
+        "originX" : -230,
+        "originY" : 315,
+        "width" : 142,
+        "height" : 166,
+        "configurator_id" : 24219,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Ship Shape Outfit",
+        "originX" : 245,
+        "originY" : 315,
+        "width" : 155,
+        "height" : 171,
+        "configurator_id" : 24221,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Captain's Greatcoat",
+        "originX" : -435,
+        "originY" : 236,
+        "width" : 151,
+        "height" : 170,
+        "configurator_id" : 24222,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pirette",
+        "originX" : 46,
+        "originY" : 322,
+        "width" : 148,
+        "height" : 172,
+        "configurator_id" : 24225,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/cdaa733c-7c5b-437b-b6eb-5ea5fc5b2be4_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page19",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Navy Officer",
+        "originX" : 102,
+        "originY" : 98,
+        "width" : 130,
+        "height" : 147,
+        "configurator_id" : 1279,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Navy Suit",
+        "originX" : 85,
+        "originY" : 301,
+        "width" : 150,
+        "height" : 168,
+        "configurator_id" : 4387,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Seafarer's Gown",
+        "originX" : 270,
+        "originY" : 291,
+        "width" : 154,
+        "height" : 177,
+        "configurator_id" : 4225,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Bonny Curls",
+        "originX" : 286,
+        "originY" : 105,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1151,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/f872d372-1a44-4aed-b87e-7b951c2e0116_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page20",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Shipshape",
+        "originX" : 175,
+        "originY" : 84,
+        "width" : 135,
+        "height" : 158,
+        "configurator_id" : 1276,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Navy Officer",
+        "originX" : -395,
+        "originY" : 98,
+        "width" : 130,
+        "height" : 147,
+        "configurator_id" : 1279,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Navy Suit",
+        "originX" : -412,
+        "originY" : 301,
+        "width" : 150,
+        "height" : 168,
+        "configurator_id" : 4387,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Seafarer's Gown",
+        "originX" : -227,
+        "originY" : 291,
+        "width" : 154,
+        "height" : 177,
+        "configurator_id" : 4225,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Commander's Boots",
+        "originX" : 176,
+        "originY" : 422,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 6045,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Bonny Curls",
+        "originX" : -211,
+        "originY" : 105,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1151,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Commander Coat",
+        "originX" : 148,
+        "originY" : 224,
+        "width" : 171,
+        "height" : 182,
+        "configurator_id" : 24231,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/f872d372-1a44-4aed-b87e-7b951c2e0116_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page21",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Blacksmith Apron",
+        "originX" : 35,
+        "originY" : 92,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 798,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9aa757fb-0845-425b-b066-0f3ac9000316_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page22",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Diva Glam Eyes",
+        "originX" : 49,
+        "originY" : 330,
+        "width" : 215,
+        "height" : 215,
+        "configurator_id" : 2108,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Kitty Cat Eyes",
+        "originX" : 54,
+        "originY" : 128,
+        "width" : 202,
+        "height" : 202,
+        "configurator_id" : 2109,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Wide Awake Eyes",
+        "originX" : 218,
+        "originY" : 119,
+        "width" : 235,
+        "height" : 235,
+        "configurator_id" : 2110,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Starlet Eyes",
+        "originX" : 232,
+        "originY" : 334,
+        "width" : 210,
+        "height" : 210,
+        "configurator_id" : 2111,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blacksmith Apron",
+        "originX" : -462,
+        "originY" : 92,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 798,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9aa757fb-0845-425b-b066-0f3ac9000316_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page23",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Shadow Tail",
+        "originX" : 88,
+        "originY" : 112,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1925,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Lemon Button Blouse",
+        "originX" : 218,
+        "originY" : 18,
+        "width" : 231,
+        "height" : 235,
+        "configurator_id" : 24207,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Leopard Print Scarf",
+        "originX" : 52,
+        "originY" : 265,
+        "width" : 196,
+        "height" : 196,
+        "configurator_id" : 3217,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sparkle Sneakers",
+        "originX" : 273,
+        "originY" : 328,
+        "width" : 118,
+        "height" : 110,
+        "configurator_id" : 6234,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/68d938bb-f798-4259-b2b1-81c9d7e5fbba_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page24",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Shadow Tail",
+        "originX" : -409,
+        "originY" : 112,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1925,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Lemon Button Blouse",
+        "originX" : -278,
+        "originY" : 18,
+        "width" : 231,
+        "height" : 235,
+        "configurator_id" : 24207,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Leopard Print Scarf",
+        "originX" : -445,
+        "originY" : 265,
+        "width" : 196,
+        "height" : 196,
+        "configurator_id" : 3217,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sparkle Sneakers",
+        "originX" : -224,
+        "originY" : 328,
+        "width" : 118,
+        "height" : 110,
+        "configurator_id" : 6234,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/68d938bb-f798-4259-b2b1-81c9d7e5fbba_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page25",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/3a4ed4ba-7e59-4951-9cb4-9432671d9644_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page26",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Shadowy Spike",
+        "originX" : 294,
+        "originY" : 81,
+        "width" : 118,
+        "height" : 122,
+        "configurator_id" : 1929,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Spider Poof",
+        "originX" : 88,
+        "originY" : 55,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1930,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Halloween Tee",
+        "originX" : 246,
+        "originY" : 207,
+        "width" : 229,
+        "height" : 231,
+        "configurator_id" : 24210,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Happy Punk O'Ween",
+        "originX" : 33,
+        "originY" : 312,
+        "width" : 238,
+        "height" : 238,
+        "configurator_id" : 24211,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Jagged Purple Necklace",
+        "originX" : 90,
+        "originY" : 252,
+        "width" : 118,
+        "height" : 105,
+        "configurator_id" : 3218,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/3a4ed4ba-7e59-4951-9cb4-9432671d9644_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page27",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/c984d2d2-7141-4341-9506-d173fad68e9e_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page28",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Surf Star",
+        "originX" : 188,
+        "originY" : 57,
+        "width" : 118,
+        "height" : 122,
+        "configurator_id" : 1926,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Fall Leather Jacket",
+        "originX" : 155,
+        "originY" : 188,
+        "width" : 192,
+        "height" : 199,
+        "configurator_id" : 24208,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sneaky Sneakers",
+        "originX" : 192,
+        "originY" : 418,
+        "width" : 118,
+        "height" : 119,
+        "configurator_id" : 6235,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/c984d2d2-7141-4341-9506-d173fad68e9e_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page29",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Villain Do",
+        "originX" : 87,
+        "originY" : 127,
+        "width" : 118,
+        "height" : 126,
+        "configurator_id" : 1715,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Frankenpenguin Hat",
+        "originX" : 279,
+        "originY" : 126,
+        "width" : 118,
+        "height" : 128,
+        "configurator_id" : 1013,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Frankenpenguin Costume",
+        "originX" : 274,
+        "originY" : 279,
+        "width" : 142,
+        "height" : 164,
+        "configurator_id" : 4016,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Classic Vampire Costume",
+        "originX" : 76,
+        "originY" : 279,
+        "width" : 139,
+        "height" : 172,
+        "configurator_id" : 4966,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/284b5a4e-fabc-4af8-ac9e-ee5d5a8f926e_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page30",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Villain Do",
+        "originX" : -410,
+        "originY" : 127,
+        "width" : 118,
+        "height" : 126,
+        "configurator_id" : 1715,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Frankenpenguin Hat",
+        "originX" : -218,
+        "originY" : 126,
+        "width" : 118,
+        "height" : 128,
+        "configurator_id" : 1013,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Frankenpenguin Costume",
+        "originX" : -223,
+        "originY" : 279,
+        "width" : 142,
+        "height" : 164,
+        "configurator_id" : 4016,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Vampire Grin",
+        "originX" : 303,
+        "originY" : 272,
+        "width" : 118,
+        "height" : 126,
+        "configurator_id" : 2162,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Faery Hair",
+        "originX" : 112,
+        "originY" : 82,
+        "width" : 118,
+        "height" : 117,
+        "configurator_id" : 1014,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Faery Wings",
+        "originX" : 118,
+        "originY" : 373,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3006,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Faery Costume",
+        "originX" : 115,
+        "originY" : 226,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 4017,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Werewolf Ears",
+        "originX" : 302,
+        "originY" : 118,
+        "width" : 118,
+        "height" : 125,
+        "configurator_id" : 1927,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Classic Vampire Costume",
+        "originX" : -421,
+        "originY" : 279,
+        "width" : 139,
+        "height" : 172,
+        "configurator_id" : 4966,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/284b5a4e-fabc-4af8-ac9e-ee5d5a8f926e_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page31",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Creepy Doll Makeup",
+        "originX" : 148,
+        "originY" : 78,
+        "width" : 118,
+        "height" : 122,
+        "configurator_id" : 2080,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Countess Makeup",
+        "originX" : 69,
+        "originY" : 411,
+        "width" : 118,
+        "height" : 122,
+        "configurator_id" : 2129,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Count Mask",
+        "originX" : 282,
+        "originY" : 266,
+        "width" : 118,
+        "height" : 124,
+        "configurator_id" : 2130,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/a875e8ae-e263-4616-af75-272208fc72e5_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page32",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Creepy Doll Makeup",
+        "originX" : -349,
+        "originY" : 78,
+        "width" : 118,
+        "height" : 122,
+        "configurator_id" : 2080,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Skull Mask",
+        "originX" : 311,
+        "originY" : 79,
+        "width" : 118,
+        "height" : 128,
+        "configurator_id" : 2088,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Countess Makeup",
+        "originX" : -428,
+        "originY" : 411,
+        "width" : 118,
+        "height" : 122,
+        "configurator_id" : 2129,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Count Mask",
+        "originX" : -215,
+        "originY" : 266,
+        "width" : 118,
+        "height" : 124,
+        "configurator_id" : 2130,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Mystery",
+        "originX" : 260,
+        "originY" : 399,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2084,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Phantom",
+        "originX" : 95,
+        "originY" : 146,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2086,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/a875e8ae-e263-4616-af75-272208fc72e5_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page33",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9dd89c7d-76e0-4668-aefb-af3dd177fa11_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page34",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Enchantress",
+        "originX" : 70,
+        "originY" : 63,
+        "width" : 131,
+        "height" : 162,
+        "configurator_id" : 1928,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Witch's Broom",
+        "originX" : 256,
+        "originY" : 184,
+        "width" : 193,
+        "height" : 222,
+        "configurator_id" : 5487,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Enchantdress",
+        "originX" : 27,
+        "originY" : 235,
+        "width" : 205,
+        "height" : 215,
+        "configurator_id" : 24209,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sparkly Amber Shoes",
+        "originX" : 258,
+        "originY" : 474,
+        "width" : 118,
+        "height" : 105,
+        "configurator_id" : 6236,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Candy Wing Warmers",
+        "originX" : 253,
+        "originY" : 73,
+        "width" : 118,
+        "height" : 103,
+        "configurator_id" : 5486,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9dd89c7d-76e0-4668-aefb-af3dd177fa11_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page35",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Unicorn Hooves",
+        "originX" : 262,
+        "originY" : 343,
+        "width" : 118,
+        "height" : 121,
+        "configurator_id" : 6091,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Unicorn Costume",
+        "originX" : 258,
+        "originY" : 115,
+        "width" : 159,
+        "height" : 185,
+        "configurator_id" : 4430,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Unicorn Horn",
+        "originX" : 82,
+        "originY" : 146,
+        "width" : 118,
+        "height" : 121,
+        "configurator_id" : 1309,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pegasus Wings",
+        "originX" : 80,
+        "originY" : 302,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3089,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/6276b268-7f22-4f18-b169-e083c13871f5_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page36",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Blue Dragon Costume",
+        "originX" : 231,
+        "originY" : 55,
+        "width" : 163,
+        "height" : 195,
+        "configurator_id" : 4082,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blue Dragon Feet",
+        "originX" : 263,
+        "originY" : 273,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 6068,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Werewolf Feet",
+        "originX" : 78,
+        "originY" : 416,
+        "width" : 118,
+        "height" : 127,
+        "configurator_id" : 6089,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Unicorn Hooves",
+        "originX" : -235,
+        "originY" : 343,
+        "width" : 118,
+        "height" : 121,
+        "configurator_id" : 6091,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Unicorn Costume",
+        "originX" : -239,
+        "originY" : 115,
+        "width" : 159,
+        "height" : 185,
+        "configurator_id" : 4430,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Werewolf Costume",
+        "originX" : 58,
+        "originY" : 216,
+        "width" : 158,
+        "height" : 178,
+        "configurator_id" : 4435,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Werewolf Mask",
+        "originX" : 77,
+        "originY" : 62,
+        "width" : 118,
+        "height" : 144,
+        "configurator_id" : 1307,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Unicorn Horn",
+        "originX" : -415,
+        "originY" : 146,
+        "width" : 118,
+        "height" : 121,
+        "configurator_id" : 1309,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pegasus Wings",
+        "originX" : -417,
+        "originY" : 302,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3089,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/6276b268-7f22-4f18-b169-e083c13871f5_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page37",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Candy Corn Costume",
+        "originX" : 90,
+        "originY" : 78,
+        "width" : 145,
+        "height" : 184,
+        "configurator_id" : 4433,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Skeleton Costume",
+        "originX" : 259,
+        "originY" : 78,
+        "width" : 152,
+        "height" : 185,
+        "configurator_id" : 246,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Kitty Costume",
+        "originX" : 175,
+        "originY" : 302,
+        "width" : 138,
+        "height" : 172,
+        "configurator_id" : 4735,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9559d9e7-388c-4f2a-a711-d940acbbc558_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page38",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Candy Corn Costume",
+        "originX" : -407,
+        "originY" : 78,
+        "width" : 145,
+        "height" : 184,
+        "configurator_id" : 4433,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Skeleton Costume",
+        "originX" : -238,
+        "originY" : 78,
+        "width" : 152,
+        "height" : 185,
+        "configurator_id" : 246,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Kitty Costume",
+        "originX" : -322,
+        "originY" : 302,
+        "width" : 138,
+        "height" : 172,
+        "configurator_id" : 4735,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Brown Bat Costume",
+        "originX" : 182,
+        "originY" : 98,
+        "width" : 141,
+        "height" : 173,
+        "configurator_id" : 4724,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Brown Bat Wings",
+        "originX" : 195,
+        "originY" : 314,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 3135,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/9559d9e7-388c-4f2a-a711-d940acbbc558_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page39",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Canada",
+        "originX" : 43,
+        "originY" : 89,
+        "width" : 61,
+        "height" : 79,
+        "configurator_id" : 500,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "USA",
+        "originX" : 115,
+        "originY" : 89,
+        "width" : 60,
+        "height" : 82,
+        "configurator_id" : 501,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Australia",
+        "originX" : 185,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 85,
+        "configurator_id" : 502,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "China",
+        "originX" : 185,
+        "originY" : 464,
+        "width" : 59,
+        "height" : 83,
+        "configurator_id" : 506,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Denmark",
+        "originX" : 390,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 90,
+        "configurator_id" : 507,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "France",
+        "originX" : 251,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 86,
+        "configurator_id" : 509,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Germany",
+        "originX" : 251,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 88,
+        "configurator_id" : 510,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Spain",
+        "originX" : 44,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 518,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sweden",
+        "originX" : 115,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 83,
+        "configurator_id" : 519,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Switzerland",
+        "originX" : 185,
+        "originY" : 185,
+        "width" : 60,
+        "height" : 82,
+        "configurator_id" : 520,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Turkey",
+        "originX" : 251,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 521,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Mexico",
+        "originX" : 323,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 76,
+        "configurator_id" : 522,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "New Zealand",
+        "originX" : 388,
+        "originY" : 185,
+        "width" : 64,
+        "height" : 88,
+        "configurator_id" : 523,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Portugal",
+        "originX" : 323,
+        "originY" : 462,
+        "width" : 60,
+        "height" : 81,
+        "configurator_id" : 525,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "India",
+        "originX" : 44,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 527,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Italy",
+        "originX" : 115,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 528,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Belize",
+        "originX" : 185,
+        "originY" : 277,
+        "width" : 60,
+        "height" : 83,
+        "configurator_id" : 529,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Egypt",
+        "originX" : 251,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 530,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Hungary",
+        "originX" : 323,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 81,
+        "configurator_id" : 531,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Argentina",
+        "originX" : 390,
+        "originY" : 277,
+        "width" : 62,
+        "height" : 83,
+        "configurator_id" : 533,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Jamaica",
+        "originX" : 390,
+        "originY" : 459,
+        "width" : 59,
+        "height" : 92,
+        "configurator_id" : 534,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Chile",
+        "originX" : 323,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 86,
+        "configurator_id" : 535,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Puerto Rico",
+        "originX" : 44,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 537,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Peru",
+        "originX" : 115,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 79,
+        "configurator_id" : 538,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Venezuela",
+        "originX" : 185,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 82,
+        "configurator_id" : 539,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Haiti",
+        "originX" : 323,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 82,
+        "configurator_id" : 545,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Dominican Republic",
+        "originX" : 241,
+        "originY" : 463,
+        "width" : 81,
+        "height" : 97,
+        "configurator_id" : 546,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Uruguay",
+        "originX" : 115,
+        "originY" : 464,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 547,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Ecuador",
+        "originX" : 44,
+        "originY" : 464,
+        "width" : 59,
+        "height" : 90,
+        "configurator_id" : 548,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Liechtenstein",
+        "originX" : 388,
+        "originY" : 369,
+        "width" : 65,
+        "height" : 90,
+        "configurator_id" : 7095,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/f7a55040-8ed3-40b3-8071-ff5c11820ec7_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_page40",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Canada",
+        "originX" : -454,
+        "originY" : 89,
+        "width" : 61,
+        "height" : 79,
+        "configurator_id" : 500,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "USA",
+        "originX" : -382,
+        "originY" : 89,
+        "width" : 60,
+        "height" : 82,
+        "configurator_id" : 501,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Australia",
+        "originX" : -312,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 85,
+        "configurator_id" : 502,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "United Kingdom",
+        "originX" : 240,
+        "originY" : 277,
+        "width" : 85,
+        "height" : 89,
+        "configurator_id" : 503,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Belgium",
+        "originX" : 319,
+        "originY" : 278,
+        "width" : 64,
+        "height" : 84,
+        "configurator_id" : 504,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Brazil",
+        "originX" : 391,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 505,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "China",
+        "originX" : -312,
+        "originY" : 464,
+        "width" : 59,
+        "height" : 83,
+        "configurator_id" : 506,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Denmark",
+        "originX" : -107,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 90,
+        "configurator_id" : 507,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Finland",
+        "originX" : 39,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 508,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "France",
+        "originX" : -246,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 86,
+        "configurator_id" : 509,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Germany",
+        "originX" : -246,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 88,
+        "configurator_id" : 510,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Israel",
+        "originX" : 176,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 78,
+        "configurator_id" : 511,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Japan",
+        "originX" : 39,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 79,
+        "configurator_id" : 512,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Korea",
+        "originX" : 108,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 78,
+        "configurator_id" : 513,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Netherlands",
+        "originX" : 176,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 83,
+        "configurator_id" : 514,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Norway",
+        "originX" : 250,
+        "originY" : 465,
+        "width" : 59,
+        "height" : 87,
+        "configurator_id" : 515,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Poland",
+        "originX" : 176,
+        "originY" : 465,
+        "width" : 59,
+        "height" : 89,
+        "configurator_id" : 516,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Russia",
+        "originX" : 103,
+        "originY" : 465,
+        "width" : 68,
+        "height" : 85,
+        "configurator_id" : 517,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Spain",
+        "originX" : -453,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 518,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sweden",
+        "originX" : -382,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 83,
+        "configurator_id" : 519,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Switzerland",
+        "originX" : -312,
+        "originY" : 185,
+        "width" : 60,
+        "height" : 82,
+        "configurator_id" : 520,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Turkey",
+        "originX" : -246,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 521,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Mexico",
+        "originX" : -174,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 76,
+        "configurator_id" : 522,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "New Zealand",
+        "originX" : -109,
+        "originY" : 185,
+        "width" : 64,
+        "height" : 88,
+        "configurator_id" : 523,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Ireland",
+        "originX" : 39,
+        "originY" : 465,
+        "width" : 59,
+        "height" : 93,
+        "configurator_id" : 524,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Portugal",
+        "originX" : -174,
+        "originY" : 462,
+        "width" : 60,
+        "height" : 81,
+        "configurator_id" : 525,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "South Africa",
+        "originX" : 322,
+        "originY" : 465,
+        "width" : 60,
+        "height" : 86,
+        "configurator_id" : 526,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "India",
+        "originX" : -453,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 527,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Italy",
+        "originX" : -382,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 528,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Belize",
+        "originX" : -312,
+        "originY" : 277,
+        "width" : 60,
+        "height" : 83,
+        "configurator_id" : 529,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Egypt",
+        "originX" : -246,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 530,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Hungary",
+        "originX" : -174,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 81,
+        "configurator_id" : 531,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Argentina",
+        "originX" : -107,
+        "originY" : 277,
+        "width" : 62,
+        "height" : 83,
+        "configurator_id" : 533,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Jamaica",
+        "originX" : -107,
+        "originY" : 459,
+        "width" : 59,
+        "height" : 92,
+        "configurator_id" : 534,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Chile",
+        "originX" : -174,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 86,
+        "configurator_id" : 535,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Colombia",
+        "originX" : 39,
+        "originY" : 277,
+        "width" : 59,
+        "height" : 89,
+        "configurator_id" : 536,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Puerto Rico",
+        "originX" : -453,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 537,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Peru",
+        "originX" : -382,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 79,
+        "configurator_id" : 538,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Venezuela",
+        "originX" : -312,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 82,
+        "configurator_id" : 539,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Costa Rica",
+        "originX" : 108,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 83,
+        "configurator_id" : 540,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Guatemala",
+        "originX" : 176,
+        "originY" : 369,
+        "width" : 60,
+        "height" : 84,
+        "configurator_id" : 541,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Singapore",
+        "originX" : 247,
+        "originY" : 369,
+        "width" : 65,
+        "height" : 91,
+        "configurator_id" : 542,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Malaysia",
+        "originX" : 322,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 85,
+        "configurator_id" : 543,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Philippines",
+        "originX" : 387,
+        "originY" : 369,
+        "width" : 68,
+        "height" : 92,
+        "configurator_id" : 544,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Haiti",
+        "originX" : -174,
+        "originY" : 369,
+        "width" : 59,
+        "height" : 82,
+        "configurator_id" : 545,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Dominican Republic",
+        "originX" : -256,
+        "originY" : 463,
+        "width" : 81,
+        "height" : 97,
+        "configurator_id" : 546,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Uruguay",
+        "originX" : -382,
+        "originY" : 464,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 547,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Ecuador",
+        "originX" : -453,
+        "originY" : 464,
+        "width" : 59,
+        "height" : 90,
+        "configurator_id" : 548,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Liechtenstein",
+        "originX" : -109,
+        "originY" : 369,
+        "width" : 65,
+        "height" : 90,
+        "configurator_id" : 7095,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Austria",
+        "originX" : 108,
+        "originY" : 276,
+        "width" : 59,
+        "height" : 84,
+        "configurator_id" : 7096,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Romania",
+        "originX" : 39,
+        "originY" : 369,
+        "width" : 60,
+        "height" : 84,
+        "configurator_id" : 7148,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Greece",
+        "originX" : 108,
+        "originY" : 90,
+        "width" : 59,
+        "height" : 79,
+        "configurator_id" : 7182,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Croatia",
+        "originX" : 176,
+        "originY" : 89,
+        "width" : 60,
+        "height" : 82,
+        "configurator_id" : 7183,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Czech Republic",
+        "originX" : 249,
+        "originY" : 89,
+        "width" : 61,
+        "height" : 91,
+        "configurator_id" : 7184,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pakistan",
+        "originX" : 322,
+        "originY" : 89,
+        "width" : 59,
+        "height" : 85,
+        "configurator_id" : 7185,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Latvia",
+        "originX" : 388,
+        "originY" : 89,
+        "width" : 66,
+        "height" : 78,
+        "configurator_id" : 7186,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Slovenia",
+        "originX" : 250,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 80,
+        "configurator_id" : 7187,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Gibraltar",
+        "originX" : 322,
+        "originY" : 185,
+        "width" : 59,
+        "height" : 83,
+        "configurator_id" : 7188,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Malta",
+        "originX" : 391,
+        "originY" : 186,
+        "width" : 59,
+        "height" : 82,
+        "configurator_id" : 7189,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/f7a55040-8ed3-40b3-8071-ff5c11820ec7_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "penstyle_bc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/penstyle/0a856e3b-138e-4653-9fb1-a65c42331683_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  } ]
+}

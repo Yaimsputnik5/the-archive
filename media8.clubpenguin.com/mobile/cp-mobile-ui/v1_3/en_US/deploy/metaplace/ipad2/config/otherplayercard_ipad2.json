@@ -1,0 +1,253 @@
+{
+    "layout": {
+        "images": [
+            {
+                "image": "otherplayercard_ipad2/avatar_window_frame.png",
+                "name": "avatar_window_frame",
+                "width": 504,
+                "height": 731,
+                "originX": 520,
+                "originY": 19
+            }
+        ],
+        "labels": [
+            {
+                "align": "center",
+                "token": "",
+                "size": "32",
+                "color": "#ffffff",
+                "originY": 76,
+                "width": 438.95,
+                "height": 42,
+                "originX": 557,
+                "name": "noloc_penguin_name_text",
+                "font": "cpBurbankSmallBold"
+            }
+        ],
+        "buttons": [
+            {
+                "height": 40,
+                "originX": 980,
+                "originY": 27,
+                "width": 40,
+                "imageDisabled": "global/close_btn_disabled.png",
+                "imageUp": "global/close_btn_up.png",
+                "imageDown": "global/close_btn_down.png",
+                "name": "close_btn"
+            },
+            {
+                "height": 78,
+                "originX": 528,
+                "originY": 654,
+                "width": 78,
+                "imageDisabled": "otherplayercard_ipad2/addfriend_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/addfriend_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/addfriend_btn_down.png",
+                "name": "addfriend_btn"
+            },
+            {
+                "height": 79,
+                "originX": 690,
+                "originY": 654,
+                "width": 79,
+                "imageDisabled": "otherplayercard_ipad2/home_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/home_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/home_btn_down.png",
+                "name": "home_btn"
+            },
+            {
+                "height": 78,
+                "originX": 773,
+                "originY": 654,
+                "width": 78,
+                "imageDisabled": "otherplayercard_ipad2/ignore_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/ignore_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/ignore_btn_down.png",
+                "name": "ignore_btn"
+            },
+            {
+                "height": 79,
+                "originX": 854,
+                "originY": 654,
+                "width": 79,
+                "imageDisabled": "otherplayercard_ipad2/throwsnowball_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/throwsnowball_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/throwsnowball_btn_down.png",
+                "name": "throwsnowball_btn"
+            },
+            {
+                "height": 79,
+                "originX": 935,
+                "originY": 654,
+                "width": 79,
+                "imageDisabled": "otherplayercard_ipad2/moderator_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/moderator_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/moderator_btn_down.png",
+                "name": "moderator_btn"
+            },
+            {
+                "height": 79,
+                "originX": 608,
+                "originY": 654,
+                "width": 79,
+                "imageDisabled": "otherplayercard_ipad2/teleport_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/teleport_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/teleport_btn_down.png",
+                "name": "teleport_btn"
+            }
+        ],
+        "frames": [
+            {
+                "originY": 143,
+                "height": 480,
+                "originX": 533,
+                "name": "avatar_portrait_frame",
+                "width": 480
+            },
+            {
+                "originY": 128,
+                "height": 475,
+                "originX": 532,
+                "name": "bkg_frame",
+                "width": 475
+            }
+        ]
+    },
+    "components": [
+        {
+            "name": "snowball_notification",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "token": "otherplayercard_ipad2.snowball_notification.threw_text",
+                        "size": "18",
+                        "color": "#013264",
+                        "originY": 39.5,
+                        "width": 323,
+                        "height": 52.45,
+                        "originX": 91.45000000000005,
+                        "name": "threw_text",
+                        "font": "cpBurbankSmallBold"
+                    },
+                    {
+                        "align": "center",
+                        "token": "otherplayercard_ipad2.snowball_notification.snowball_player_name",
+                        "size": "26",
+                        "color": "#013264",
+                        "originY": 79.5,
+                        "width": 299.3,
+                        "height": 34.55,
+                        "originX": 105.10000000000002,
+                        "name": "snowball_player_name",
+                        "font": "cpBurbankSmallBold"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "global/snowball_icon.png",
+                        "name": "snowball_icon",
+                        "width": 77,
+                        "height": 92,
+                        "originX": 15,
+                        "originY": 40
+                    },
+                    {
+                        "image": "otherplayercard_ipad2/snowball_notification_base.png",
+                        "name": "snowball_notification_base",
+                        "width": 427,
+                        "height": 152,
+                        "originX": 0,
+                        "originY": 0
+                    }
+                ]
+            },
+            "height": 152,
+            "originX": 558,
+            "originY": 435,
+            "width": 427
+        }
+    ],
+    "dynamic": {
+        "buttons": [
+            {
+                "height": 79,
+                "originX": 773,
+                "originY": 654,
+                "width": 79,
+                "imageDisabled": "otherplayercard_ipad2/remove_ignore_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/remove_ignore_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/remove_ignore_btn_down.png",
+                "name": "remove_ignore_btn"
+            },
+            {
+                "height": 79,
+                "originX": 527,
+                "originY": 654,
+                "width": 79,
+                "imageDisabled": "otherplayercard_ipad2/removeplayer_btn_disabled.png",
+                "imageUp": "otherplayercard_ipad2/removeplayer_btn_up.png",
+                "imageDown": "otherplayercard_ipad2/removeplayer_btn_down.png",
+                "name": "removeplayer_btn"
+            }
+        ],
+        "images": [
+            {
+                "image": "otherplayercard_ipad2/tap_to_throw.png",
+                "name": "tap_to_throw",
+                "width": 226,
+                "height": 164,
+                "originX": 646,
+                "originY": 241
+            },
+            {
+                "image": "global/lib_memberbadge_level1_icon.png",
+                "name": "lib_memberbadge_level1_icon",
+                "width": 93,
+                "height": 79,
+                "originX": 528,
+                "originY": 46
+            },
+            {
+                "image": "global/lib_memberbadge_level2_icon.png",
+                "name": "lib_memberbadge_level2_icon",
+                "width": 93,
+                "height": 81,
+                "originX": 528,
+                "originY": 46
+            },
+            {
+                "image": "global/lib_memberbadge_level3_icon.png",
+                "name": "lib_memberbadge_level3_icon",
+                "width": 93,
+                "height": 90,
+                "originX": 528,
+                "originY": 46
+            },
+            {
+                "image": "global/lib_memberbadge_level4_icon.png",
+                "name": "lib_memberbadge_level4_icon",
+                "width": 93,
+                "height": 98,
+                "originX": 528,
+                "originY": 46
+            },
+            {
+                "image": "global/lib_memberbadge_level5_icon.png",
+                "name": "lib_memberbadge_level5_icon",
+                "width": 93,
+                "height": 98,
+                "originX": 528,
+                "originY": 46
+            },
+            {
+                "image": "global/lib_memberbadge_star_icon.png",
+                "name": "lib_memberbadge_star_icon",
+                "width": 74,
+                "height": 71,
+                "originX": 539,
+                "originY": 46
+            }
+        ]
+    }
+}

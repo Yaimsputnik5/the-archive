@@ -1,0 +1,284 @@
+{
+    "layout": {
+        "labels": [
+            {
+                "align": "left",
+                "height": 41.6,
+                "size": "32",
+                "color": "#ffffff",
+                "originX": 74,
+                "originY": 620,
+                "token": "",
+                "font": "cpBurbankSmallBold",
+                "name": "noloc_coin_text",
+                "width": 204.95
+            },
+            {
+                "align": "center",
+                "height": 42,
+                "size": "32",
+                "color": "#ffffff",
+                "originX": 37,
+                "originY": 77,
+                "token": "",
+                "font": "cpBurbankSmallBold",
+                "name": "noloc_penguin_name_text",
+                "width": 438.95
+            }
+        ],
+        "frames": [
+            {
+                "originY": 0,
+                "height": 768,
+                "name": "inventory_frame",
+                "originX": 508,
+                "width": 432
+            },
+            {
+                "originY": 124,
+                "height": 480,
+                "name": "avatar_portrait_frame",
+                "originX": 13,
+                "width": 480
+            }
+        ],
+        "images": [
+            {
+                "height": 768,
+                "originX": 510,
+                "width": 514,
+                "originY": 0,
+                "name": "inventory_area",
+                "image": "playercard_ipad2/inventory_area.png"
+            },
+            {
+                "height": 53,
+                "originX": 20,
+                "width": 51,
+                "originY": 616,
+                "name": "coin_icon",
+                "image": "playercard_ipad2/coin_icon.png"
+            },
+            {
+                "height": 768,
+                "originX": 0,
+                "width": 511,
+                "originY": 0,
+                "name": "avatar_window_frame",
+                "image": "playercard_ipad2/avatar_window_frame.png"
+            }
+        ],
+        "buttons": [
+            {
+                "originY": 9,
+                "height": 40,
+                "name": "close_btn",
+                "originX": 967,
+                "imageUp": "global/close_btn_up.png",
+                "imageDown": "global/close_btn_down.png",
+                "imageDisabled": "global/close_btn_disabled.png",
+                "width": 40
+            },
+            {
+                "originY": 679,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_paint_btn_selected.png",
+                "name": "category_paint_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_paint_btn_up.png",
+                "imageDown": "playercard_ipad2/category_paint_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_paint_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 610,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_thumbtack_btn_selected.png",
+                "name": "category_thumbtack_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_thumbtack_btn_up.png",
+                "imageDown": "playercard_ipad2/category_thumbtack_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_thumbtack_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 541,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_bkgds_btn_selected.png",
+                "name": "category_bkgds_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_bkgds_btn_up.png",
+                "imageDown": "playercard_ipad2/category_bkgds_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_bkgds_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 472,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_accessories_btn_selected.png",
+                "name": "category_accessories_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_accessories_btn_up.png",
+                "imageDown": "playercard_ipad2/category_accessories_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_accessories_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 403,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_footwear_btn_selected.png",
+                "name": "category_footwear_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_footwear_btn_up.png",
+                "imageDown": "playercard_ipad2/category_footwear_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_footwear_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 334,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_tops_btn_selected.png",
+                "name": "category_tops_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_tops_btn_up.png",
+                "imageDown": "playercard_ipad2/category_tops_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_tops_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 265,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_neckwear_btn_selected.png",
+                "name": "category_neckwear_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_neckwear_btn_up.png",
+                "imageDown": "playercard_ipad2/category_neckwear_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_neckwear_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 196,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_glasses_btn_selected.png",
+                "name": "category_glasses_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_glasses_btn_up.png",
+                "imageDown": "playercard_ipad2/category_glasses_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_glasses_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 127,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_hats_btn_selected.png",
+                "name": "category_hats_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_hats_btn_up.png",
+                "imageDown": "playercard_ipad2/category_hats_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_hats_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 58,
+                "height": 67,
+                "imageSelected": "playercard_ipad2/category_all_btn_selected.png",
+                "name": "category_all_btn",
+                "originX": 942,
+                "imageUp": "playercard_ipad2/category_all_btn_up.png",
+                "imageDown": "playercard_ipad2/category_all_btn_down.png",
+                "imageDisabled": "playercard_ipad2/category_all_btn_disabled.png",
+                "width": 80
+            },
+            {
+                "originY": 631,
+                "height": 104,
+                "name": "morestylescatalog_btn",
+                "originX": 372,
+                "imageUp": "playercard_ipad2/morestylescatalog_btn_up.png",
+                "imageDown": "playercard_ipad2/morestylescatalog_btn_down.png",
+                "imageDisabled": "playercard_ipad2/morestylescatalog_btn_disabled.png",
+                "width": 109
+            }
+        ]
+    },
+    "dynamic": {
+        "images": [
+            {
+                "height": 29,
+                "originX": 567,
+                "width": 33,
+                "originY": 58,
+                "name": "lib_arrow_sm",
+                "image": "global/lib_arrow_sm.png"
+            },
+            {
+                "height": 59,
+                "originX": 548,
+                "width": 70,
+                "originY": 43,
+                "name": "memberonly_item",
+                "image": "playercard_ipad2/memberonly_item.png"
+            },
+            {
+                "height": 79,
+                "originX": 0,
+                "width": 93,
+                "originY": 42,
+                "name": "lib_memberbadge_level1_icon",
+                "image": "global/lib_memberbadge_level1_icon.png"
+            },
+            {
+                "height": 81,
+                "originX": 0,
+                "width": 93,
+                "originY": 42,
+                "name": "lib_memberbadge_level2_icon",
+                "image": "global/lib_memberbadge_level2_icon.png"
+            },
+            {
+                "height": 90,
+                "originX": 0,
+                "width": 93,
+                "originY": 42,
+                "name": "lib_memberbadge_level3_icon",
+                "image": "global/lib_memberbadge_level3_icon.png"
+            },
+            {
+                "height": 98,
+                "originX": 0,
+                "width": 93,
+                "originY": 42,
+                "name": "lib_memberbadge_level4_icon",
+                "image": "global/lib_memberbadge_level4_icon.png"
+            },
+            {
+                "height": 98,
+                "originX": 0,
+                "width": 93,
+                "originY": 42,
+                "name": "lib_memberbadge_level5_icon",
+                "image": "global/lib_memberbadge_level5_icon.png"
+            },
+            {
+                "height": 71,
+                "originX": 11,
+                "width": 74,
+                "originY": 42,
+                "name": "lib_memberbadge_star_icon",
+                "image": "global/lib_memberbadge_star_icon.png"
+            }
+        ],
+        "buttons": [
+            {
+                "originY": 0,
+                "height": 144,
+                "name": "inventory_item_btn",
+                "originX": 509,
+                "imageUp": "playercard_ipad2/inventory_item_btn_up.png",
+                "imageDown": "playercard_ipad2/inventory_item_btn_down.png",
+                "imageDisabled": "playercard_ipad2/inventory_item_btn_disabled.png",
+                "width": 144
+            }
+        ]
+    }
+}

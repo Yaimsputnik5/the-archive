@@ -1,0 +1,93 @@
+{
+  "namespace": "170201_character_dialogue_login",
+  "project-id": "cpUI",
+  "source-path": "/parties/170201_february/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 2,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "parties/170201_february/170201_character_dialogue_login/close_btn_disabled.png",
+        "imageDown": "parties/170201_february/170201_character_dialogue_login/close_btn_down.png",
+        "imageUp": "parties/170201_february/170201_character_dialogue_login/close_btn_up.png",
+        "name": "close_btn",
+        "originX": 975,
+        "originY": 11,
+        "width": 40
+      },
+      {
+        "autoClose": true,
+        "height": 58,
+        "imageDown": "parties/170201_february/170201_character_dialogue_login/character_ok_btn_down.png",
+        "imageUp": "parties/170201_february/170201_character_dialogue_login/character_ok_btn_up.png",
+        "luaCommand": "player_showDynamicQuestInterface",
+        "luaCommandArgs": "parties/170201_february/170201_partyinterface, parties/170201_february/170201_partyinterfacepanels, parties/170201_february/170201_item_oops",
+        "name": "character_ok_btn",
+        "originX": 715.4,
+        "originY": 678.6,
+        "width": 216
+      }
+    ],
+    "images": [
+      {
+        "height": 250.95,
+        "image": "parties/170201_february/170201_character_dialogue_login/character_speech_bubble.png",
+        "name": "character_speech_bubble",
+        "originX": 209.75,
+        "originY": 490.45,
+        "width": 732.4
+      },
+      {
+        "height": 692.95,
+        "image": "parties/170201_february/170201_character_dialogue_login/character_holder.png",
+        "name": "character_holder",
+        "originX": -123.4,
+        "originY": 73,
+        "width": 1340.4
+      },
+      {
+        "height": 768,
+        "image": "parties/170201_february/170201_character_dialogue_login/character_intro_bg.png",
+        "name": "character_intro_bg",
+        "originX": -170,
+        "originY": 0,
+        "width": 1365
+      }
+    ],
+    "labels": [
+      {
+        "align": "left",
+        "color": "#3e4e56",
+        "font": "cpBurbankSmall",
+        "height": 140,
+        "hint_scale_text": 1.3,
+        "name": "character_text",
+        "originX": 221,
+        "originY": 543.25,
+        "size": 20,
+        "token": "february2017.dialogue.login0104",
+        "width": 708.2
+      },
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 34,
+        "hint_scale_text": 1.3,
+        "name": "character_ok_btn_text",
+        "originX": 748,
+        "originY": 688.1,
+        "size": 20,
+        "token": "c72cfd0b-7fc9-42e9-a039-f84c82b0243c",
+        "width": 152
+      }
+    ]
+  },
+  "name": "170201_character_dialogue_login"
+}

@@ -1,0 +1,219 @@
+{
+    "layout": {
+        "labels": [
+            {
+                "align": "center",
+                "font": "cpBurbankSmallBold",
+                "size": "20",
+                "originY": 118,
+                "width": 771.95,
+                "originX": 122,
+                "color": "#ffffff",
+                "height": 27.5,
+                "name": "parentgate_instructions_text",
+                "token": "parentgate_ipad2.stage.parentgate_instructions_text"
+            },
+            {
+                "align": "center",
+                "font": "cpBurbankSmallBold",
+                "size": "20",
+                "originY": 108,
+                "width": 771.95,
+                "originX": 122,
+                "color": "#ffffff",
+                "height": 57,
+                "name": "parentgate_solveinstructions_text",
+                "token": "parentgate_ipad2.stage.parentgate_solveinstructions_text"
+            },
+            {
+                "align": "center",
+                "font": "cpBurbankSmallBold",
+                "size": "20",
+                "originY": 29,
+                "width": 771.95,
+                "originX": 122,
+                "color": "#ffffff",
+                "height": 27.5,
+                "name": "parentgate_title_text",
+                "token": "parentgate_ipad2.stage.parentgate_title_text"
+            },
+            {
+                "align": "center",
+                "font": "cpBurbankSmallBold",
+                "size": "36",
+                "originY": 169,
+                "width": 638.95,
+                "originX": 198,
+                "color": "#ffffff",
+                "height": 46.3,
+                "name": "parentgate_numbers_text",
+                "token": "parentgate_ipad2.stage.parentgate_numbers_text"
+            }
+        ],
+        "buttons": [
+            {
+                "imageDown": "global/close_btn_down.png",
+                "name": "close_btn",
+                "width": 40,
+                "originX": 971,
+                "height": 40,
+                "imageUp": "global/close_btn_up.png",
+                "originY": 12,
+                "imageDisabled": "global/close_btn_disabled.png"
+            },
+            {
+                "imageDown": "global/back_btn_down.png",
+                "name": "back_btn",
+                "width": 64,
+                "originX": 8,
+                "height": 34,
+                "imageUp": "global/back_btn_up.png",
+                "originY": 15,
+                "imageDisabled": "global/back_btn_disabled.png"
+            }
+        ],
+        "images": [
+            {
+                "image": "global/lib_gen_bkg_header.png",
+                "width": 1024,
+                "originX": 0,
+                "height": 73,
+                "name": "lib_gen_bkg_header",
+                "originY": 0
+            },
+            {
+                "image": "global/blue_bg.png",
+                "width": 1024,
+                "originX": 0,
+                "height": 768,
+                "name": "blue_bg",
+                "originY": 0
+            }
+        ]
+    },
+    "components": [
+        {
+            "layout": {
+                "textFields": [
+                    {
+                        "colorUp": "#cccccc",
+                        "height": 25.15,
+                        "tokenSelected": "parentgate_ipad2.gate_number_input.__common_librarytextlib_inputfield.inputfield_text_selected",
+                        "tokenDisabled": "parentgate_ipad2.gate_number_input.__common_librarytextlib_inputfield.inputfield_text_disabled",
+                        "originX": 6,
+                        "tokenDown": "parentgate_ipad2.gate_number_input.__common_librarytextlib_inputfield.inputfield_text_down",
+                        "fontDown": "cpBurbankSmallBold",
+                        "tokenError": "parentgate_ipad2.gate_number_input.__common_librarytextlib_inputfield.inputfield_text_error",
+                        "fontUp": "cpBurbankSmallBold",
+                        "tokenUp": "parentgate_ipad2.gate_number_input.__common_librarytextlib_inputfield.inputfield_text_up",
+                        "name": "inputfield_text",
+                        "originY": 11,
+                        "alignError": "left",
+                        "alignSelected": "left",
+                        "sizeError": "18",
+                        "alignDisabled": "left",
+                        "sizeSelected": "18",
+                        "alignDown": "left",
+                        "sizeDisabled": "18",
+                        "alignUp": "left",
+                        "sizeDown": "18",
+                        "colorError": "#0052af",
+                        "sizeUp": "18",
+                        "colorSelected": "#0052af",
+                        "fontError": "cpBurbankSmallBold",
+                        "colorDisabled": "#cccccc",
+                        "fontSelected": "cpBurbankSmallBold",
+                        "colorDown": "#cccccc",
+                        "fontDisabled": "cpBurbankSmallBold",
+                        "width": 220
+                    }
+                ]
+            },
+            "width": 233,
+            "originX": 396,
+            "height": 48,
+            "name": "gate_number_input",
+            "originY": 248,
+            "dynamic": {
+                "images": [
+                    {
+                        "image": "global/lib_checkmark_blue.png",
+                        "width": 26,
+                        "originX": 198,
+                        "height": 21,
+                        "name": "lib_checkmark_blue",
+                        "originY": 13
+                    },
+                    {
+                        "image": "global/lib_crossmark_yellow.png",
+                        "width": 21,
+                        "originX": 202,
+                        "height": 21,
+                        "name": "lib_crossmark_yellow",
+                        "originY": 14
+                    },
+                    {
+                        "image": "global/inputfield_up.png",
+                        "nineSliceRectLeft": 10.8,
+                        "nineSliceRectBottom": 34.5,
+                        "width": 233,
+                        "nineSliceRectRight": 219.5,
+                        "originX": 0,
+                        "height": 48,
+                        "name": "inputfield_up",
+                        "originY": 0,
+                        "nineSliceRectTop": 10.5
+                    },
+                    {
+                        "image": "global/inputfield_down.png",
+                        "nineSliceRectLeft": 10,
+                        "nineSliceRectBottom": 34.5,
+                        "width": 233,
+                        "nineSliceRectRight": 220,
+                        "originX": 0,
+                        "height": 48,
+                        "name": "inputfield_down",
+                        "originY": 0,
+                        "nineSliceRectTop": 10.5
+                    },
+                    {
+                        "image": "global/inputfield_selected.png",
+                        "nineSliceRectLeft": 10,
+                        "nineSliceRectBottom": 34.5,
+                        "width": 233,
+                        "nineSliceRectRight": 219.75,
+                        "originX": 0,
+                        "height": 48,
+                        "name": "inputfield_selected",
+                        "originY": 0,
+                        "nineSliceRectTop": 10.5
+                    },
+                    {
+                        "image": "global/inputfield_error.png",
+                        "nineSliceRectLeft": 10.25,
+                        "nineSliceRectBottom": 34.5,
+                        "width": 233,
+                        "nineSliceRectRight": 220,
+                        "originX": 0,
+                        "height": 48,
+                        "name": "inputfield_error",
+                        "originY": 0,
+                        "nineSliceRectTop": 10.5
+                    },
+                    {
+                        "image": "global/inputfield_disabled.png",
+                        "nineSliceRectLeft": 11,
+                        "nineSliceRectBottom": 34.5,
+                        "width": 233,
+                        "nineSliceRectRight": 220,
+                        "originX": 0,
+                        "height": 48,
+                        "name": "inputfield_disabled",
+                        "originY": 0,
+                        "nineSliceRectTop": 10.5
+                    }
+                ]
+            }
+        }
+    ]
+}

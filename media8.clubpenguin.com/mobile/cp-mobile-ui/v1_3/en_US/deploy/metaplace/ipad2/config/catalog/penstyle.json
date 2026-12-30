@@ -1,0 +1,4613 @@
+{
+    "components": [
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page01",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "right",
+                        "font": "cpBurbankSmall",
+                        "name": "only20_page01_text",
+                        "originX": 10.1,
+                        "token": "penstyle.pages_donotdeletecatalog_page01.only20_page01_text",
+                        "width": 115.7,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "16",
+                        "originY": 81
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "name": "colors_everyone_text",
+                        "originX": 14.1,
+                        "token": "penstyle.pages_donotdeletecatalog_page01.colors_everyone_text",
+                        "width": 231.15,
+                        "color": "#ffffff",
+                        "height": 59.6,
+                        "size": "24",
+                        "originY": 9
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmall",
+                        "name": "each_page01_text",
+                        "originX": 148,
+                        "token": "penstyle.pages_donotdeletecatalog_page01.each_page01_text",
+                        "width": 115.7,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "16",
+                        "originY": 81
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page01_bg",
+                        "image": "catalog/penstyle/penstyle_page01_bg.png"
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 101,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "dark_blue_penstyle",
+                        "configurator_id": 1,
+                        "originY": 129
+                    },
+                    {
+                        "originX": 203,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "med_grn_penstyle",
+                        "configurator_id": 2,
+                        "originY": 129
+                    },
+                    {
+                        "originX": 304,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "pink_penstyle",
+                        "configurator_id": 3,
+                        "originY": 129
+                    },
+                    {
+                        "originX": 101,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "pur_penstyle",
+                        "configurator_id": 8,
+                        "originY": 222
+                    },
+                    {
+                        "originX": 203,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "brn_penstyle",
+                        "configurator_id": 9,
+                        "originY": 222
+                    },
+                    {
+                        "originX": 304,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "lt_red_penstyle",
+                        "configurator_id": 10,
+                        "originY": 222
+                    },
+                    {
+                        "originX": 101,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "lt_blue_penstyle",
+                        "configurator_id": 12,
+                        "originY": 315
+                    },
+                    {
+                        "originX": 203,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "lt_grn_penstyle",
+                        "configurator_id": 13,
+                        "originY": 315
+                    },
+                    {
+                        "originX": 304,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "med_blue_penstyle",
+                        "configurator_id": 15,
+                        "originY": 315
+                    },
+                    {
+                        "originX": 101,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "red_penstyle",
+                        "configurator_id": 5,
+                        "originY": 407
+                    },
+                    {
+                        "originX": 203,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "org_penstyle",
+                        "configurator_id": 6,
+                        "originY": 407
+                    },
+                    {
+                        "originX": 304,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "ylw_penstyle",
+                        "configurator_id": 7,
+                        "originY": 407
+                    },
+                    {
+                        "originX": 101,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "blk_penstyle",
+                        "configurator_id": 4,
+                        "originY": 500
+                    },
+                    {
+                        "originX": 203,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "dark_grn_penstyle",
+                        "configurator_id": 11,
+                        "originY": 500
+                    },
+                    {
+                        "originX": 304,
+                        "width": 78,
+                        "configurator_category": "paper_item",
+                        "height": 79,
+                        "name": "wht_penstyle",
+                        "configurator_id": 16,
+                        "originY": 500
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page03",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "right",
+                        "font": "cpBurbankSmall",
+                        "name": "only60_page03_text",
+                        "originX": 13.1,
+                        "token": "penstyle.pages_donotdeletecatalog_page03.only60_page03_text",
+                        "width": 147,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "14",
+                        "originY": 87
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmall",
+                        "name": "each_page03_text",
+                        "originX": 178,
+                        "token": "penstyle.pages_donotdeletecatalog_page03.each_page03_text",
+                        "width": 115.7,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "14",
+                        "originY": 87
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "name": "plycardbkg_everyone_text",
+                        "originX": 15.1,
+                        "token": "penstyle.pages_donotdeletecatalog_page03.plycardbkg_everyone_text",
+                        "width": 233.85,
+                        "color": "#ffffff",
+                        "height": 47.2,
+                        "size": "16",
+                        "originY": 18
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page03_bg",
+                        "image": "catalog/penstyle/penstyle_page03_bg.png"
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 67,
+                        "width": 175,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_9240",
+                        "configurator_id": 9240,
+                        "originY": 140
+                    },
+                    {
+                        "originX": 67,
+                        "width": 175,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_9123",
+                        "configurator_id": 9123,
+                        "originY": 321
+                    },
+                    {
+                        "originX": 244,
+                        "width": 175,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_9176",
+                        "configurator_id": 9176,
+                        "originY": 139
+                    },
+                    {
+                        "originX": 244,
+                        "width": 175,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_9125",
+                        "configurator_id": 9125,
+                        "originY": 320
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page05",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "name": "clothingitems_title_text",
+                        "originX": 17.1,
+                        "token": "penstyle.pages_donotdeletecatalog_page05.clothingitems_title_text",
+                        "width": 186,
+                        "color": "#ffffff",
+                        "height": 47.2,
+                        "size": "18",
+                        "originY": 15
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page05_bg",
+                        "image": "catalog/penstyle/penstyle_page05_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page07",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "name": "penstyle_member_text",
+                        "originX": 66,
+                        "token": "penstyle.pages_donotdeletepenstyle_dec2013_01.penstyle_member_text",
+                        "width": 175,
+                        "color": "#61390d",
+                        "height": 44.3,
+                        "size": "18",
+                        "originY": 12
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page07_bg",
+                        "image": "catalog/penstyle/penstyle_page07_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page09",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 96,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 157,
+                        "name": "penstyle_1326",
+                        "configurator_id": 1326,
+                        "originY": 94
+                    },
+                    {
+                        "originX": 269,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 157,
+                        "name": "penstyle_3093",
+                        "configurator_id": 3093,
+                        "originY": 205
+                    },
+                    {
+                        "originX": 96,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 157,
+                        "name": "penstyle_4462",
+                        "configurator_id": 4462,
+                        "originY": 297
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page09_bg",
+                        "image": "catalog/penstyle/penstyle_page09_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page11",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 257,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 231,
+                        "name": "penstyle_24001",
+                        "configurator_id": 24001,
+                        "originY": 77
+                    },
+                    {
+                        "originX": 66,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 213,
+                        "name": "penstyle_4465",
+                        "configurator_id": 4465,
+                        "originY": 193
+                    },
+                    {
+                        "originX": 259,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 80,
+                        "name": "penstyle_6210",
+                        "configurator_id": 6210,
+                        "originY": 394
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page11_bg",
+                        "image": "catalog/penstyle/penstyle_page11_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page13",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 85,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 140,
+                        "name": "penstyle_1741",
+                        "configurator_id": 1741,
+                        "originY": 70
+                    },
+                    {
+                        "originX": 260,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 132,
+                        "name": "penstyle_1328",
+                        "configurator_id": 1328,
+                        "originY": 121
+                    },
+                    {
+                        "originX": 85,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 166,
+                        "name": "penstyle_24000",
+                        "configurator_id": 24000,
+                        "originY": 244
+                    },
+                    {
+                        "originX": 260,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 160,
+                        "name": "penstyle_4463",
+                        "configurator_id": 4463,
+                        "originY": 299
+                    },
+                    {
+                        "originX": 85,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 122,
+                        "name": "penstyle_5387",
+                        "configurator_id": 5387,
+                        "originY": 442
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page13_bg",
+                        "image": "catalog/penstyle/penstyle_page13_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page15",
+            "layout": {
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page15_bg",
+                        "image": "catalog/penstyle/penstyle_page15_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page17",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 258,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 207,
+                        "name": "penstyle_24006",
+                        "configurator_id": 24006,
+                        "originY": 62
+                    },
+                    {
+                        "originX": 54,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 207,
+                        "name": "penstyle_24005",
+                        "configurator_id": 24005,
+                        "originY": 170
+                    },
+                    {
+                        "originX": 208,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 206,
+                        "name": "penstyle_24004",
+                        "configurator_id": 24004,
+                        "originY": 321
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page17_bg",
+                        "image": "catalog/penstyle/penstyle_page17_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 16,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page19",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "right",
+                        "font": "cpBurbankSmall",
+                        "name": "craftsman_detail_text",
+                        "originX": 183,
+                        "token": "penstyle.pages_donotdeletepenstyle_dec2013_13.craftsman_detail_text",
+                        "width": 305.25,
+                        "color": "#ffffff",
+                        "height": 58.4,
+                        "size": "14",
+                        "originY": 63.94999999999999
+                    },
+                    {
+                        "align": "right",
+                        "font": "cpBurbankSmallBold",
+                        "name": "craftsman_text",
+                        "originX": 184.65,
+                        "token": "penstyle.pages_donotdeletepenstyle_dec2013_13.craftsman_text",
+                        "width": 296.75,
+                        "color": "#ffffff",
+                        "height": 58.4,
+                        "size": "24",
+                        "originY": 12.349999999999994
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page19_bg",
+                        "image": "catalog/penstyle/penstyle_page19_bg.png"
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 42,
+                        "width": 115,
+                        "configurator_category": "paper_item",
+                        "height": 128,
+                        "name": "penstyle_1512",
+                        "configurator_id": 1512,
+                        "originY": 185
+                    },
+                    {
+                        "originX": 49,
+                        "width": 116,
+                        "configurator_category": "paper_item",
+                        "height": 113,
+                        "name": "penstyle_2100",
+                        "configurator_id": 2100,
+                        "originY": 52
+                    },
+                    {
+                        "originX": 42,
+                        "width": 115,
+                        "configurator_category": "paper_item",
+                        "height": 137,
+                        "name": "penstyle_4761",
+                        "configurator_id": 4761,
+                        "originY": 354
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page21",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "name": "penstyle_untiljan_text",
+                        "originX": 66,
+                        "token": "penstyle.pages_donotdeletepenstyle_nov2013_10.penstyle_untiljan_text",
+                        "width": 175,
+                        "color": "#61390d",
+                        "height": 44.3,
+                        "size": "18",
+                        "originY": 12
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page21_bg",
+                        "image": "catalog/penstyle/penstyle_page21_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page23",
+            "layout": {
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page23_bg",
+                        "image": "catalog/penstyle/penstyle_page23_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page25",
+            "layout": {
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page25_bg",
+                        "image": "catalog/penstyle/penstyle_page25_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page27",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 67,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 149,
+                        "name": "penstyle_4973",
+                        "configurator_id": 4973,
+                        "originY": 240
+                    },
+                    {
+                        "originX": 67,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 153,
+                        "name": "penstyle_1324",
+                        "configurator_id": 1324,
+                        "originY": 47
+                    },
+                    {
+                        "originX": 275,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 134,
+                        "name": "penstyle_1204",
+                        "configurator_id": 1204,
+                        "originY": 53
+                    },
+                    {
+                        "originX": 282,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 172,
+                        "name": "penstyle_4254",
+                        "configurator_id": 4254,
+                        "originY": 211
+                    },
+                    {
+                        "originX": 282,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 135,
+                        "name": "penstyle_3054",
+                        "configurator_id": 3054,
+                        "originY": 421
+                    },
+                    {
+                        "originX": 67,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 109,
+                        "name": "penstyle_5374",
+                        "configurator_id": 5374,
+                        "originY": 443
+                    }
+                ],
+                "images": [
+                    {
+                        "configurator_category": "paper_item",
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page27_bg",
+                        "configurator_id": 1204,
+                        "image": "catalog/penstyle/penstyle_page27_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page29",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 69,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 142,
+                        "name": "penstyle_4991",
+                        "configurator_id": 4991,
+                        "originY": 131
+                    },
+                    {
+                        "originX": 294,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 142,
+                        "name": "penstyle_4992",
+                        "configurator_id": 4992,
+                        "originY": 129
+                    },
+                    {
+                        "originX": 294,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 143,
+                        "name": "penstyle_4990",
+                        "configurator_id": 4990,
+                        "originY": 363
+                    },
+                    {
+                        "originX": 64,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 148,
+                        "name": "penstyle_4989",
+                        "configurator_id": 4989,
+                        "originY": 355
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page29_bg",
+                        "image": "catalog/penstyle/penstyle_page29_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page31",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "right",
+                        "font": "cpBurbankSmall",
+                        "name": "only20_page23_text",
+                        "originX": 5.100000000000001,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.only20_page23_text",
+                        "width": 147,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "16",
+                        "originY": 81
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "name": "playercardflags_text",
+                        "originX": 16.1,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.playercardflags_text",
+                        "width": 224,
+                        "color": "#ffffff",
+                        "height": 52.4,
+                        "size": "14",
+                        "originY": 11
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmall",
+                        "name": "each_page23_text",
+                        "originX": 174.95,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.each_page23_text",
+                        "width": 115.7,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "16",
+                        "originY": 81
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "netherlands_text",
+                        "originX": 36,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.netherlands_text",
+                        "width": 89.95,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 222
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "argentina_text",
+                        "originX": 132,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.argentina_text",
+                        "width": 72.35,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 222
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "australia_text",
+                        "originX": 218,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.australia_text",
+                        "width": 67.15,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 221
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "austria_text",
+                        "originX": 298,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.austria_text",
+                        "width": 74.7,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 222
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "belgium_text",
+                        "originX": 388,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.belgium_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 222
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "peru_text",
+                        "originX": 52,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.peru_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 315
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "belize_text",
+                        "originX": 135,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.belize_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 315
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "brazil_text",
+                        "originX": 221,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.brazil_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 314
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "canada_text",
+                        "originX": 302,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.canada_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 315
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "chile_text",
+                        "originX": 388,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.chile_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 315
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "portugal_text",
+                        "originX": 49,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.portugal_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 410
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "china_text",
+                        "originX": 137,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.china_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 409
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "colombia_text",
+                        "originX": 216,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.colombia_text",
+                        "width": 69.6,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 409
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "costarica_text",
+                        "originX": 293,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.costarica_text",
+                        "width": 87.2,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 409
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "denmark_text",
+                        "originX": 386,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.denmark_text",
+                        "width": 65.45,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 410
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "singapore_text",
+                        "originX": 47,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.singapore_text",
+                        "width": 74.1,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 507
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "dr_text",
+                        "originX": 124,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.dr_text",
+                        "width": 89,
+                        "color": "#ffffff",
+                        "height": 36.5,
+                        "size": "11",
+                        "originY": 506
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "ecuador_text",
+                        "originX": 214,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.ecuador_text",
+                        "width": 74.7,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 506
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "egypt_text",
+                        "originX": 304,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.egypt_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 507
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "finland_text",
+                        "originX": 387,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.finland_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 507
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "romania_text",
+                        "originX": 371,
+                        "token": "penstyle.pages_donotdeletecatalog_page23.romania_text",
+                        "width": 99.65,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 133
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page31_bg",
+                        "image": "catalog/penstyle/penstyle_page31_bg.png"
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 389,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "romania_penstyle",
+                        "configurator_id": 7148,
+                        "originY": 74
+                    },
+                    {
+                        "originX": 389,
+                        "width": 62,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "belgium_penstyle",
+                        "configurator_id": 504,
+                        "originY": 164
+                    },
+                    {
+                        "originX": 389,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "chile_penstyle",
+                        "configurator_id": 535,
+                        "originY": 258
+                    },
+                    {
+                        "originX": 388,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "denmark_penstyle",
+                        "configurator_id": 507,
+                        "originY": 354
+                    },
+                    {
+                        "originX": 388,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "finland_penstyle",
+                        "configurator_id": 508,
+                        "originY": 449
+                    },
+                    {
+                        "originX": 305,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "austria_penstyle",
+                        "configurator_id": 7096,
+                        "originY": 164
+                    },
+                    {
+                        "originX": 304,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "canada_penstyle",
+                        "configurator_id": 500,
+                        "originY": 258
+                    },
+                    {
+                        "originX": 303,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "costa_rica_penstyle",
+                        "configurator_id": 540,
+                        "originY": 354
+                    },
+                    {
+                        "originX": 303,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "egypt_penstyle",
+                        "configurator_id": 530,
+                        "originY": 449
+                    },
+                    {
+                        "originX": 222,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "australia_penstyle",
+                        "configurator_id": 502,
+                        "originY": 164
+                    },
+                    {
+                        "originX": 223,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "brazil_penstyle",
+                        "configurator_id": 505,
+                        "originY": 258
+                    },
+                    {
+                        "originX": 222,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "colombia_penstyle",
+                        "configurator_id": 536,
+                        "originY": 354
+                    },
+                    {
+                        "originX": 222,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "ecuador_penstyle",
+                        "configurator_id": 548,
+                        "originY": 449
+                    },
+                    {
+                        "originX": 137,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "argentina_penstyle",
+                        "configurator_id": 533,
+                        "originY": 164
+                    },
+                    {
+                        "originX": 137,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "belize_penstyle",
+                        "configurator_id": 529,
+                        "originY": 258
+                    },
+                    {
+                        "originX": 137,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "china_penstyle",
+                        "configurator_id": 506,
+                        "originY": 354
+                    },
+                    {
+                        "originX": 136,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "dominican_republic_penstyle",
+                        "configurator_id": 546,
+                        "originY": 449
+                    },
+                    {
+                        "originX": 51,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "netherlands_penstyle",
+                        "configurator_id": 514,
+                        "originY": 164
+                    },
+                    {
+                        "originX": 52,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "peru_penstyle",
+                        "configurator_id": 538,
+                        "originY": 258
+                    },
+                    {
+                        "originX": 52,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "portugal_penstyle",
+                        "configurator_id": 525,
+                        "originY": 354
+                    },
+                    {
+                        "originX": 53,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "singapore_penstyle",
+                        "configurator_id": 542,
+                        "originY": 449
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 15,
+            "width": 497,
+            "height": 618,
+            "name": "penstyle_bc",
+            "layout": {
+                "textFields": [
+                    {
+                        "align": "center",
+                        "font": "Impact",
+                        "name": "",
+                        "originX": 381.7,
+                        "token": "",
+                        "width": 48.6,
+                        "color": "#ffffff",
+                        "height": 25.15,
+                        "size": "16",
+                        "originY": 160.35
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 618,
+                        "name": "penstyle_bc_bg",
+                        "image": "catalog/penstyle/penstyle_bc_bg.png"
+                    }
+                ]
+            },
+            "originY": 80
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_fc",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "penstyle_title_text",
+                        "originX": 14,
+                        "token": "penstyle.pages_donotdeletecatalog_fc.penstyle_title_text",
+                        "width": 461,
+                        "color": "#ffffff",
+                        "height": 72.15,
+                        "size": "54",
+                        "originY": 34
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmall",
+                        "name": "penstyle_dec2013_text",
+                        "originX": 140,
+                        "token": "penstyle.pages_donotdeletecatalog_fc.penstyle_dec2013_text",
+                        "width": 288,
+                        "color": "#ffffff",
+                        "height": 29.2,
+                        "size": "21",
+                        "originY": 96
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_fc_bg",
+                        "image": "catalog/penstyle/penstyle_fc_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page02",
+            "layout": {
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page02_bg",
+                        "image": "catalog/penstyle/penstyle_page02_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page04",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "right",
+                        "font": "cpBurbankSmall",
+                        "name": "only60_page04_text",
+                        "originX": 31,
+                        "token": "penstyle.pages_donotdeletecatalog_page04.only60_page04_text",
+                        "width": 137,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "14",
+                        "originY": 86
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmall",
+                        "name": "each_page04_text",
+                        "originX": 191,
+                        "token": "penstyle.pages_donotdeletecatalog_page04.each_page04_text",
+                        "width": 115.7,
+                        "color": "#99ccff",
+                        "height": 25.6,
+                        "size": "14",
+                        "originY": 86
+                    },
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "name": "lastchance_bkg_text",
+                        "originX": 17,
+                        "token": "penstyle.pages_donotdeletecatalog_page04.lastchance_bkg_text",
+                        "width": 238.95,
+                        "color": "#ffffff",
+                        "height": 56.4,
+                        "size": "16",
+                        "originY": 15
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page04_bg",
+                        "image": "catalog/penstyle/penstyle_page04_bg.png"
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 82,
+                        "width": 175,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_9237",
+                        "configurator_id": 9237,
+                        "originY": 140
+                    },
+                    {
+                        "originX": 82,
+                        "width": 175,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_9040",
+                        "configurator_id": 9040,
+                        "originY": 321
+                    },
+                    {
+                        "originX": 260,
+                        "width": 174,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_966",
+                        "configurator_id": 966,
+                        "originY": 320
+                    },
+                    {
+                        "originX": 256,
+                        "width": 175,
+                        "configurator_category": "paper_item",
+                        "height": 175,
+                        "name": "penstyle_9236",
+                        "configurator_id": 9236,
+                        "originY": 140
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page06",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 46,
+                        "width": 128,
+                        "configurator_category": "paper_item",
+                        "height": 39,
+                        "name": "star_shirt_clothing_penstyle",
+                        "configurator_id": 210,
+                        "originY": 145
+                    },
+                    {
+                        "originX": 195,
+                        "width": 127,
+                        "configurator_category": "paper_item",
+                        "height": 39,
+                        "name": "hat_clothing_penstyle",
+                        "configurator_id": 1539,
+                        "originY": 145
+                    },
+                    {
+                        "originX": 346,
+                        "width": 128,
+                        "configurator_category": "paper_item",
+                        "height": 39,
+                        "name": "glove_clothing_penstyle",
+                        "configurator_id": 717,
+                        "originY": 145
+                    },
+                    {
+                        "originX": 267,
+                        "width": 127,
+                        "configurator_category": "paper_item",
+                        "height": 39,
+                        "name": "purse_clothing_penstyle",
+                        "configurator_id": 713,
+                        "originY": 314
+                    },
+                    {
+                        "originX": 119,
+                        "width": 129,
+                        "configurator_category": "paper_item",
+                        "height": 39,
+                        "name": "scarf_clothing_penstyle",
+                        "configurator_id": 3154,
+                        "originY": 314
+                    },
+                    {
+                        "originX": 119,
+                        "width": 130,
+                        "configurator_category": "paper_item",
+                        "height": 39,
+                        "name": "hair_clothing_penstyle",
+                        "configurator_id": 653,
+                        "originY": 504
+                    },
+                    {
+                        "originX": 268,
+                        "width": 128,
+                        "configurator_category": "paper_item",
+                        "height": 39,
+                        "name": "pnk_shirt_clothing_penstyle",
+                        "configurator_id": 203,
+                        "originY": 504
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page06_bg",
+                        "image": "catalog/penstyle/penstyle_page06_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page08",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 51,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 159,
+                        "name": "penstyle_1738",
+                        "configurator_id": 1738,
+                        "originY": 123
+                    },
+                    {
+                        "originX": 257,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 133,
+                        "name": "penstyle_1739",
+                        "configurator_id": 1739,
+                        "originY": 149
+                    },
+                    {
+                        "originX": 261,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 159,
+                        "name": "penstyle_4997",
+                        "configurator_id": 4997,
+                        "originY": 337
+                    },
+                    {
+                        "originX": 55,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 148,
+                        "name": "penstyle_4996",
+                        "configurator_id": 4996,
+                        "originY": 351
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page08_bg",
+                        "image": "catalog/penstyle/penstyle_page08_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page10",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 251,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 129,
+                        "name": "penstyle_1325",
+                        "configurator_id": 1325,
+                        "originY": 106
+                    },
+                    {
+                        "originX": 238,
+                        "width": 172,
+                        "configurator_category": "paper_item",
+                        "height": 144,
+                        "name": "penstyle_4288",
+                        "configurator_id": 4288,
+                        "originY": 281
+                    },
+                    {
+                        "originX": 56,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 166,
+                        "name": "penstyle_3037",
+                        "configurator_id": 3037,
+                        "originY": 176
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page10_bg",
+                        "image": "catalog/penstyle/penstyle_page10_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page12",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 75,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 157,
+                        "name": "penstyle_24003",
+                        "configurator_id": 24003,
+                        "originY": 226
+                    },
+                    {
+                        "originX": 258,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 248,
+                        "name": "penstyle_1513",
+                        "configurator_id": 1513,
+                        "originY": 83
+                    },
+                    {
+                        "originX": 258,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 120,
+                        "name": "penstyle_2101",
+                        "configurator_id": 2101,
+                        "originY": 382
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page12_bg",
+                        "image": "catalog/penstyle/penstyle_page12_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page14",
+            "layout": {
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page14_bg",
+                        "image": "catalog/penstyle/penstyle_page14_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page16",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 174,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 100,
+                        "name": "penstyle_6211",
+                        "configurator_id": 6211,
+                        "originY": 373
+                    },
+                    {
+                        "originX": 174,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 255,
+                        "name": "penstyle_24002",
+                        "configurator_id": 24002,
+                        "originY": 67
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page16_bg",
+                        "image": "catalog/penstyle/penstyle_page16_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page18",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 275,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 174,
+                        "name": "penstyle_3189",
+                        "configurator_id": 3189,
+                        "originY": 189
+                    },
+                    {
+                        "originX": 102,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 184,
+                        "name": "penstyle_4998",
+                        "configurator_id": 4998,
+                        "originY": 297
+                    },
+                    {
+                        "originX": 96,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 164,
+                        "name": "penstyle_1740",
+                        "configurator_id": 1740,
+                        "originY": 94
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page18_bg",
+                        "image": "catalog/penstyle/penstyle_page18_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page20",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "getlook_text",
+                        "originX": 34,
+                        "token": "penstyle.pages_donotdeletecatalog_page16.getlook_text",
+                        "width": 438,
+                        "color": "#ffffff",
+                        "height": 114.8,
+                        "size": "48",
+                        "originY": 50
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "divaglam_text",
+                        "originX": 64,
+                        "token": "penstyle.pages_donotdeletecatalog_page16.divaglam_text",
+                        "width": 169,
+                        "color": "#000000",
+                        "height": 38.9,
+                        "size": "14",
+                        "originY": 276
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "starlet_text",
+                        "originX": 71,
+                        "token": "penstyle.pages_donotdeletecatalog_page16.starlet_text",
+                        "width": 161,
+                        "color": "#000000",
+                        "height": 38.9,
+                        "size": "14",
+                        "originY": 467
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "kittycat_text",
+                        "originX": 273,
+                        "token": "penstyle.pages_donotdeletecatalog_page16.kittycat_text",
+                        "width": 166,
+                        "color": "#000000",
+                        "height": 38.9,
+                        "size": "14",
+                        "originY": 276
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "wideawake_text",
+                        "originX": 270,
+                        "token": "penstyle.pages_donotdeletecatalog_page16.wideawake_text",
+                        "width": 168,
+                        "color": "#000000",
+                        "height": 38.9,
+                        "size": "14",
+                        "originY": 468
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page20_bg",
+                        "image": "catalog/penstyle/penstyle_page20_bg.png"
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 67,
+                        "width": 167,
+                        "configurator_category": "paper_item",
+                        "height": 156,
+                        "name": "diva_glam_eyes_penstyle",
+                        "configurator_id": 2108,
+                        "originY": 191
+                    },
+                    {
+                        "originX": 71,
+                        "width": 162,
+                        "configurator_category": "paper_item",
+                        "height": 169,
+                        "name": "starlet_eyes_penstyle",
+                        "configurator_id": 2111,
+                        "originY": 378
+                    },
+                    {
+                        "originX": 269,
+                        "width": 170,
+                        "configurator_category": "paper_item",
+                        "height": 162,
+                        "name": "wide_awake_eyes_penstyle",
+                        "configurator_id": 2110,
+                        "originY": 376
+                    },
+                    {
+                        "originX": 272,
+                        "width": 168,
+                        "configurator_category": "paper_item",
+                        "height": 158,
+                        "name": "kitty_cat_eyes_penstyle",
+                        "configurator_id": 2109,
+                        "originY": 189
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page22",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 87,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 197,
+                        "name": "penstyle_1721",
+                        "configurator_id": 1721,
+                        "originY": 39
+                    },
+                    {
+                        "originX": 281,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 142,
+                        "name": "penstyle_1724",
+                        "configurator_id": 1724,
+                        "originY": 59
+                    },
+                    {
+                        "originX": 281,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 201,
+                        "name": "penstyle_4974",
+                        "configurator_id": 4974,
+                        "originY": 224
+                    },
+                    {
+                        "originX": 281,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 130,
+                        "name": "penstyle_6203",
+                        "configurator_id": 6203,
+                        "originY": 455
+                    },
+                    {
+                        "originX": 83,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 115,
+                        "name": "penstyle_3181",
+                        "configurator_id": 3181,
+                        "originY": 471
+                    },
+                    {
+                        "originX": 83,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 189,
+                        "name": "penstyle_4970",
+                        "configurator_id": 4970,
+                        "originY": 271
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page22_bg",
+                        "image": "catalog/penstyle/penstyle_page22_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page24",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 72,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 154,
+                        "name": "penstyle_1725",
+                        "configurator_id": 1725,
+                        "originY": 98
+                    },
+                    {
+                        "originX": 288,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 173,
+                        "name": "penstyle_1722",
+                        "configurator_id": 1722,
+                        "originY": 79
+                    },
+                    {
+                        "originX": 79,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 183,
+                        "name": "penstyle_4975",
+                        "configurator_id": 4975,
+                        "originY": 293
+                    },
+                    {
+                        "originX": 290,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 165,
+                        "name": "penstyle_4971",
+                        "configurator_id": 4971,
+                        "originY": 308
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page24_bg",
+                        "image": "catalog/penstyle/penstyle_page24_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page26",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 93,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 133,
+                        "name": "penstyle_1161",
+                        "configurator_id": 1161,
+                        "originY": 38
+                    },
+                    {
+                        "originX": 280,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 128,
+                        "name": "penstyle_1733",
+                        "configurator_id": 1733,
+                        "originY": 46
+                    },
+                    {
+                        "originX": 93,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 155,
+                        "name": "penstyle_4976",
+                        "configurator_id": 4976,
+                        "originY": 210
+                    },
+                    {
+                        "originX": 282,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 155,
+                        "name": "penstyle_4977",
+                        "configurator_id": 4977,
+                        "originY": 209
+                    },
+                    {
+                        "originX": 280,
+                        "width": 143,
+                        "configurator_category": "paper_item",
+                        "height": 117,
+                        "name": "penstyle_113",
+                        "configurator_id": 113,
+                        "originY": 393
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page26_bg",
+                        "image": "catalog/penstyle/penstyle_page26_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page28",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 84,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 128,
+                        "name": "penstyle_1212",
+                        "configurator_id": 1212,
+                        "originY": 38
+                    },
+                    {
+                        "originX": 279,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 128,
+                        "name": "penstyle_1726",
+                        "configurator_id": 1726,
+                        "originY": 38
+                    },
+                    {
+                        "originX": 279,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 197,
+                        "name": "penstyle_4256",
+                        "configurator_id": 4256,
+                        "originY": 198
+                    },
+                    {
+                        "originX": 86,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 184,
+                        "name": "penstyle_4255",
+                        "configurator_id": 4255,
+                        "originY": 211
+                    },
+                    {
+                        "originX": 88,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 109,
+                        "name": "penstyle_6047",
+                        "configurator_id": 6047,
+                        "originY": 441
+                    },
+                    {
+                        "originX": 280,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 111,
+                        "name": "penstyle_6048",
+                        "configurator_id": 6048,
+                        "originY": 439
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page28_bg",
+                        "image": "catalog/penstyle/penstyle_page28_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page30",
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 61,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 139,
+                        "name": "penstyle_1723",
+                        "configurator_id": 1723,
+                        "originY": 69
+                    },
+                    {
+                        "originX": 258,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 131,
+                        "name": "penstyle_1727",
+                        "configurator_id": 1727,
+                        "originY": 77
+                    },
+                    {
+                        "originX": 258,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 141,
+                        "name": "penstyle_4978",
+                        "configurator_id": 4978,
+                        "originY": 259
+                    },
+                    {
+                        "originX": 56,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 150,
+                        "name": "penstyle_4972",
+                        "configurator_id": 4972,
+                        "originY": 249
+                    },
+                    {
+                        "originX": 56,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 80,
+                        "name": "penstyle_6204",
+                        "configurator_id": 6204,
+                        "originY": 461
+                    },
+                    {
+                        "originX": 268,
+                        "width": 142,
+                        "configurator_category": "paper_item",
+                        "height": 91,
+                        "name": "penstyle_380",
+                        "configurator_id": 380,
+                        "originY": 454
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page30_bg",
+                        "image": "catalog/penstyle/penstyle_page30_bg.png"
+                    }
+                ]
+            },
+            "originY": 81
+        },
+        {
+            "originX": 511,
+            "width": 497,
+            "height": 617,
+            "name": "penstyle_page32",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "turkey_text",
+                        "originX": 396,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.turkey_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 83
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "poland_text",
+                        "originX": 313,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.poland_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 83
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "philippines_text",
+                        "originX": 223,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.philippines_text",
+                        "width": 82.65,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 83
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "norway_text",
+                        "originX": 152,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.norway_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 83
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "newzealand_text",
+                        "originX": 54,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.newzealand_text",
+                        "width": 100.5,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 83
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "sweden_text",
+                        "originX": 394,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.sweden_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 174
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "guatemala_text",
+                        "originX": 304,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.guatemala_text",
+                        "width": 78.7,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 174
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "greatbritain_text",
+                        "originX": 221,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.greatbritain_text",
+                        "width": 88.45,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 174
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "germany_text",
+                        "originX": 151,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.germany_text",
+                        "width": 66.1,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 174
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "france_text",
+                        "originX": 73,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.france_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 174
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "haiti_text",
+                        "originX": 67,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.haiti_text",
+                        "width": 74.7,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 266
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "hungary_text",
+                        "originX": 152,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.hungary_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 266
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "india_text",
+                        "originX": 234,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.india_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 266
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "ireland_text",
+                        "originX": 312,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.ireland_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 266
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "unitedstates_text",
+                        "originX": 377,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.unitedstates_text",
+                        "width": 95.3,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 266
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "israel_text",
+                        "originX": 72,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.israel_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 360
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "italy_text",
+                        "originX": 152,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.italy_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 360
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "jamaica_text",
+                        "originX": 234,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.jamaica_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 360
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "japan_text",
+                        "originX": 312,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.japan_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 360
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "switzerland_text",
+                        "originX": 382,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.switzerland_text",
+                        "width": 86.25,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 360
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "uruguay_text",
+                        "originX": 388,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.uruguay_text",
+                        "width": 74.7,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 456
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "mexico_text",
+                        "originX": 312,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.mexico_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 456
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "malaysia_text",
+                        "originX": 233,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.malaysia_text",
+                        "width": 66.1,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 456
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "liechtenstein_text",
+                        "originX": 133,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.liechtenstein_text",
+                        "width": 99.65,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 456
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "korea_text",
+                        "originX": 73,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.korea_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 455
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "puertorico_text",
+                        "originX": 65,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.puertorico_text",
+                        "width": 79.1,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 551
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "russia_text",
+                        "originX": 152,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.russia_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 551
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "southafrica_text",
+                        "originX": 224,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.southafrica_text",
+                        "width": 81.85,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 551
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "spain_text",
+                        "originX": 312,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.spain_text",
+                        "width": 62.75,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 551
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "name": "venezuela_text",
+                        "originX": 387,
+                        "token": "penstyle.pages_donotdeletecatalog_page24.venezuela_text",
+                        "width": 76.15,
+                        "color": "#ffffff",
+                        "height": 31.8,
+                        "size": "11",
+                        "originY": 551
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 0,
+                        "width": 497,
+                        "originY": 0,
+                        "height": 617,
+                        "name": "penstyle_page32_bg",
+                        "image": "catalog/penstyle/penstyle_page32_bg.png"
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 76,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "new_zealand_penstyle",
+                        "configurator_id": 523,
+                        "originY": 30
+                    },
+                    {
+                        "originX": 154,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "norway_penstyle",
+                        "configurator_id": 515,
+                        "originY": 30
+                    },
+                    {
+                        "originX": 234,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "philippines_penstyle",
+                        "configurator_id": 544,
+                        "originY": 30
+                    },
+                    {
+                        "originX": 316,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "poland_penstyle",
+                        "configurator_id": 516,
+                        "originY": 30
+                    },
+                    {
+                        "originX": 394,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "turkey_penstyle",
+                        "configurator_id": 521,
+                        "originY": 30
+                    },
+                    {
+                        "originX": 77,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "france_penstyle",
+                        "configurator_id": 509,
+                        "originY": 120
+                    },
+                    {
+                        "originX": 155,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "germany_penstyle",
+                        "configurator_id": 510,
+                        "originY": 120
+                    },
+                    {
+                        "originX": 236,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "great_britain_penstyle",
+                        "configurator_id": 503,
+                        "originY": 120
+                    },
+                    {
+                        "originX": 313,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "guatemala_penstyle",
+                        "configurator_id": 541,
+                        "originY": 120
+                    },
+                    {
+                        "originX": 396,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "sweden_penstyle",
+                        "configurator_id": 519,
+                        "originY": 120
+                    },
+                    {
+                        "originX": 76,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "haiti_penstyle",
+                        "configurator_id": 545,
+                        "originY": 213
+                    },
+                    {
+                        "originX": 154,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "hungary_penstyle",
+                        "configurator_id": 531,
+                        "originY": 213
+                    },
+                    {
+                        "originX": 236,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "india_penstyle",
+                        "configurator_id": 527,
+                        "originY": 213
+                    },
+                    {
+                        "originX": 311,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "ireland_penstyle",
+                        "configurator_id": 524,
+                        "originY": 213
+                    },
+                    {
+                        "originX": 395,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "usa_penstyle",
+                        "configurator_id": 501,
+                        "originY": 213
+                    },
+                    {
+                        "originX": 76,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "israel_penstyle",
+                        "configurator_id": 511,
+                        "originY": 306
+                    },
+                    {
+                        "originX": 154,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "italy_penstyle",
+                        "configurator_id": 528,
+                        "originY": 306
+                    },
+                    {
+                        "originX": 236,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "jamaica_penstyle",
+                        "configurator_id": 534,
+                        "originY": 306
+                    },
+                    {
+                        "originX": 311,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "japan_penstyle",
+                        "configurator_id": 512,
+                        "originY": 306
+                    },
+                    {
+                        "originX": 395,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "switzerland_penstyle",
+                        "configurator_id": 520,
+                        "originY": 306
+                    },
+                    {
+                        "originX": 76,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "korea_penstyle",
+                        "configurator_id": 513,
+                        "originY": 402
+                    },
+                    {
+                        "originX": 154,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "liechtenstein_penstyle",
+                        "configurator_id": 7095,
+                        "originY": 402
+                    },
+                    {
+                        "originX": 236,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "malaysia_penstyle",
+                        "configurator_id": 543,
+                        "originY": 402
+                    },
+                    {
+                        "originX": 311,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "mexico_penstyle",
+                        "configurator_id": 522,
+                        "originY": 402
+                    },
+                    {
+                        "originX": 395,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "uruguay_penstyle",
+                        "configurator_id": 547,
+                        "originY": 402
+                    },
+                    {
+                        "originX": 76,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "puerto_rico_penstyle",
+                        "configurator_id": 537,
+                        "originY": 498
+                    },
+                    {
+                        "originX": 154,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "russia_penstyle",
+                        "configurator_id": 517,
+                        "originY": 498
+                    },
+                    {
+                        "originX": 236,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "south_africa_penstyle",
+                        "configurator_id": 526,
+                        "originY": 498
+                    },
+                    {
+                        "originX": 311,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "spain_penstyle",
+                        "configurator_id": 518,
+                        "originY": 498
+                    },
+                    {
+                        "originX": 395,
+                        "width": 61,
+                        "configurator_category": "paper_item",
+                        "height": 58,
+                        "name": "venezuela_penstyle",
+                        "configurator_id": 539,
+                        "originY": 498
+                    }
+                ]
+            },
+            "originY": 81
+        }
+    ],
+    "dynamic": {
+        "images": [
+            {
+                "originX": 89,
+                "width": 47,
+                "originY": 35,
+                "height": 49,
+                "name": "penstyle_icon",
+                "image": "catalog/penstyle/penstyle_icon.png"
+            }
+        ]
+    },
+    "sourceWidth": 1024,
+    "sourceHeight": 768,
+    "configurator": [
+        {
+            "layer": "1500",
+            "prompt": "Blue",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Blue",
+            "id": "1",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Green",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Green",
+            "id": "2",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Pink",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Pink",
+            "id": "3",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Dark Purple",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Dark Purple",
+            "id": "8",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Brown",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Brown",
+            "id": "9",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Peach",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Peach",
+            "id": "10",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Light Blue",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Light Blue",
+            "id": "12",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Lime Green",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Lime Green",
+            "id": "13",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Aqua",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Aqua",
+            "id": "15",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Red",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Red",
+            "id": "5",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Orange",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Orange",
+            "id": "6",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Yellow",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Yellow",
+            "id": "7",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Black",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Black",
+            "id": "4",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Dark Green",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Dark Green",
+            "id": "11",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Arctic White",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Arctic White",
+            "id": "16",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "500",
+            "prompt": "CFC Train Track Background",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "CFC Train Track Background",
+            "id": "9240",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "500",
+            "prompt": "North Pole Background",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "North Pole Background",
+            "id": "9123",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "500",
+            "prompt": "Cozy Fireplace",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "Cozy Fireplace",
+            "id": "9176",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "500",
+            "prompt": "Sweet Treat Background",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "Sweet Treat Background",
+            "id": "9125",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Claus-ette",
+            "cost": "450",
+            "category": "paper_item",
+            "label": "The Claus-ette",
+            "id": "1326",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "4000",
+            "prompt": "Supreme Santa Sack",
+            "cost": "500",
+            "category": "paper_item",
+            "label": "Supreme Santa Sack",
+            "id": "3093",
+            "is_member": "true",
+            "type": "4"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Claus-ette Outfit",
+            "cost": "500",
+            "category": "paper_item",
+            "label": "Claus-ette Outfit",
+            "id": "4462",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Snowy Night Parka",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Snowy Night Parka",
+            "id": "24001",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Snowflake Costume",
+            "cost": "550",
+            "category": "paper_item",
+            "label": "Snowflake Costume",
+            "id": "4465",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "2000",
+            "prompt": "Snowy Night Boots",
+            "cost": "200",
+            "category": "paper_item",
+            "label": "Snowy Night Boots",
+            "id": "6210",
+            "is_member": "true",
+            "type": "7"
+        },
+        {
+            "layer": "6000",
+            "prompt": "Caroler's Bonnet",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "Caroler's Bonnet",
+            "id": "1741",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Evergreen",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Evergreen",
+            "id": "1328",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Caroler's Dress",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Caroler's Dress",
+            "id": "24000",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "The Peppermint Suit",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "The Peppermint Suit",
+            "id": "4463",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "7000",
+            "prompt": "Book of Carols",
+            "cost": "50",
+            "category": "paper_item",
+            "label": "Book of Carols",
+            "id": "5387",
+            "is_member": "true",
+            "type": "6"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Shortbread Costume",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Shortbread Costume",
+            "id": "24006",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "White Snowflake Bauble",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "White Snowflake Bauble",
+            "id": "24005",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Blue Snowflake  Bauble",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Blue Snowflake  Bauble",
+            "id": "24004",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Craftsman",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Craftsman",
+            "id": "1512",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "5000",
+            "prompt": "Craftsman Spectacles",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "Craftsman Spectacles",
+            "id": "2100",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Toymaker Apron",
+            "cost": "400",
+            "category": "paper_item",
+            "label": "Toymaker Apron",
+            "id": "4761",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Leather Outdoors Jacket",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Leather Outdoors Jacket",
+            "id": "4973",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Chillax",
+            "cost": "450",
+            "category": "paper_item",
+            "label": "The Chillax",
+            "id": "1324",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "Yellow Goggles",
+            "cost": "400",
+            "category": "paper_item",
+            "label": "Yellow Goggles",
+            "id": "1204",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Yellow Expedition Jacket",
+            "cost": "500",
+            "category": "paper_item",
+            "label": "Yellow Expedition Jacket",
+            "id": "4254",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "4000",
+            "prompt": "Expedition Backpack",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Expedition Backpack",
+            "id": "3054",
+            "is_member": "true",
+            "type": "4"
+        },
+        {
+            "layer": "7000",
+            "prompt": "Hot Cocoa",
+            "cost": "100",
+            "category": "paper_item",
+            "label": "Hot Cocoa",
+            "id": "5374",
+            "is_member": "true",
+            "type": "6"
+        },
+        {
+            "layer": "6000",
+            "prompt": "Yellow Goggles",
+            "cost": "400",
+            "category": "paper_item",
+            "label": "Yellow Goggles",
+            "id": "1204",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Black and Green Two-tone Hoodie",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Black and Green Two-tone Hoodie",
+            "id": "4991",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "White and Red Two-tone Hoodie",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "White and Red Two-tone Hoodie",
+            "id": "4992",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Blue and White Two-tone Hoodie",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Blue and White Two-tone Hoodie",
+            "id": "4990",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Yellow and Black Two-tone Hoodie",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Yellow and Black Two-tone Hoodie",
+            "id": "4989",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Romania",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Romania",
+            "id": "7148",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Belgium",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Belgium",
+            "id": "504",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Chile",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Chile",
+            "id": "535",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Denmark",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Denmark",
+            "id": "507",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Finland",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Finland",
+            "id": "508",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Austria",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Blue",
+            "id": "7096",
+            "is_member": "false",
+            "type": "Austria"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Canada",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Canada",
+            "id": "500",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Costa Rica",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Costa Rica",
+            "id": "540",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Egypt",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Egypt",
+            "id": "530",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "8000",
+            "prompt": "Australia",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Australia",
+            "id": "502",
+            "is_member": "false",
+            "type": "8"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Brazil",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Brazil",
+            "id": "505",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Colombia",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Colombia",
+            "id": "536",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Ecuador",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Ecuador",
+            "id": "548",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Argentina",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Argentina",
+            "id": "533",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Belize",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Belize",
+            "id": "529",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "China",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "China",
+            "id": "506",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Dominican Republic",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Dominican Republic",
+            "id": "546",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Netherlands",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Netherlands",
+            "id": "514",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Peru",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Peru",
+            "id": "538",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Portugal",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Portugal",
+            "id": "525",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Singapore",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Singapore",
+            "id": "542",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "500",
+            "prompt": "Puffle Vet",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "Puffle Vet",
+            "id": "9237",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "500",
+            "prompt": "Football Field Background",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "Football Field Background",
+            "id": "9040",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "500",
+            "prompt": "Apples Background",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "Apples Background",
+            "id": "966",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "500",
+            "prompt": "Night-Time Forest",
+            "cost": "60",
+            "category": "paper_item",
+            "label": "Night-Time Forest",
+            "id": "9236",
+            "is_member": "false",
+            "type": "9"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Star T-Shirt",
+            "cost": "200",
+            "category": "paper_item",
+            "label": "Star T-Shirt",
+            "id": "210",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Green Ball Cap",
+            "cost": "200",
+            "category": "paper_item",
+            "label": "Green Ball Cap",
+            "id": "1539",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Baseball Glove",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Baseball Glove",
+            "id": "717",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Pink Purse",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Pink Purse",
+            "id": "713",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Red Bandana",
+            "cost": "150",
+            "category": "paper_item",
+            "label": "Red Bandana",
+            "id": "3154",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "The Funster",
+            "cost": "500",
+            "category": "paper_item",
+            "label": "The Funster",
+            "id": "653",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Butterfly T-Shirt",
+            "cost": "200",
+            "category": "paper_item",
+            "label": "Butterfly T-Shirt",
+            "id": "203",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Snow Day",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Snow Day",
+            "id": "1738",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "Snow Day Toque",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "Snow Day Toque",
+            "id": "1739",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Winter Toggles Coat",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Winter Toggles Coat",
+            "id": "4997",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Snow Style Jacket",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Snow Style Jacket",
+            "id": "4996",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Claus",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "The Claus",
+            "id": "1325",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Santa Suit",
+            "cost": "550",
+            "category": "paper_item",
+            "label": "Santa Suit",
+            "id": "4288",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "5000",
+            "prompt": "White Fuzzy Beard",
+            "cost": "150",
+            "category": "paper_item",
+            "label": "White Fuzzy Beard",
+            "id": "3037",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Ice Princess Dress",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Ice Princess Dress",
+            "id": "24003",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Snowfall",
+            "cost": "400",
+            "category": "paper_item",
+            "label": "The Snowfall",
+            "id": "1513",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "5000",
+            "prompt": "Majestic Makeup",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "Majestic Makeup",
+            "id": "2101",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "2000",
+            "prompt": "Woodland Reindeer Hooves",
+            "cost": "100",
+            "category": "paper_item",
+            "label": "Woodland Reindeer Hooves",
+            "id": "6211",
+            "is_member": "true",
+            "type": "7"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Woodland Reindeer Costume",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Woodland Reindeer Costume",
+            "id": "24002",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "4000",
+            "prompt": "Green Plaid Scarf",
+            "cost": "100",
+            "category": "paper_item",
+            "label": "Green Plaid Scarf",
+            "id": "3189",
+            "is_member": "true",
+            "type": "4"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Classy Holiday Outfit",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Classy Holiday Outfit",
+            "id": "4998",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Holiday Topper",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Holiday Topper",
+            "id": "1740",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "5000",
+            "prompt": "Diva Glam Eyes",
+            "cost": "150",
+            "category": "paper_item",
+            "label": "Diva Glam Eyes",
+            "id": "2108",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "5000",
+            "prompt": "Starlet Eyes",
+            "cost": "150",
+            "category": "paper_item",
+            "label": "Starlet Eyes",
+            "id": "2111",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "5000",
+            "prompt": "Wide Awake Eyes",
+            "cost": "150",
+            "category": "paper_item",
+            "label": "Wide Awake Eyes",
+            "id": "2110",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "5000",
+            "prompt": "Kitty Cat Eyes",
+            "cost": "150",
+            "category": "paper_item",
+            "label": "Kitty Cat Eyes",
+            "id": "2109",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Gretel",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Gretel",
+            "id": "1721",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Dude",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Dude",
+            "id": "1724",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Camo Hoodie",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Camo Hoodie",
+            "id": "4974",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "2000",
+            "prompt": "Heavy Duty Boots",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "Heavy Duty Boots",
+            "id": "6203",
+            "is_member": "true",
+            "type": "7"
+        },
+        {
+            "layer": "4000",
+            "prompt": "Dog Tags",
+            "cost": "100",
+            "category": "paper_item",
+            "label": "Dog Tags",
+            "id": "3181",
+            "is_member": "true",
+            "type": "4"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Blue Off The Shoulder",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Blue Off The Shoulder",
+            "id": "4970",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Shock Top",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Shock Top",
+            "id": "1725",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Huntress",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Huntress",
+            "id": "1722",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Blue Fade Hoodie",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Blue Fade Hoodie",
+            "id": "4975",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Black Puffle Don't Care Tee",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Black Puffle Don't Care Tee",
+            "id": "4971",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Sunburst",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Sunburst",
+            "id": "1161",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Esquire",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Esquire",
+            "id": "1733",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "The Rock n' Rollin'",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "The Rock n' Rollin'",
+            "id": "4976",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "The Rockin' Rainbow",
+            "cost": "300",
+            "category": "paper_item",
+            "label": "The Rockin' Rainbow",
+            "id": "4977",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "5000",
+            "prompt": "Black Glasses",
+            "cost": "150",
+            "category": "paper_item",
+            "label": "Black Glasses",
+            "id": "113",
+            "is_member": "true",
+            "type": "3"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Explorer",
+            "cost": "450",
+            "category": "paper_item",
+            "label": "The Explorer",
+            "id": "1212",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "Cozy Hat",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Cozy Hat",
+            "id": "1726",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Khaki Expedition Jacket",
+            "cost": "450",
+            "category": "paper_item",
+            "label": "Khaki Expedition Jacket",
+            "id": "4256",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Blue Expedition Jacket",
+            "cost": "500",
+            "category": "paper_item",
+            "label": "Blue Expedition Jacket",
+            "id": "4255",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "2000",
+            "prompt": "Yellow Hiking Shoes",
+            "cost": "200",
+            "category": "paper_item",
+            "label": "Yellow Hiking Shoes",
+            "id": "6047",
+            "is_member": "true",
+            "type": "7"
+        },
+        {
+            "layer": "2000",
+            "prompt": "Red Hiking Shoes",
+            "cost": "200",
+            "category": "paper_item",
+            "label": "Red Hiking Shoes",
+            "id": "6048",
+            "is_member": "true",
+            "type": "7"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Idol",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Idol",
+            "id": "1723",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "6000",
+            "prompt": "The Curly Pie",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "The Curly Pie",
+            "id": "1727",
+            "is_member": "true",
+            "type": "2"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Sequined Rocker Vest",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Sequined Rocker Vest",
+            "id": "4978",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "3000",
+            "prompt": "Black T-Shirt",
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Black T-Shirt",
+            "id": "4972",
+            "is_member": "true",
+            "type": "5"
+        },
+        {
+            "layer": "2000",
+            "prompt": "Grey B-Boy Sneakers",
+            "cost": "200",
+            "category": "paper_item",
+            "label": "Grey B-Boy Sneakers",
+            "id": "6204",
+            "is_member": "true",
+            "type": "7"
+        },
+        {
+            "layer": "2000",
+            "prompt": "Fuzzy Boots",
+            "cost": "250",
+            "category": "paper_item",
+            "label": "Fuzzy Boots",
+            "id": "380",
+            "is_member": "true",
+            "type": "7"
+        },
+        {
+            "layer": "1500",
+            "prompt": "New Zealand",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "New Zealand",
+            "id": "523",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Norway",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Norway",
+            "id": "515",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Phillippines",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Phillippines",
+            "id": "544",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Poland",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Poland",
+            "id": "516",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Turkey",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Turkey",
+            "id": "521",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "France",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "France",
+            "id": "509",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Germany",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Germany",
+            "id": "510",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Great Britain",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Great Britain",
+            "id": "503",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Guatemala",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Guatemala",
+            "id": "541",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Sweden",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Sweden",
+            "id": "519",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Haiti",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Haiti",
+            "id": "545",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Hungary",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Hungary",
+            "id": "531",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "India",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "India",
+            "id": "527",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Ireland",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Ireland",
+            "id": "524",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "United States",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "United States",
+            "id": "501",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Israel",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Israel",
+            "id": "511",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Italy",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Italy",
+            "id": "528",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Jamaica",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Jamaica",
+            "id": "534",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Japan",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Japan",
+            "id": "512",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Switzerland",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Switzerland",
+            "id": "520",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Korea",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Korea",
+            "id": "513",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Liechtenstein",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Liechtenstein",
+            "id": "7095",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Malaysia",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Malaysia",
+            "id": "543",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Mexico",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Mexico",
+            "id": "522",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Uruguay",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Uruguay",
+            "id": "547",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Puerto Rico",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Puerto Rico",
+            "id": "537",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Russia",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Russia",
+            "id": "517",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "South Africa",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "South Africa",
+            "id": "526",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Spain",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Spain",
+            "id": "518",
+            "is_member": "false",
+            "type": "1"
+        },
+        {
+            "layer": "1500",
+            "prompt": "Venezuela",
+            "cost": "20",
+            "category": "paper_item",
+            "label": "Venezuela",
+            "id": "539",
+            "is_member": "false",
+            "type": "1"
+        }
+    ],
+    "layout": {
+        "labels": [
+            {
+                "align": "center",
+                "font": "cpBurbankSmallBold",
+                "name": "penstyle_text",
+                "originX": 133,
+                "token": "penstyle.catalog_header.penstyle_text",
+                "width": 273.8,
+                "color": "#6a4e27",
+                "height": 29.85,
+                "size": "20",
+                "originY": 43
+            }
+        ],
+        "frames": [
+            {
+                "width": 993,
+                "height": 618,
+                "name": "penstyle",
+                "originX": 15,
+                "originY": 81
+            }
+        ]
+    }
+}

@@ -1,0 +1,214 @@
+{
+  "namespace": "rainbow_puffle_adopt",
+  "project-id": "cpUI",
+  "source-path": "/puffles/adoption/naming/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "components": [
+    {
+      "height": 57.8,
+      "name": "generic_text_input",
+      "originX": 624.8,
+      "originY": 321.1,
+      "scaleX": 1,
+      "scaleY": 1,
+      "width": 278.4,
+      "dynamic": {
+        "images": [
+          {
+            "height": 57.8,
+            "image": "puffles/adoption/naming/rainbow_puffle_adopt/inputfield_disabled.png",
+            "name": "inputfield_disabled",
+            "nineSliceRectBottom": 14.449999999999996,
+            "nineSliceRectLeft": 33,
+            "nineSliceRectRight": 30.99999999999997,
+            "nineSliceRectTop": 14.45,
+            "originX": 0,
+            "originY": 0,
+            "width": 278.4
+          },
+          {
+            "height": 57.8,
+            "image": "puffles/adoption/naming/rainbow_puffle_adopt/inputfield_down.png",
+            "name": "inputfield_down",
+            "nineSliceRectBottom": 14.449999999999996,
+            "nineSliceRectLeft": 33.3,
+            "nineSliceRectRight": 28.299999999999983,
+            "nineSliceRectTop": 14.45,
+            "originX": 0,
+            "originY": 0,
+            "width": 278.4
+          },
+          {
+            "height": 57.8,
+            "image": "puffles/adoption/naming/rainbow_puffle_adopt/inputfield_selected.png",
+            "name": "inputfield_selected",
+            "nineSliceRectBottom": 14.449999999999996,
+            "nineSliceRectLeft": 33.3,
+            "nineSliceRectRight": 32.54999999999998,
+            "nineSliceRectTop": 14.45,
+            "originX": 0,
+            "originY": 0,
+            "width": 278.4
+          },
+          {
+            "height": 29,
+            "image": "puffles/adoption/naming/rainbow_puffle_adopt/lib_checkmark_green.png",
+            "name": "lib_checkmark_green",
+            "originX": 233,
+            "originY": 15,
+            "width": 30.35
+          },
+          {
+            "height": 57.8,
+            "image": "puffles/adoption/naming/rainbow_puffle_adopt/inputfield_up.png",
+            "name": "inputfield_up",
+            "nineSliceRectBottom": 14.449999999999996,
+            "nineSliceRectLeft": 33.9,
+            "nineSliceRectRight": 33.44999999999999,
+            "nineSliceRectTop": 14.45,
+            "originX": 0,
+            "originY": 0,
+            "width": 278.4
+          },
+          {
+            "height": 57.8,
+            "image": "puffles/adoption/naming/rainbow_puffle_adopt/inputfield_error.png",
+            "name": "inputfield_error",
+            "nineSliceRectBottom": 14.449999999999996,
+            "nineSliceRectLeft": 33.3,
+            "nineSliceRectRight": 35.29999999999998,
+            "nineSliceRectTop": 14.45,
+            "originX": 0,
+            "originY": 0,
+            "width": 278.4
+          },
+          {
+            "height": 35.8,
+            "image": "puffles/adoption/naming/rainbow_puffle_adopt/lib_exclamation_orange.png",
+            "name": "lib_exclamation_orange",
+            "originX": 232,
+            "originY": 11,
+            "width": 34.85
+          }
+        ]
+      },
+      "layout": {
+        "textFields": [
+          {
+            "alignDisabled": "left",
+            "alignDown": "left",
+            "alignError": "left",
+            "alignSelected": "left",
+            "alignUp": "left",
+            "colorDisabled": "#666666",
+            "colorDown": "#8d8f9c",
+            "colorError": "#181a2c",
+            "colorSelected": "#181a2c",
+            "colorUp": "#8d8f9c",
+            "fontDisabled": "cpBurbankSmallBold",
+            "fontDown": "cpBurbankSmallBold",
+            "fontError": "cpBurbankSmallBold",
+            "fontSelected": "cpBurbankSmallBold",
+            "fontUp": "cpBurbankSmallBold",
+            "height": 45,
+            "name": "inputfield_text",
+            "originX": 14,
+            "originY": 6,
+            "sizeDisabled": 22,
+            "sizeDown": 22,
+            "sizeError": 22,
+            "sizeSelected": 22,
+            "sizeUp": 22,
+            "tokenUp": "blue_deer_puffle_adopt.__common_librarytextlib_capsule_inputfield.inputfield_text_up",
+            "width": 249
+          }
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 50,
+        "imageDisabled": "puffles/adoption/naming/rainbow_puffle_adopt/generic_done_btn_disabled.png",
+        "imageDown": "puffles/adoption/naming/rainbow_puffle_adopt/generic_done_btn_down.png",
+        "imageSelected": "puffles/adoption/naming/rainbow_puffle_adopt/generic_done_btn_selected.png",
+        "imageUp": "puffles/adoption/naming/rainbow_puffle_adopt/generic_done_btn_up.png",
+        "luaCommand": "doInputTest",
+        "luaCommandArgs": "args",
+        "name": "generic_done_btn",
+        "nineSliceRectBottom": 12.5,
+        "nineSliceRectLeft": 63.35,
+        "nineSliceRectRight": 13.800000000000011,
+        "nineSliceRectTop": 12.5,
+        "originX": 645.55,
+        "originY": 444.5,
+        "tAlignDisabled": "center",
+        "tAlignUp": "center",
+        "tColorDisabled": "#ffffff7f",
+        "tColorUp": "#6f4300",
+        "tFontDisabled": "cpBurbankSmallBold",
+        "tFontUp": "cpBurbankSmallBold",
+        "tokenDisabled": "blue_deer_puffle_adopt.buttons_member_adopt_btn.generic_done_btn_up_text",
+        "tokenUp": "blue_deer_puffle_adopt.buttons_member_adopt_btn.generic_done_btn_up_text",
+        "tOriginXDisabled": 32,
+        "tOriginXUp": 32,
+        "tOriginYDisabled": 4,
+        "tOriginYUp": 4.5,
+        "tSizeDisabled": 18,
+        "tSizeUp": 18,
+        "width": 241.05
+      },
+      {
+        "height": 40,
+        "hint_scale": 1.5,
+        "imageDisabled": "global/close_btn_disabled.png",
+        "imageDown": "global/close_btn_down.png",
+        "imageUp": "global/close_btn_up.png",
+        "name": "close_btn",
+        "originX": 954,
+        "originY": 76,
+        "width": 40
+      }
+    ],
+    "images": [
+      {
+        "height": 768,
+        "image": "puffles/adoption/naming/rainbow_puffle_adopt/skrim_art.png",
+        "name": "skrim_art",
+        "originX": -170,
+        "originY": 0,
+        "width": 1365
+      }
+    ],
+    "labels": [
+      {
+        "align": "center",
+        "color": "#181a2c",
+        "font": "cpBurbankSmall",
+        "height": 133,
+        "name": "adoptthispuffle_text",
+        "originX": 602.5,
+        "originY": 181.5,
+        "size": 24,
+        "token": "blue_deer_puffle_adopt.components_puffle_name.adoptthispuffle_text",
+        "width": 327
+      },
+      {
+        "align": "center",
+        "color": "#666666",
+        "font": "cpBurbankSmall",
+        "height": 50,
+        "name": "givepufflename_text",
+        "originX": 602.5,
+        "originY": 387.45,
+        "size": 18,
+        "token": "blue_deer_puffle_adopt.components_puffle_name.givepufflename_text",
+        "width": 327
+      }
+    ]
+  },
+  "name": "rainbow_puffle_adopt"
+}

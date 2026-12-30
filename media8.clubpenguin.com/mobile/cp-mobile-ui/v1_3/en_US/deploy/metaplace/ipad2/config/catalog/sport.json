@@ -1,0 +1,1230 @@
+{
+    "components": [
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page01",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 44.3,
+                        "size": "18",
+                        "color": "#61390d",
+                        "originX": 66,
+                        "originY": 12,
+                        "token": "sport.pages_donotdeletecatalog_page01.sport_member_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "sport_member_text",
+                        "width": 175
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page01_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page01_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page03",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page03_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page03_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 152,
+                        "height": 157,
+                        "name": "item_1508",
+                        "originX": 52,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 1508,
+                        "width": 132
+                    },
+                    {
+                        "originY": 167,
+                        "height": 157,
+                        "name": "item_4757",
+                        "originX": 270,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4757,
+                        "width": 132
+                    },
+                    {
+                        "originY": 342,
+                        "height": 157,
+                        "name": "item_6142",
+                        "originX": 270,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 6142,
+                        "width": 132
+                    },
+                    {
+                        "originY": 352,
+                        "height": 157,
+                        "name": "item_5188",
+                        "originX": 62,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 5188,
+                        "width": 132
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page05",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page05_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page05_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page07",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page07_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page07_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 124,
+                        "height": 110,
+                        "name": "item_1511",
+                        "originX": 148,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 1511,
+                        "width": 150
+                    },
+                    {
+                        "originY": 284,
+                        "height": 168,
+                        "name": "item_4760",
+                        "originX": 148,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4760,
+                        "width": 150
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page09",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page09_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page09_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 143,
+                        "height": 124,
+                        "name": "item_277",
+                        "originX": 75,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 277,
+                        "width": 130
+                    },
+                    {
+                        "originY": 143,
+                        "height": 124,
+                        "name": "item_278",
+                        "originX": 278,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 278,
+                        "width": 130
+                    },
+                    {
+                        "originY": 314,
+                        "height": 124,
+                        "name": "item_4204",
+                        "originX": 75,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4204,
+                        "width": 131
+                    },
+                    {
+                        "originY": 314,
+                        "height": 124,
+                        "name": "item_4143",
+                        "originX": 278,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4143,
+                        "width": 131
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page11",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page11_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page11_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 321,
+                        "height": 147,
+                        "name": "item_4053",
+                        "originX": 81,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4053,
+                        "width": 129
+                    },
+                    {
+                        "originY": 321,
+                        "height": 147,
+                        "name": "item_4054",
+                        "originX": 271,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4054,
+                        "width": 129
+                    },
+                    {
+                        "originY": 159,
+                        "height": 148,
+                        "name": "item_4144",
+                        "originX": 78,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4144,
+                        "width": 129
+                    },
+                    {
+                        "originY": 159,
+                        "height": 148,
+                        "name": "item_4297",
+                        "originX": 268,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4297,
+                        "width": 129
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page13",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page13_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page13_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 119,
+                        "height": 159,
+                        "name": "item_461",
+                        "originX": 287,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 461,
+                        "width": 132
+                    },
+                    {
+                        "originY": 223,
+                        "height": 176,
+                        "name": "item_4299",
+                        "originX": 64,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4299,
+                        "width": 174
+                    },
+                    {
+                        "originY": 329,
+                        "height": 159,
+                        "name": "item_3002",
+                        "originX": 288,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 3002,
+                        "width": 131
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page15",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page15_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page15_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 160,
+                        "height": 155,
+                        "name": "item_1337",
+                        "originX": 222,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 1337,
+                        "width": 130
+                    },
+                    {
+                        "originY": 346,
+                        "height": 188,
+                        "name": "item_4483",
+                        "originX": 202,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4483,
+                        "width": 169
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page17",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page17_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page17_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 120,
+                        "height": 154,
+                        "name": "item_1336",
+                        "originX": 242,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 1336,
+                        "width": 129
+                    },
+                    {
+                        "originY": 338,
+                        "height": 193,
+                        "name": "item_4482",
+                        "originX": 202,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4482,
+                        "width": 181
+                    },
+                    {
+                        "originY": 206,
+                        "height": 154,
+                        "name": "item_6011",
+                        "originX": 46,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 6011,
+                        "width": 129
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 15,
+            "width": 497,
+            "originY": 80,
+            "name": "sport_bc",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_bc_bg.png",
+                        "height": 618,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_bc_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_fc",
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 59,
+                        "size": "39",
+                        "color": "#ffffff",
+                        "originX": 30.950000000000045,
+                        "originY": 26,
+                        "token": "sport.pages_donotdeletecatalog_fc.snowsports_logo_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "snowsports_logo_text",
+                        "width": 438
+                    },
+                    {
+                        "align": "right",
+                        "height": 40.55,
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 228,
+                        "originY": 85,
+                        "token": "sport.pages_donotdeletecatalog_fc.catalog_december_text",
+                        "font": "cpBurbankSmall",
+                        "name": "catalog_december_text",
+                        "width": 182
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_fc_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_fc_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page02",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page02_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page02_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 113,
+                        "height": 140,
+                        "name": "item_1509",
+                        "originX": 53,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 1509,
+                        "width": 127
+                    },
+                    {
+                        "originY": 295,
+                        "height": 140,
+                        "name": "item_5189",
+                        "originX": 53,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 5189,
+                        "width": 127
+                    },
+                    {
+                        "originY": 335,
+                        "height": 140,
+                        "name": "item_6143",
+                        "originX": 255,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 6143,
+                        "width": 127
+                    },
+                    {
+                        "originY": 114,
+                        "height": 193,
+                        "name": "item_4758",
+                        "originX": 229,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4758,
+                        "width": 171
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page04",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page04_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page04_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page06",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page06_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page06_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 264,
+                        "height": 170,
+                        "name": "item_4759",
+                        "originX": 159,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4759,
+                        "width": 164
+                    },
+                    {
+                        "originY": 102,
+                        "height": 120,
+                        "name": "item_1510",
+                        "originX": 159,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 1510,
+                        "width": 164
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page08",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page08_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page08_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page10",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page10_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page10_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 142,
+                        "height": 122,
+                        "name": "item_4476",
+                        "originX": 67,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4476,
+                        "width": 142
+                    },
+                    {
+                        "originY": 142,
+                        "height": 122,
+                        "name": "item_4474",
+                        "originX": 244,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4474,
+                        "width": 142
+                    },
+                    {
+                        "originY": 313,
+                        "height": 122,
+                        "name": "item_4480",
+                        "originX": 67,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4480,
+                        "width": 142
+                    },
+                    {
+                        "originY": 313,
+                        "height": 122,
+                        "name": "item_4478",
+                        "originX": 244,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4478,
+                        "width": 142
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page12",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page12_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page12_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 146,
+                        "height": 155,
+                        "name": "item_4475",
+                        "originX": 64,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4475,
+                        "width": 140
+                    },
+                    {
+                        "originY": 145,
+                        "height": 155,
+                        "name": "item_4477",
+                        "originX": 242,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4477,
+                        "width": 141
+                    },
+                    {
+                        "originY": 317,
+                        "height": 155,
+                        "name": "item_4481",
+                        "originX": 64,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4481,
+                        "width": 140
+                    },
+                    {
+                        "originY": 317,
+                        "height": 155,
+                        "name": "item_4479",
+                        "originX": 243,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 4479,
+                        "width": 140
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page14",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page14_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page14_bg",
+                        "width": 497
+                    }
+                ],
+                "frames": [
+                    {
+                        "originY": 241,
+                        "height": 148,
+                        "name": "item_220",
+                        "originX": 247,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 220,
+                        "width": 184
+                    },
+                    {
+                        "originY": 104,
+                        "height": 148,
+                        "name": "item_1215",
+                        "originX": 86,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 1215,
+                        "width": 112
+                    },
+                    {
+                        "originY": 325,
+                        "height": 148,
+                        "name": "item_6013",
+                        "originX": 86,
+                        "configurator_category": "paper_item",
+                        "configurator_id": 6013,
+                        "width": 111
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page16",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page16_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page16_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "width": 497,
+            "originY": 81,
+            "name": "sport_page18",
+            "layout": {
+                "images": [
+                    {
+                        "image": "catalog/sport/sport_page18_bg.png",
+                        "height": 617,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "sport_page18_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        }
+    ],
+    "sourceWidth": 1024,
+    "sourceHeight": 768,
+    "configurator": [
+        {
+            "cost": "400",
+            "prompt": "Sweet Ski Beanie",
+            "category": "paper_item",
+            "label": "Sweet Ski Beanie",
+            "is_member": "true",
+            "id": "1508",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "450",
+            "prompt": "Sweet Ski Suit",
+            "category": "paper_item",
+            "label": "Sweet Ski Suit",
+            "is_member": "true",
+            "id": "4757",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "300",
+            "prompt": "Sweet Ski Boots",
+            "category": "paper_item",
+            "label": "Sweet Ski Boots",
+            "is_member": "true",
+            "id": "6142",
+            "layer": "2000",
+            "type": "7"
+        },
+        {
+            "cost": "200",
+            "prompt": "Sweet Mittens",
+            "category": "paper_item",
+            "label": "Sweet Mittens",
+            "is_member": "true",
+            "id": "5188",
+            "layer": "7000",
+            "type": "6"
+        },
+        {
+            "cost": "350",
+            "prompt": "Red Bobsled Helmet",
+            "category": "paper_item",
+            "label": "Red Bobsled Helmet",
+            "is_member": "true",
+            "id": "1511",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "500",
+            "prompt": "Red Bobsled",
+            "category": "paper_item",
+            "label": "Red Bobsled",
+            "is_member": "true",
+            "id": "4760",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "450",
+            "prompt": "Red Hockey Jersey",
+            "category": "paper_item",
+            "label": "Red Hockey Jersey",
+            "is_member": "true",
+            "id": "277",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "450",
+            "prompt": "Blue Hockey Jersey",
+            "category": "paper_item",
+            "label": "Blue Hockey Jersey",
+            "is_member": "true",
+            "id": "278",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "450",
+            "prompt": "Yellow Hockey Jersey",
+            "category": "paper_item",
+            "label": "Yellow Hockey Jersey",
+            "is_member": "true",
+            "id": "4204",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "450",
+            "prompt": "Green Hockey Jersey",
+            "category": "paper_item",
+            "label": "Green Hockey Jersey",
+            "is_member": "true",
+            "id": "4143",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Red Goalie Gear",
+            "category": "paper_item",
+            "label": "Red Goalie Gear",
+            "is_member": "true",
+            "id": "4053",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Blue Goalie Gear",
+            "category": "paper_item",
+            "label": "Blue Goalie Gear",
+            "is_member": "true",
+            "id": "4054",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Green Goalie Gear",
+            "category": "paper_item",
+            "label": "Green Goalie Gear",
+            "is_member": "true",
+            "id": "4144",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Yellow Goalie Gear",
+            "category": "paper_item",
+            "label": "Yellow Goalie Gear",
+            "is_member": "true",
+            "id": "4297",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "220",
+            "prompt": "Hockey Helmet",
+            "category": "paper_item",
+            "label": "Hockey Helmet",
+            "is_member": "true",
+            "id": "461",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "300",
+            "prompt": "Hockey Referee",
+            "category": "paper_item",
+            "label": "Hockey Referee",
+            "is_member": "true",
+            "id": "4299",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "100",
+            "prompt": "Silver Whistle",
+            "category": "paper_item",
+            "label": "Silver Whistle",
+            "is_member": "true",
+            "id": "3002",
+            "layer": "4000",
+            "type": "4"
+        },
+        {
+            "cost": "350",
+            "prompt": "The Triple Lutz",
+            "category": "paper_item",
+            "label": "The Triple Lutz",
+            "is_member": "true",
+            "id": "1337",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "450",
+            "prompt": "Floating on Ice Dress",
+            "category": "paper_item",
+            "label": "Floating on Ice Dress",
+            "is_member": "true",
+            "id": "4483",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "350",
+            "prompt": "The Twizzle",
+            "category": "paper_item",
+            "label": "The Twizzle",
+            "is_member": "true",
+            "id": "1336",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "450",
+            "prompt": "Perfect Twirl Dress",
+            "category": "paper_item",
+            "label": "Perfect Twirl Dress",
+            "is_member": "true",
+            "id": "4482",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "300",
+            "prompt": "Figure Skates",
+            "category": "paper_item",
+            "label": "Figure Skates",
+            "is_member": "true",
+            "id": "6011",
+            "layer": "2000",
+            "type": "7"
+        },
+        {
+            "cost": "350",
+            "prompt": "Cool Ski Beanie",
+            "category": "paper_item",
+            "label": "Cool Ski Beanie",
+            "is_member": "true",
+            "id": "1509",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "200",
+            "prompt": "Cool Mittens",
+            "category": "paper_item",
+            "label": "Cool Mittens",
+            "is_member": "true",
+            "id": "5189",
+            "layer": "7000",
+            "type": "6"
+        },
+        {
+            "cost": "300",
+            "prompt": "Cool Ski Boots",
+            "category": "paper_item",
+            "label": "Cool Ski Boots",
+            "is_member": "true",
+            "id": "6143",
+            "layer": "2000",
+            "type": "7"
+        },
+        {
+            "cost": "450",
+            "prompt": "Cool Ski Suit",
+            "category": "paper_item",
+            "label": "Cool Ski Suit",
+            "is_member": "true",
+            "id": "4758",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "500",
+            "prompt": "Green Bobsled",
+            "category": "paper_item",
+            "label": "Green Bobsled",
+            "is_member": "true",
+            "id": "4759",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "350",
+            "prompt": "Green Bobsled Helmet",
+            "category": "paper_item",
+            "label": "Green Bobsled Helmet",
+            "is_member": "true",
+            "id": "1510",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "450",
+            "prompt": "Blue Away Hockey Jersey",
+            "category": "paper_item",
+            "label": "Blue Away Hockey Jersey",
+            "is_member": "true",
+            "id": "4476",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "450",
+            "prompt": "Red Away Hockey Jersey",
+            "category": "paper_item",
+            "label": "Red Away Hockey Jersey",
+            "is_member": "true",
+            "id": "4474",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "450",
+            "prompt": "Yellow Away Hockey Jersey",
+            "category": "paper_item",
+            "label": "Yellow Away Hockey Jersey",
+            "is_member": "true",
+            "id": "4480",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "450",
+            "prompt": "Green Away Hockey Jersey",
+            "category": "paper_item",
+            "label": "Green Away Hockey Jersey",
+            "is_member": "true",
+            "id": "4478",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Red Away Goalie Gear",
+            "category": "paper_item",
+            "label": "Red Away Goalie Gear",
+            "is_member": "true",
+            "id": "4475",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Blue Away Goalie Gear",
+            "category": "paper_item",
+            "label": "Blue Away Goalie Gear",
+            "is_member": "true",
+            "id": "4477",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Yellow Away Goalie Gear",
+            "category": "paper_item",
+            "label": "Yellow Away Goalie Gear",
+            "is_member": "true",
+            "id": "4481",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "600",
+            "prompt": "Green Away Goalie Gear",
+            "category": "paper_item",
+            "label": "Green Away Goalie Gear",
+            "is_member": "true",
+            "id": "4479",
+            "layer": "3000",
+            "type": "5"
+        },
+        {
+            "cost": "280",
+            "prompt": "Hockey Stick",
+            "category": "paper_item",
+            "label": "Hockey Stick",
+            "is_member": "true",
+            "id": "220",
+            "layer": "7000",
+            "type": "6"
+        },
+        {
+            "cost": "220",
+            "prompt": "Black Hockey Helmet",
+            "category": "paper_item",
+            "label": "Black Hockey Helmet",
+            "is_member": "true",
+            "id": "1215",
+            "layer": "6000",
+            "type": "2"
+        },
+        {
+            "cost": "300",
+            "prompt": "Hockey Skates",
+            "category": "paper_item",
+            "label": "Hockey Skates",
+            "is_member": "true",
+            "id": "6013",
+            "layer": "2000",
+            "type": "7"
+        }
+    ],
+    "layout": {
+        "labels": [
+            {
+                "align": "center",
+                "height": 29.85,
+                "size": "20",
+                "color": "#6a4e27",
+                "originX": 133,
+                "originY": 41,
+                "token": "sport.catalog_header.sport_text",
+                "font": "cpBurbankSmallBold",
+                "name": "sport_text",
+                "width": 273.8
+            }
+        ],
+        "frames": [
+            {
+                "originY": 81,
+                "height": 618,
+                "originX": 15,
+                "name": "sport",
+                "width": 993
+            }
+        ]
+    },
+    "dynamic": {
+        "images": [
+            {
+                "image": "catalog/sport/sport_icon.png",
+                "height": 49,
+                "originX": 87,
+                "originY": 36,
+                "name": "sport_icon",
+                "width": 59
+            }
+        ]
+    }
+}

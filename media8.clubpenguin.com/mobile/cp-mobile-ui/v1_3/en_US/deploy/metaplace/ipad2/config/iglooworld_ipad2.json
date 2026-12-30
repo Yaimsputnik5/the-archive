@@ -1,0 +1,1265 @@
+{
+    "components": [
+        {
+            "layout": {
+                "frames": [
+                    {
+                        "originX": 0,
+                        "height": 67,
+                        "originY": 0,
+                        "name": "null_frame",
+                        "width": 64
+                    }
+                ],
+                "buttons": [
+                    {
+                        "originX": 0,
+                        "imageDisabled": "iglooworld_ipad2/report_btn_disabled.png",
+                        "imageDown": "iglooworld_ipad2/report_btn_down.png",
+                        "width": 64,
+                        "imageUp": "iglooworld_ipad2/report_btn_up.png",
+                        "height": 67,
+                        "originY": 0,
+                        "name": "report_btn"
+                    }
+                ]
+            },
+            "width": 64,
+            "originX": 938,
+            "height": 67,
+            "originY": 68,
+            "name": "report_btn"
+        },
+        {
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "token": "",
+                        "size": "16",
+                        "color": "#ffffff",
+                        "width": 64.9,
+                        "originX": 106,
+                        "height": 22.8,
+                        "originY": 8,
+                        "name": "noloc_like_total_btn_up_text",
+                        "font": "cpBurbankSmallBold"
+                    },
+                    {
+                        "align": "center",
+                        "token": "iglooworld_ipad2.like.like_btn_text",
+                        "size": "17",
+                        "color": "#ffffff",
+                        "width": 95,
+                        "originX": 7,
+                        "height": 26,
+                        "originY": 7,
+                        "name": "like_btn_text",
+                        "font": "cpBurbankSmallBold"
+                    },
+                    {
+                        "align": "center",
+                        "token": "iglooworld_ipad2.like.likedisabled_btn_text",
+                        "size": "17",
+                        "color": "#0280cd",
+                        "width": 95,
+                        "originX": 27,
+                        "height": 26,
+                        "originY": 7,
+                        "name": "likedisabled_btn_text",
+                        "font": "cpBurbankSmallBold"
+                    },
+                    {
+                        "align": "center",
+                        "token": "iglooworld_ipad2.like.likeerror_btn_text",
+                        "size": "18",
+                        "color": "#0280cd",
+                        "width": 68,
+                        "originX": 88,
+                        "height": 25.15,
+                        "originY": 5,
+                        "name": "likeerror_btn_text",
+                        "font": "cpBurbankSmallBold"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "originX": 5,
+                        "nineSliceRectLeft": 106.1,
+                        "imageDown": "iglooworld_ipad2/like_btn_down.png",
+                        "nineSliceRectBottom": 29.2,
+                        "width": 166,
+                        "nineSliceRectRight": 112.4,
+                        "imageUp": "iglooworld_ipad2/like_btn_up.png",
+                        "height": 38,
+                        "originY": 0,
+                        "name": "like_btn",
+                        "nineSliceRectTop": 9.2
+                    }
+                ]
+            },
+            "components": [
+                {
+                    "layout": {
+                        "images": [
+                            {
+                                "image": "iglooworld_ipad2/prompt_bg.png",
+                                "width": 166,
+                                "originX": 0,
+                                "height": 81,
+                                "originY": 0,
+                                "name": "prompt_bg"
+                            }
+                        ]
+                    },
+                    "width": 166,
+                    "dynamic": {
+                        "labels": [
+                            {
+                                "align": "center",
+                                "token": "iglooworld_ipad2.prompt.went_wrong_text",
+                                "size": "12",
+                                "color": "#00004a",
+                                "width": 157.4,
+                                "originX": 3.9500000000000455,
+                                "height": 57.65,
+                                "originY": 19,
+                                "name": "went_wrong_text",
+                                "font": "cpBurbankSmallBold"
+                            },
+                            {
+                                "align": "center",
+                                "token": "iglooworld_ipad2.prompt.come_back_text",
+                                "size": "12",
+                                "color": "#00004a",
+                                "width": 159.9,
+                                "originX": 2.9500000000000455,
+                                "height": 59,
+                                "originY": 18,
+                                "name": "come_back_text",
+                                "font": "cpBurbankSmallBold"
+                            }
+                        ]
+                    },
+                    "originX": 0,
+                    "height": 81,
+                    "originY": 41,
+                    "name": "message_prompt"
+                }
+            ],
+            "width": 171,
+            "dynamic": {
+                "buttons": [
+                    {
+                        "originX": 5,
+                        "nineSliceRectLeft": 105.5,
+                        "nineSliceRectBottom": 29.25,
+                        "width": 166,
+                        "nineSliceRectRight": 112.4,
+                        "imageUp": "iglooworld_ipad2/likedisabled_btn_up.png",
+                        "height": 38,
+                        "originY": 0,
+                        "name": "likedisabled_btn",
+                        "nineSliceRectTop": 11.1
+                    },
+                    {
+                        "originX": 5,
+                        "nineSliceRectLeft": 45.55,
+                        "nineSliceRectBottom": 32.95,
+                        "width": 166,
+                        "nineSliceRectRight": 83.05,
+                        "imageUp": "iglooworld_ipad2/likeerror_btn_up.png",
+                        "height": 38,
+                        "originY": 0,
+                        "name": "likeerror_btn",
+                        "nineSliceRectTop": 3.55
+                    }
+                ]
+            },
+            "originX": 832,
+            "height": 122,
+            "originY": 8,
+            "name": "like"
+        },
+        {
+            "layout": {
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/tapdrag_vertical_icon.png",
+                        "width": 45,
+                        "originX": 947,
+                        "height": 113,
+                        "originY": 440,
+                        "name": "tapdrag_vertical_icon"
+                    }
+                ]
+            },
+            "components": [
+                {
+                    "layout": {
+                        "buttons": [
+                            {
+                                "originX": 47,
+                                "imageDown": "iglooworld_ipad2/sit_br_btn_down.png",
+                                "width": 45,
+                                "imageUp": "iglooworld_ipad2/sit_br_btn_up.png",
+                                "height": 44,
+                                "originY": 48,
+                                "name": "sit_br_btn"
+                            },
+                            {
+                                "originX": 47,
+                                "imageDown": "iglooworld_ipad2/sit_tr_btn_down.png",
+                                "width": 45,
+                                "imageUp": "iglooworld_ipad2/sit_tr_btn_up.png",
+                                "height": 44,
+                                "originY": 0,
+                                "name": "sit_tr_btn"
+                            },
+                            {
+                                "originX": 1,
+                                "imageDown": "iglooworld_ipad2/sit_bl_btn_down.png",
+                                "width": 44,
+                                "imageUp": "iglooworld_ipad2/sit_bl_btn_up.png",
+                                "height": 44,
+                                "originY": 48,
+                                "name": "sit_bl_btn"
+                            },
+                            {
+                                "originX": 1,
+                                "imageDown": "iglooworld_ipad2/sit_tl_btn_down.png",
+                                "width": 44,
+                                "imageUp": "iglooworld_ipad2/sit_tl_btn_up.png",
+                                "height": 44,
+                                "originY": 0,
+                                "name": "sit_tl_btn"
+                            },
+                            {
+                                "originX": 96,
+                                "imageDown": "iglooworld_ipad2/dance_btn_down.png",
+                                "width": 91,
+                                "imageUp": "iglooworld_ipad2/dance_btn_up.png",
+                                "height": 92,
+                                "originY": 0,
+                                "name": "dance_btn"
+                            },
+                            {
+                                "originX": 192,
+                                "imageDown": "iglooworld_ipad2/wave_btn_down.png",
+                                "width": 92,
+                                "imageUp": "iglooworld_ipad2/wave_btn_up.png",
+                                "height": 92,
+                                "originY": 0,
+                                "name": "wave_btn"
+                            }
+                        ]
+                    },
+                    "width": 284,
+                    "dynamic": {
+                        "images": [
+                            {
+                                "image": "iglooworld_ipad2/penguin_sit_icon.png",
+                                "width": 55,
+                                "originX": 19,
+                                "height": 47,
+                                "originY": 22,
+                                "name": "penguin_sit_icon"
+                            }
+                        ]
+                    },
+                    "originX": 1,
+                    "height": 92,
+                    "originY": 491,
+                    "name": "actions_menu_panel"
+                },
+                {
+                    "layout": {
+                        "buttons": [
+                            {
+                                "originX": 0,
+                                "imageDown": "iglooworld_ipad2/emote_laugh_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_laugh_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_laugh_btn"
+                            },
+                            {
+                                "originX": 49,
+                                "imageDown": "iglooworld_ipad2/emote_smile_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_smile_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_smile_btn"
+                            },
+                            {
+                                "originX": 98,
+                                "imageDown": "iglooworld_ipad2/emote_coffee_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_coffee_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_coffee_btn"
+                            },
+                            {
+                                "originX": 195,
+                                "imageDown": "iglooworld_ipad2/emote_face_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_face_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_face_btn"
+                            },
+                            {
+                                "originX": 244,
+                                "imageDown": "iglooworld_ipad2/emote_sad_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_sad_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_sad_btn"
+                            },
+                            {
+                                "originX": 293,
+                                "imageDown": "iglooworld_ipad2/emote_joystick_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_joystick_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_joystick_btn"
+                            },
+                            {
+                                "originX": 390,
+                                "imageDown": "iglooworld_ipad2/emote_surprise_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_surprise_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_surprise_btn"
+                            },
+                            {
+                                "originX": 439,
+                                "imageDown": "iglooworld_ipad2/emote_blaa_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_blaa_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_blaa_btn"
+                            },
+                            {
+                                "originX": 488,
+                                "imageDown": "iglooworld_ipad2/emote_popcorn_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_popcorn_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_popcorn_btn"
+                            },
+                            {
+                                "originX": 584,
+                                "imageDown": "iglooworld_ipad2/emote_wink_btn_down.png",
+                                "width": 47,
+                                "imageUp": "iglooworld_ipad2/emote_wink_btn_up.png",
+                                "height": 51,
+                                "originY": 0,
+                                "name": "emote_wink_btn"
+                            },
+                            {
+                                "originX": 634,
+                                "imageDown": "iglooworld_ipad2/emote_sick_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_sick_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_sick_btn"
+                            },
+                            {
+                                "originX": 683,
+                                "imageDown": "iglooworld_ipad2/emote_pizza_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_pizza_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_pizza_btn"
+                            },
+                            {
+                                "originX": 780,
+                                "imageDown": "iglooworld_ipad2/emote_angry_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_angry_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_angry_btn"
+                            },
+                            {
+                                "originX": 829,
+                                "imageDown": "iglooworld_ipad2/emote_shy_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_shy_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_shy_btn"
+                            },
+                            {
+                                "originX": 878,
+                                "imageDown": "iglooworld_ipad2/emote_icecream_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_icecream_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_icecream_btn"
+                            },
+                            {
+                                "originX": 146,
+                                "imageDown": "iglooworld_ipad2/emote_huh_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_huh_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_huh_btn"
+                            },
+                            {
+                                "originX": 341,
+                                "imageDown": "iglooworld_ipad2/emote_cake_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_cake_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_cake_btn"
+                            },
+                            {
+                                "originX": 975,
+                                "imageDown": "iglooworld_ipad2/emote_goodluck_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_goodluck_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_goodluck_btn"
+                            },
+                            {
+                                "originX": 536,
+                                "imageDown": "iglooworld_ipad2/emote_heart_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_heart_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_heart_btn"
+                            },
+                            {
+                                "originX": 731,
+                                "imageDown": "iglooworld_ipad2/emote_lightbulb_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_lightbulb_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_lightbulb_btn"
+                            },
+                            {
+                                "originX": 926,
+                                "imageDown": "iglooworld_ipad2/emote_flower_btn_down.png",
+                                "width": 46,
+                                "imageUp": "iglooworld_ipad2/emote_flower_btn_up.png",
+                                "height": 51,
+                                "originY": 1,
+                                "name": "emote_flower_btn"
+                            }
+                        ]
+                    },
+                    "width": 1022,
+                    "originX": 2,
+                    "height": 51,
+                    "originY": 586,
+                    "name": "emotes_menu_panel"
+                },
+                {
+                    "layout": {
+                        "labels": [
+                            {
+                                "originX": 30,
+                                "alignUp": "left",
+                                "tokenUp": "",
+                                "fontUp": "cpBurbankSmall",
+                                "sizeUp": "18",
+                                "width": 500,
+                                "colorUp": "#003765",
+                                "height": 26,
+                                "originY": 31,
+                                "name": "noloc_chat_item_text"
+                            }
+                        ],
+                        "scrollViews": [
+                            {
+                                "originX": 22,
+                                "height": 150,
+                                "originY": 18,
+                                "name": "chatlog_scrollview",
+                                "width": 510
+                            }
+                        ],
+                        "buttons": [
+                            {
+                                "originX": 540,
+                                "imageDisabled": "global/close_btn_disabled.png",
+                                "imageDown": "global/close_btn_down.png",
+                                "width": 40,
+                                "imageUp": "global/close_btn_up.png",
+                                "height": 40,
+                                "originY": 7,
+                                "name": "close_btn"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "image": "iglooworld_ipad2/chatlog_base.png",
+                                "width": 588,
+                                "originX": 0,
+                                "height": 179,
+                                "originY": 0,
+                                "name": "chatlog_base"
+                            }
+                        ]
+                    },
+                    "width": 588,
+                    "dynamic": {
+                        "buttons": [
+                            {
+                                "originX": 22,
+                                "imageDown": "iglooworld_ipad2/chat_item_btn_down.png",
+                                "width": 510,
+                                "imageUp": "iglooworld_ipad2/chat_item_btn_up.png",
+                                "height": 49,
+                                "originY": 18,
+                                "name": "chat_item_btn"
+                            }
+                        ]
+                    },
+                    "originX": 219,
+                    "height": 179,
+                    "originY": 462,
+                    "name": "chatlog"
+                }
+            ],
+            "width": 1024,
+            "dynamic": {
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/targetreticle_icon.png",
+                        "width": 117,
+                        "originX": 11,
+                        "height": 117,
+                        "originY": 515,
+                        "name": "targetreticle_icon"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 38,
+                        "tokenUp": "",
+                        "imageDown": "iglooworld_ipad2/phrasechat_brick_btn_down.png",
+                        "tFontUp": "cpBurbankSmall",
+                        "imageUp": "iglooworld_ipad2/phrasechat_brick_btn_up.png",
+                        "tSizeUp": "16",
+                        "tColorUp": "#ffffff",
+                        "nineSliceRectTop": 13.9,
+                        "nineSliceRectLeft": 15.65,
+                        "nineSliceRectBottom": 26.5,
+                        "width": 160,
+                        "nineSliceRectRight": 144.6,
+                        "originX": 315,
+                        "imageDisabled": "iglooworld_ipad2/phrasechat_brick_btn_disabled.png",
+                        "originY": 599,
+                        "name": "phrasechat_brick_btn",
+                        "tAlignUp": "center"
+                    }
+                ]
+            },
+            "originX": 0,
+            "height": 641,
+            "originY": 0,
+            "name": "phrasechat_view"
+        },
+        {
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "token": "iglooworld_ipad2.oops_igloo_unlock.unlock_igloo_text",
+                        "size": "30",
+                        "color": "#ffffff",
+                        "width": 504.1,
+                        "originX": 149,
+                        "height": 75.5,
+                        "originY": 327,
+                        "name": "unlock_igloo_text",
+                        "font": "cpBurbankBgWdBold"
+                    },
+                    {
+                        "align": "left",
+                        "token": "iglooworld_ipad2.oops_igloo_unlock.members_text",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "width": 457.95,
+                        "originX": 148,
+                        "height": 25.15,
+                        "originY": 412,
+                        "name": "members_text",
+                        "font": "cpBurbankBgWdBold"
+                    },
+                    {
+                        "align": "left",
+                        "token": "iglooworld_ipad2.oops_igloo_unlock.unlock_igloo_details_text",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "width": 458.95,
+                        "originX": 148,
+                        "height": 112.05,
+                        "originY": 437,
+                        "name": "unlock_igloo_details_text",
+                        "font": "cpBurbankSmallBold"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "originX": 950,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "imageDown": "global/close_btn_down.png",
+                        "width": 40,
+                        "imageUp": "global/close_btn_up.png",
+                        "height": 40,
+                        "originY": 68,
+                        "name": "close_btn"
+                    },
+                    {
+                        "tSizeDown": "18",
+                        "height": 48,
+                        "tokenUp": "iglooworld_ipad2.igloounlock_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_up_text",
+                        "imageDown": "global/ylw_btn_down.png",
+                        "tColorDisabled": "#6a4e27",
+                        "tFontUp": "cpBurbankSmallBold",
+                        "imageUp": "global/ylw_btn_up.png",
+                        "tSizeUp": "18",
+                        "tAlignDisabled": "center",
+                        "tColorDown": "#6a4e27",
+                        "tColorUp": "#6a4e27",
+                        "originY": 541,
+                        "tAlignDown": "center",
+                        "imageDisabled": "global/ylw_btn_disabled.png",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "width": 475,
+                        "tAlignUp": "center",
+                        "originX": 145,
+                        "tokenDisabled": "iglooworld_ipad2.igloounlock_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_disabled_text",
+                        "tSizeDisabled": "18",
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "iglooworld_ipad2.igloounlock_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_down_text",
+                        "name": "igloounlock_learn_more_button"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/igloo_unlock_bg.png",
+                        "width": 911,
+                        "originX": 68,
+                        "height": 524,
+                        "originY": 82,
+                        "name": "igloo_unlock_bg"
+                    }
+                ]
+            },
+            "width": 1260,
+            "originX": -11,
+            "height": 859,
+            "originY": 40,
+            "name": "oops_igloo_unlock"
+        },
+        {
+            "layout": {
+                "scrollViews": [
+                    {
+                        "originX": 0,
+                        "height": 225,
+                        "originY": 25,
+                        "name": "igloo_selector_list_frame",
+                        "width": 1024
+                    }
+                ],
+                "buttons": [
+                    {
+                        "originX": 981,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "imageDown": "global/close_btn_down.png",
+                        "width": 40,
+                        "imageUp": "global/close_btn_up.png",
+                        "height": 40,
+                        "originY": 6,
+                        "name": "close_btn"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/igloo_selector_base.png",
+                        "width": 1024,
+                        "originX": 0,
+                        "height": 268,
+                        "originY": 0,
+                        "name": "igloo_selector_base"
+                    }
+                ]
+            },
+            "components": [
+                {
+                    "layout": {
+                        "buttons": [
+                            {
+                                "originX": 0,
+                                "imageDown": "iglooworld_ipad2/addigloo_btn_down.png",
+                                "width": 257,
+                                "imageUp": "iglooworld_ipad2/addigloo_btn_up.png",
+                                "height": 216,
+                                "originY": 0,
+                                "name": "addigloo_btn"
+                            }
+                        ]
+                    },
+                    "width": 257,
+                    "dynamic": {
+                        "images": [
+                            {
+                                "image": "iglooworld_ipad2/badge_icon.png",
+                                "width": 78,
+                                "originX": 86,
+                                "height": 69,
+                                "originY": 80,
+                                "name": "badge_icon"
+                            }
+                        ]
+                    },
+                    "originX": 394,
+                    "height": 216,
+                    "originY": 29,
+                    "name": "addigloo_btn"
+                },
+                {
+                    "layout": {
+                        "labels": [
+                            {
+                                "align": "left",
+                                "token": "",
+                                "size": "21",
+                                "color": "#1f5380",
+                                "width": 138.75,
+                                "originX": 96,
+                                "height": 28.65,
+                                "originY": 168,
+                                "name": "noloc_likesnumber_text",
+                                "font": "cpBurbankSmallBold"
+                            },
+                            {
+                                "align": "right",
+                                "token": "iglooworld_ipad2.buttonsigloo_selector_btn.likes_text",
+                                "size": "16",
+                                "color": "#1f5380",
+                                "width": 89,
+                                "originX": 7,
+                                "height": 42.4,
+                                "originY": 162,
+                                "name": "likes_text",
+                                "font": "cpBurbankSmall"
+                            }
+                        ],
+                        "buttons": [
+                            {
+                                "originX": 0,
+                                "imageDown": "iglooworld_ipad2/igloo_selector_btn_down.png",
+                                "width": 257,
+                                "imageUp": "iglooworld_ipad2/igloo_selector_btn_up.png",
+                                "height": 216,
+                                "originY": 0,
+                                "name": "igloo_selector_btn"
+                            }
+                        ]
+                    },
+                    "width": 257,
+                    "dynamic": {
+                        "images": [
+                            {
+                                "image": "iglooworld_ipad2/igloo_thumb_mask.png",
+                                "width": 237,
+                                "originX": 7,
+                                "height": 150,
+                                "originY": 7,
+                                "name": "igloo_thumb_mask"
+                            },
+                            {
+                                "image": "iglooworld_ipad2/badge_icon.png",
+                                "width": 78,
+                                "originX": 87,
+                                "height": 69,
+                                "originY": 49,
+                                "name": "badge_icon"
+                            }
+                        ]
+                    },
+                    "originX": 104,
+                    "height": 216,
+                    "originY": 29,
+                    "name": "igloo_selector_states_btn"
+                }
+            ],
+            "width": 1024,
+            "originX": 0,
+            "height": 268,
+            "originY": 500,
+            "name": "igloo_selector"
+        },
+        {
+            "layout": {
+                "textFields": [
+                    {
+                        "align": "left",
+                        "token": "iglooworld_ipad2.chat_input_sm.chat_input_text",
+                        "size": "16",
+                        "color": "#003765",
+                        "width": 414.95,
+                        "originX": 307,
+                        "height": 25.6,
+                        "originY": 21,
+                        "name": "chat_input_text",
+                        "font": "cpBurbankSmall"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "originX": 956,
+                        "imageDisabled": "global/igloo_btn_disabled.png",
+                        "imageDown": "global/igloo_btn_down.png",
+                        "width": 60,
+                        "imageUp": "global/igloo_btn_up.png",
+                        "height": 60,
+                        "originY": 4,
+                        "name": "igloo_btn"
+                    },
+                    {
+                        "originX": 189,
+                        "imageDisabled": "global/throw_btn_disabled.png",
+                        "imageDown": "global/throw_btn_down.png",
+                        "width": 62,
+                        "imageUp": "global/throw_btn_up.png",
+                        "height": 62,
+                        "originY": 1,
+                        "imageSelected": "global/throw_btn_selected.png",
+                        "name": "throw_btn"
+                    },
+                    {
+                        "originX": 127,
+                        "imageDisabled": "global/actions_btn_disabled.png",
+                        "imageDown": "global/actions_btn_down.png",
+                        "width": 60,
+                        "imageUp": "global/actions_btn_up.png",
+                        "height": 62,
+                        "originY": 0,
+                        "imageSelected": "global/actions_btn_selected.png",
+                        "name": "actions_btn"
+                    },
+                    {
+                        "originX": 899,
+                        "imageDisabled": "global/store_btn_disabled.png",
+                        "imageDown": "global/store_btn_down.png",
+                        "width": 57,
+                        "imageUp": "global/store_btn_up.png",
+                        "height": 57,
+                        "originY": 5,
+                        "name": "store_btn"
+                    },
+                    {
+                        "originX": 781,
+                        "imageDisabled": "global/friends_btn_disabled.png",
+                        "imageDown": "global/friends_btn_down.png",
+                        "width": 57,
+                        "imageUp": "global/friends_btn_up.png",
+                        "height": 57,
+                        "originY": 5,
+                        "name": "friends_btn"
+                    },
+                    {
+                        "originX": 840,
+                        "imageDisabled": "global/penguin_btn_disabled.png",
+                        "imageDown": "global/penguin_btn_down.png",
+                        "width": 57,
+                        "imageUp": "global/penguin_btn_up.png",
+                        "height": 57,
+                        "originY": 5,
+                        "name": "penguin_btn"
+                    },
+                    {
+                        "originX": 957,
+                        "imageDisabled": "global/edit_igloo_btn_disabled.png",
+                        "imageDown": "global/edit_igloo_btn_down.png",
+                        "width": 60,
+                        "imageUp": "global/edit_igloo_btn_up.png",
+                        "height": 60,
+                        "originY": 4,
+                        "name": "edit_igloo_btn"
+                    },
+                    {
+                        "originX": 10,
+                        "imageDisabled": "global/blog_btn_disabled.png",
+                        "imageDown": "global/blog_btn_down.png",
+                        "width": 57,
+                        "imageUp": "global/blog_btn_up.png",
+                        "height": 57,
+                        "originY": 6,
+                        "name": "blog_btn"
+                    },
+                    {
+                        "originX": 68,
+                        "imageDisabled": "global/map_btn_disabled.png",
+                        "imageDown": "global/map_btn_down.png",
+                        "width": 60,
+                        "imageUp": "global/map_btn_up.png",
+                        "height": 60,
+                        "originY": 4,
+                        "imageSelected": "global/map_btn_selected.png",
+                        "name": "map_btn"
+                    },
+                    {
+                        "originX": 723,
+                        "imageDisabled": "global/chat_btn_disabled.png",
+                        "imageDown": "global/chat_btn_down.png",
+                        "width": 54,
+                        "imageUp": "global/chat_btn_up.png",
+                        "height": 54,
+                        "originY": 7,
+                        "name": "chat_btn"
+                    },
+                    {
+                        "originX": 252,
+                        "imageDisabled": "global/chatlog_btn_disabled.png",
+                        "imageDown": "global/chatlog_btn_down.png",
+                        "width": 54,
+                        "imageUp": "global/chatlog_btn_up.png",
+                        "height": 54,
+                        "originY": 7,
+                        "imageSelected": "global/chatlog_btn_selected.png",
+                        "name": "chatlog_btn"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/lower_hud_world_sm_base.png",
+                        "width": 1024,
+                        "originX": 0,
+                        "height": 66,
+                        "originY": 0,
+                        "name": "lower_hud_world_sm_base"
+                    }
+                ]
+            },
+            "width": 1024,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "token": "",
+                        "size": "14",
+                        "color": "#ffffff",
+                        "width": 26.6,
+                        "originX": 817.05,
+                        "height": 25.15,
+                        "originY": 2,
+                        "name": "noloc_friend_notification_number_text",
+                        "font": "cpBurbankSmallBold"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/friends_notification_badge_base.png",
+                        "width": 30,
+                        "originX": 814,
+                        "height": 30,
+                        "originY": 2,
+                        "name": "friends_notification_badge_base"
+                    },
+                    {
+                        "image": "global/lib_breadcrumb_icon.png",
+                        "width": 21,
+                        "originX": 109,
+                        "height": 21,
+                        "originY": 10,
+                        "name": "lib_breadcrumb_icon"
+                    },
+                    {
+                        "image": "iglooworld_ipad2/chat_input_sm_base_disabled.png",
+                        "width": 520,
+                        "originX": 254,
+                        "height": 51,
+                        "originY": 8,
+                        "name": "chat_input_sm_base_disabled"
+                    },
+                    {
+                        "image": "iglooworld_ipad2/chat_input_sm_base.png",
+                        "width": 520,
+                        "originX": 254,
+                        "height": 51,
+                        "originY": 8,
+                        "name": "chat_input_sm_base"
+                    }
+                ]
+            },
+            "originX": 0,
+            "height": 66,
+            "originY": 702,
+            "name": "lowerhud_sm"
+        },
+        {
+            "layout": {
+                "textFields": [
+                    {
+                        "align": "left",
+                        "token": "iglooworld_ipad2.chat_input.chat_input_text",
+                        "size": "16",
+                        "color": "#003765",
+                        "width": 297,
+                        "originX": 365,
+                        "height": 23.2,
+                        "originY": 68,
+                        "name": "chat_input_text",
+                        "font": "cpBurbankSmall"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "originX": 947,
+                        "imageDisabled": "global/igloo_btn_disabled.png",
+                        "imageDown": "global/igloo_btn_down.png",
+                        "width": 75,
+                        "imageUp": "global/igloo_btn_up.png",
+                        "height": 75,
+                        "originY": 43,
+                        "name": "igloo_btn"
+                    },
+                    {
+                        "originX": 229,
+                        "imageDisabled": "global/throw_btn_disabled.png",
+                        "imageDown": "global/throw_btn_down.png",
+                        "width": 77,
+                        "imageUp": "global/throw_btn_up.png",
+                        "height": 77,
+                        "originY": 39,
+                        "imageSelected": "global/throw_btn_selected.png",
+                        "name": "throw_btn"
+                    },
+                    {
+                        "originX": 150,
+                        "imageDisabled": "global/actions_btn_disabled.png",
+                        "imageDown": "global/actions_btn_down.png",
+                        "width": 75,
+                        "imageUp": "global/actions_btn_up.png",
+                        "height": 77,
+                        "originY": 38,
+                        "imageSelected": "global/actions_btn_selected.png",
+                        "name": "actions_btn"
+                    },
+                    {
+                        "originX": 874,
+                        "imageDisabled": "global/store_btn_disabled.png",
+                        "imageDown": "global/store_btn_down.png",
+                        "width": 71,
+                        "imageUp": "global/store_btn_up.png",
+                        "height": 71,
+                        "originY": 45,
+                        "name": "store_btn"
+                    },
+                    {
+                        "originX": 724,
+                        "imageDisabled": "global/friends_btn_disabled.png",
+                        "imageDown": "global/friends_btn_down.png",
+                        "width": 71,
+                        "imageUp": "global/friends_btn_up.png",
+                        "height": 71,
+                        "originY": 45,
+                        "name": "friends_btn"
+                    },
+                    {
+                        "originX": 799,
+                        "imageDisabled": "global/penguin_btn_disabled.png",
+                        "imageDown": "global/penguin_btn_down.png",
+                        "width": 71,
+                        "imageUp": "global/penguin_btn_up.png",
+                        "height": 71,
+                        "originY": 45,
+                        "name": "penguin_btn"
+                    },
+                    {
+                        "originX": 948,
+                        "imageDisabled": "global/edit_igloo_btn_disabled.png",
+                        "imageDown": "global/edit_igloo_btn_down.png",
+                        "width": 75,
+                        "imageUp": "global/edit_igloo_btn_up.png",
+                        "height": 75,
+                        "originY": 43,
+                        "name": "edit_igloo_btn"
+                    },
+                    {
+                        "originX": 3,
+                        "imageDisabled": "global/blog_btn_disabled.png",
+                        "imageDown": "global/blog_btn_down.png",
+                        "width": 71,
+                        "imageUp": "global/blog_btn_up.png",
+                        "height": 71,
+                        "originY": 45,
+                        "name": "blog_btn"
+                    },
+                    {
+                        "originX": 76,
+                        "imageDisabled": "global/map_btn_disabled.png",
+                        "imageDown": "global/map_btn_down.png",
+                        "width": 75,
+                        "imageUp": "global/map_btn_up.png",
+                        "height": 75,
+                        "originY": 44,
+                        "imageSelected": "global/map_btn_selected.png",
+                        "name": "map_btn"
+                    },
+                    {
+                        "originX": 663,
+                        "imageDisabled": "global/chat_btn_disabled.png",
+                        "imageDown": "global/chat_btn_down.png",
+                        "width": 54,
+                        "imageUp": "global/chat_btn_up.png",
+                        "height": 54,
+                        "originY": 54,
+                        "name": "chat_btn"
+                    },
+                    {
+                        "originX": 310,
+                        "imageDisabled": "global/chatlog_btn_disabled.png",
+                        "imageDown": "global/chatlog_btn_down.png",
+                        "width": 54,
+                        "imageUp": "global/chatlog_btn_up.png",
+                        "height": 54,
+                        "originY": 54,
+                        "imageSelected": "global/chatlog_btn_selected.png",
+                        "name": "chatlog_btn"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/help_arrow.png",
+                        "width": 56,
+                        "originX": 958,
+                        "height": 51,
+                        "originY": 11,
+                        "name": "help_arrow"
+                    },
+                    {
+                        "image": "global/lower_hud_world_base.png",
+                        "width": 1024,
+                        "originX": 0,
+                        "height": 128,
+                        "originY": 0,
+                        "name": "lower_hud_world_base"
+                    }
+                ]
+            },
+            "width": 1024,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "token": "",
+                        "size": "14",
+                        "color": "#ffffff",
+                        "width": 26.6,
+                        "originX": 774.1,
+                        "height": 25.15,
+                        "originY": 36,
+                        "name": "noloc_friend_notification_number_text",
+                        "font": "cpBurbankSmallBold"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/friends_notification_badge_base.png",
+                        "width": 30,
+                        "originX": 771,
+                        "height": 30,
+                        "originY": 36,
+                        "name": "friends_notification_badge_base"
+                    },
+                    {
+                        "image": "global/lib_breadcrumb_icon.png",
+                        "width": 21,
+                        "originX": 124,
+                        "height": 21,
+                        "originY": 50,
+                        "name": "lib_breadcrumb_icon"
+                    },
+                    {
+                        "image": "iglooworld_ipad2/chat_input_base.png",
+                        "width": 402,
+                        "originX": 312,
+                        "height": 51,
+                        "originY": 55,
+                        "name": "chat_input_base"
+                    },
+                    {
+                        "image": "iglooworld_ipad2/chat_input_base_disabled.png",
+                        "width": 402,
+                        "originX": 312,
+                        "height": 51,
+                        "originY": 55,
+                        "name": "chat_input_base_disabled"
+                    }
+                ]
+            },
+            "originX": 0,
+            "height": 128,
+            "originY": 640,
+            "name": "lowerhud_world"
+        },
+        {
+            "layout": {
+                "images": [
+                    {
+                        "image": "iglooworld_ipad2/igloo_loader_bg.png",
+                        "width": 1024,
+                        "originX": 0,
+                        "height": 768,
+                        "originY": 0,
+                        "name": "igloo_loader_bg"
+                    }
+                ]
+            },
+            "width": 1024,
+            "originX": 0,
+            "height": 768,
+            "originY": 0,
+            "name": "loader_backgrounds"
+        }
+    ],
+    "layout": {
+        "frames": [
+            {
+                "originX": 0,
+                "height": 640,
+                "originY": 0,
+                "name": "mp_world",
+                "width": 1024
+            }
+        ],
+        "buttons": [
+            {
+                "originX": 9,
+                "imageDisabled": "global/back_btn_disabled.png",
+                "imageDown": "global/back_btn_down.png",
+                "width": 64,
+                "imageUp": "global/back_btn_up.png",
+                "height": 34,
+                "originY": 13,
+                "name": "back_btn"
+            }
+        ]
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "layout": {
+        "labels": [
+            {
+                "name": "video_title_text",
+                "originX": 238,
+                "width": 547.95,
+                "font": "cpBurbankSmallBold",
+                "color": "#ffffff",
+                "height": 27.5,
+                "token": "blogvideo_ipad2.stage.video_title_text",
+                "originY": 23,
+                "size": "20",
+                "align": "center"
+            },
+            {
+                "name": "blog_title_text",
+                "originX": 238,
+                "width": 547.95,
+                "font": "cpBurbankSmallBold",
+                "color": "#ffffff",
+                "height": 27.5,
+                "token": "blogvideo_ipad2.stage.blog_title_text",
+                "originY": 23,
+                "size": "20",
+                "align": "center"
+            }
+        ],
+        "frames": [
+            {
+                "height": 695,
+                "name": "webview",
+                "originX": 0,
+                "width": 1024,
+                "originY": 73
+            }
+        ],
+        "buttons": [
+            {
+                "name": "close_btn",
+                "imageDisabled": "global/close_btn_disabled.png",
+                "originX": 971,
+                "imageDown": "global/close_btn_down.png",
+                "width": 40,
+                "height": 40,
+                "originY": 17,
+                "imageUp": "global/close_btn_up.png"
+            },
+            {
+                "name": "blog_btn",
+                "originX": 17,
+                "imageUp": "blogvideo_ipad2/blog_btn_up.png",
+                "imageDown": "blogvideo_ipad2/blog_btn_down.png",
+                "width": 75,
+                "height": 65,
+                "originY": 1,
+                "imageSelected": "blogvideo_ipad2/blog_btn_selected.png"
+            },
+            {
+                "name": "videos_btn",
+                "originX": 91,
+                "imageUp": "blogvideo_ipad2/videos_btn_up.png",
+                "imageDown": "blogvideo_ipad2/videos_btn_down.png",
+                "width": 75,
+                "height": 65,
+                "originY": 1,
+                "imageSelected": "blogvideo_ipad2/videos_btn_selected.png"
+            }
+        ],
+        "images": [
+            {
+                "name": "header",
+                "originX": 0,
+                "width": 1024,
+                "height": 73,
+                "image": "blogvideo_ipad2/header.png",
+                "originY": 0
+            }
+        ]
+    }
+}

@@ -1,0 +1,82 @@
+{
+
+    "sourceWidth": 1024,
+    "components": [
+        {
+            "originX": 366,
+            "hint_floatRight": 1,
+            "originY": 0,
+            "name": "communicator",
+            "width": 688,
+            "hint_scaleComponent": 2.5,
+            "height": 329,
+            "layout": {
+                "labels": [
+                    {
+                        "originX": 41,
+                        "originY": 60,
+                        "width": 398,
+                        "align": "left",
+                        "font": "cpBurbankSmallBold",
+                        "height": 100,
+                        "token": "",
+                        "color": "#103c5e",
+                        "name": "noloc_task_text",
+                        "size": "18"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 659,
+                        "height": 211,
+                        "name": "dismiss_speech_btn",
+                        "imageUp": "quests/questcommunicator/dismiss_speech_btn_up.png"
+                    },
+                    {
+                        "originX": 481,
+                        "luaCommand": "QUEST_COMMUNICATOR_TOUCHED",
+                        "originY": 0,
+                        "width": 170,
+                        "height": 178,
+                        "name": "command_btn",
+                        "imageUp": "quests/questcommunicator/command_btn_up.png"
+                    }
+                ],
+                "images": [
+                    {
+                        "originX": 20,
+                        "originY": 27,
+                        "width": 479,
+                        "height": 161,
+                        "image": "quests/questcommunicator/speech_bubble.png",
+                        "name": "speech_bubble"
+                    }
+                ]
+            },
+            "dynamic": {
+                "images": [
+                    {
+                        "originX": 481,
+                        "originY": 0,
+                        "width": 170,
+                        "height": 178,
+                        "image": "quests/questcommunicator/npc_image.png",
+                        "name": "npc_image"
+                    },
+                    {
+                        "originX": 481,
+                        "originY": 0,
+                        "width": 177,
+                        "height": 206,
+                        "image": "quests/questcommunicator/characters_all_bg.png",
+                        "name": "characters_all_bg"
+                    }
+                ]
+            }
+        }
+    ],
+    "sourceHeight": 768
+
+}

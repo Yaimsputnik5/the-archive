@@ -1,0 +1,221 @@
+{
+    "components": [
+        {
+            "layout": {
+                "images": [
+                    {
+                        "nineSliceRectTop": 17,
+                        "image": "uitogameobjecttracker_ipad2/chatbubble.png",
+                        "nineSliceRectLeft": 22,
+                        "width": 214,
+                        "nineSliceRectBottom": 40.35,
+                        "height": 71,
+                        "nineSliceRectRight": 195,
+                        "originX": 0,
+                        "name": "chatbubble",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "token": "",
+                        "size": "18",
+                        "color": "#000000",
+                        "width": 189.95,
+                        "height": 25.6,
+                        "originX": 14,
+                        "name": "noloc_chat_text",
+                        "originY": 12.9,
+                        "font": "cpBurbankSmall"
+                    }
+                ]
+            },
+            "width": 214,
+            "height": 85,
+            "originX": 2,
+            "name": "chat_bubble",
+            "originY": -13,
+            "dynamic": {
+                "images": [
+                    {
+                        "image": "global/lib_angry_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_angry_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_blaa_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_blaa_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_cake_icon.png",
+                        "width": 30,
+                        "height": 37,
+                        "originX": 95,
+                        "name": "lib_cake_icon",
+                        "originY": 17
+                    },
+                    {
+                        "image": "global/lib_coffee_icon.png",
+                        "width": 40,
+                        "height": 35,
+                        "originX": 89,
+                        "name": "lib_coffee_icon",
+                        "originY": 18
+                    },
+                    {
+                        "image": "global/lib_face_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_face_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_goodluck_icon.png",
+                        "width": 30,
+                        "height": 36,
+                        "originX": 95,
+                        "name": "lib_goodluck_icon",
+                        "originY": 18
+                    },
+                    {
+                        "image": "global/lib_heart_icon.png",
+                        "width": 30,
+                        "height": 31,
+                        "originX": 95,
+                        "name": "lib_heart_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_huh_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_huh_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_icecream_icon.png",
+                        "width": 26,
+                        "height": 34,
+                        "originX": 96,
+                        "name": "lib_icecream_icon",
+                        "originY": 18
+                    },
+                    {
+                        "image": "global/lib_joystick_icon.png",
+                        "width": 31,
+                        "height": 35,
+                        "originX": 94,
+                        "name": "lib_joystick_icon",
+                        "originY": 17
+                    },
+                    {
+                        "image": "global/lib_laugh_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_laugh_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_lightbulb_icon.png",
+                        "width": 24,
+                        "height": 35,
+                        "originX": 98,
+                        "name": "lib_lightbulb_icon",
+                        "originY": 18
+                    },
+                    {
+                        "image": "global/lib_pizza_icon.png",
+                        "width": 34,
+                        "height": 29,
+                        "originX": 93,
+                        "name": "lib_pizza_icon",
+                        "originY": 21
+                    },
+                    {
+                        "image": "global/lib_popcorn_icon.png",
+                        "width": 25,
+                        "height": 33,
+                        "originX": 97,
+                        "name": "lib_popcorn_icon",
+                        "originY": 18
+                    },
+                    {
+                        "image": "global/lib_rose_icon.png",
+                        "width": 41,
+                        "height": 34,
+                        "originX": 89,
+                        "name": "lib_rose_icon",
+                        "originY": 18
+                    },
+                    {
+                        "image": "global/lib_sad_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_sad_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_shy_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_shy_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_sick_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_sick_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_smile_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_smile_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_surprise_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_surprise_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "global/lib_wink_icon.png",
+                        "width": 31,
+                        "height": 32,
+                        "originX": 94,
+                        "name": "lib_wink_icon",
+                        "originY": 19
+                    },
+                    {
+                        "image": "uitogameobjecttracker_ipad2/emotebubble.png",
+                        "width": 105,
+                        "height": 85,
+                        "originX": 56,
+                        "name": "emotebubble",
+                        "originY": 0
+                    }
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,111 @@
+{
+    "layout": {
+        "buttons": [
+            {
+                "autoClose": true,
+                "height": 40,
+                "hint_floatRight": 1,
+                "hint_scaleComponent": 1.5,
+                "hint_xOffset": -10,
+                "hint_yOffset": 10,
+                "imageDisabled": "parties/151202_december/151202_item_oops/close_btn_disabled.png",
+                "imageDown": "parties/151202_december/151202_item_oops/close_btn_down.png",
+                "imageUp": "parties/151202_december/151202_item_oops/close_btn_up.png",
+                "name": "close_btn",
+                "originX": 940,
+                "originY": 108,
+                "width": 40
+            },
+            {
+                "height": 52.45,
+                "hint_scale_text": 1.3,
+                "imageDisabled": "parties/151202_december/151202_item_oops/ylw_btn_disabled.png",
+                "imageDown": "parties/151202_december/151202_item_oops/ylw_btn_down.png",
+                "imageUp": "parties/151202_december/151202_item_oops/ylw_btn_up.png",
+                "name": "about_member_btn",
+                "nineSliceRectBottom": 10.25,
+                "nineSliceRectLeft": 10.25,
+                "nineSliceRectRight": 10.099999999999994,
+                "nineSliceRectTop": 8.9,
+                "originX": 562,
+                "originY": 566,
+                "tAlignDisabled": "center",
+                "tAlignDown": "center",
+                "tAlignUp": "center",
+                "tColorDisabled": "#6a4e27",
+                "tColorDown": "#6a4e27",
+                "tColorUp": "#6a4e27",
+                "tFontDisabled": "cpProximaNovaBold",
+                "tFontDown": "cpProximaNovaBold",
+                "tFontUp": "cpProximaNovaBold",
+                "tOriginXDisabled": 4,
+                "tOriginXDown": 4,
+                "tOriginXUp": 4,
+                "tOriginYDisabled": 10,
+                "tOriginYDown": 10,
+                "tOriginYUp": 10,
+                "tSizeDisabled": 18,
+                "tSizeDown": 18,
+                "tSizeUp": 18,
+                "tokenDisabled": "7bfcf88f-4f47-4d36-972f-365b79fe248e",
+                "tokenDown": "7bfcf88f-4f47-4d36-972f-365b79fe248e",
+                "tokenUp": "7bfcf88f-4f47-4d36-972f-365b79fe248e",
+                "width": 376.25
+            }
+        ],
+        "images": [
+            {
+                "height": 523.8,
+                "image": "parties/151202_december/151202_item_oops/oops_party_bg.png",
+                "name": "oops_party_bg",
+                "originX": 52,
+                "originY": 122,
+                "width": 910.05
+            }
+        ],
+        "labels": [
+            {
+                "align": "left",
+                "color": "#fed43a",
+                "font": "cpBurbankSmallBold",
+                "height": 28,
+                "name": "members_can_text",
+                "originX": 119,
+                "originY": 172,
+                "size": 20,
+                "token": "e20c7372-bef4-47e4-9e6e-67f1548cafb7",
+                "width": 419.15
+            },
+            {
+                "align": "left",
+                "color": "#ffffff",
+                "font": "cpBurbankSmallBold",
+                "height": 116.65,
+                "name": "members_detail_text",
+                "originX": 119,
+                "originY": 200,
+                "size": 18,
+                "token": "w.app.prompt.oops.december2015.content1",
+                "width": 418.35
+            },
+            {
+                "align": "left",
+                "color": "#99ffcc",
+                "font": "cpBurbankSmallBold",
+                "height": 39.05,
+                "name": "title_text",
+                "originX": 82,
+                "originY": 133,
+                "size": 24,
+                "token": "d37c0bf3-59f9-4a79-b585-bc608c2975b2",
+                "width": 846.25
+            }
+        ]
+    },
+    "name": "151202_item_oops",
+    "namespace": "151202_item_oops",
+    "project-id": "cpUI",
+    "source-path": "/parties/151202_december/",
+    "sourceHeight": 768,
+    "sourceWidth": 1024
+}

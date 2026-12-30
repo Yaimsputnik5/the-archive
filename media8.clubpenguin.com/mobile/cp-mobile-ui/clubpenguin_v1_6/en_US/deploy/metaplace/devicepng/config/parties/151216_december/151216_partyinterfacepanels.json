@@ -1,0 +1,317 @@
+{
+  "components": [
+    {
+      "height": 367,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 169.9,
+            "imageDisabled": "parties/151216_december/151216_partyinterfacepanels/gotherebtn5_disabled.png",
+            "imageDown": "parties/151216_december/151216_partyinterfacepanels/gotherebtn5_down.png",
+            "imageSelected": "parties/151216_december/151216_partyinterfacepanels/gotherebtn5_selected.png",
+            "imageUp": "parties/151216_december/151216_partyinterfacepanels/gotherebtn5_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "plaza",
+            "name": "goThereBtn5",
+            "originX": 77,
+            "originY": 138,
+            "width": 266.45
+          }
+        ],
+        "images": [
+          {
+            "height": 367,
+            "image": "parties/151216_december/151216_partyinterfacepanels/task_bg5.png",
+            "name": "task_bg5",
+            "originX": 0,
+            "originY": 0,
+            "width": 419
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 76.5,
+            "name": "descriptionText5",
+            "originX": 86,
+            "originY": 62,
+            "size": 18,
+            "token": "w.app.december2015.ui.plaza",
+            "width": 247.95
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText5",
+            "originX": 112,
+            "originY": 252,
+            "size": 24,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 199
+          }
+        ]
+      },
+      "name": "task5",
+      "originX": 0,
+      "originY": 0,
+      "width": 419
+    },
+    {
+      "height": 366.95,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 169.9,
+            "imageDisabled": "parties/151216_december/151216_partyinterfacepanels/gotherebtn4_disabled.png",
+            "imageDown": "parties/151216_december/151216_partyinterfacepanels/gotherebtn4_down.png",
+            "imageSelected": "parties/151216_december/151216_partyinterfacepanels/gotherebtn4_selected.png",
+            "imageUp": "parties/151216_december/151216_partyinterfacepanels/gotherebtn4_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "beach",
+            "name": "goThereBtn4",
+            "originX": 77,
+            "originY": 138,
+            "width": 266.45
+          }
+        ],
+        "images": [
+          {
+            "height": 366.95,
+            "image": "parties/151216_december/151216_partyinterfacepanels/task_bg4.png",
+            "name": "task_bg4",
+            "originX": 0,
+            "originY": 0,
+            "width": 419
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 76.5,
+            "name": "descriptionText4",
+            "originX": 85,
+            "originY": 62,
+            "size": 18,
+            "token": "w.app.december2015.ui.beach",
+            "width": 250.95
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText4",
+            "originX": 112,
+            "originY": 251.8,
+            "size": 24,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 199
+          }
+        ]
+      },
+      "name": "task4",
+      "originX": 0,
+      "originY": 0,
+      "width": 419
+    },
+    {
+      "height": 366.95,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 169.9,
+            "imageDisabled": "parties/151216_december/151216_partyinterfacepanels/gotherebtn3_disabled.png",
+            "imageDown": "parties/151216_december/151216_partyinterfacepanels/gotherebtn3_down.png",
+            "imageSelected": "parties/151216_december/151216_partyinterfacepanels/gotherebtn3_selected.png",
+            "imageUp": "parties/151216_december/151216_partyinterfacepanels/gotherebtn3_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "forest",
+            "name": "goThereBtn3",
+            "originX": 77,
+            "originY": 138,
+            "width": 266.45
+          }
+        ],
+        "images": [
+          {
+            "height": 366.95,
+            "image": "parties/151216_december/151216_partyinterfacepanels/task_bg3.png",
+            "name": "task_bg3",
+            "originX": 0,
+            "originY": 0,
+            "width": 419
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 76,
+            "name": "descriptionText3",
+            "originX": 79.05,
+            "originY": 62.25,
+            "size": 18,
+            "token": "w.app.december2015.ui.snowforts",
+            "width": 259.9
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText3",
+            "originX": 112,
+            "originY": 251.2,
+            "size": 24,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 199
+          }
+        ]
+      },
+      "name": "task3",
+      "originX": 0,
+      "originY": 0,
+      "width": 419
+    },
+    {
+      "height": 366.95,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "autoClose": true,
+            "height": 169.9,
+            "imageDisabled": "parties/151216_december/151216_partyinterfacepanels/gotherebtn2_disabled.png",
+            "imageDown": "parties/151216_december/151216_partyinterfacepanels/gotherebtn2_down.png",
+            "imageSelected": "parties/151216_december/151216_partyinterfacepanels/gotherebtn2_selected.png",
+            "imageUp": "parties/151216_december/151216_partyinterfacepanels/gotherebtn2_up.png",
+            "luaCommand": "player_sendClientEvent",
+            "luaCommandArgs": "launchCatalog, penstyle",
+            "name": "goThereBtn2",
+            "originX": 77,
+            "originY": 138,
+            "width": 266.45
+          }
+        ],
+        "images": [
+          {
+            "height": 366.95,
+            "image": "parties/151216_december/151216_partyinterfacepanels/task_bg2.png",
+            "name": "task_bg2",
+            "originX": 0,
+            "originY": 0,
+            "width": 419
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 100.7,
+            "name": "descriptionText2",
+            "originX": 77,
+            "originY": 62,
+            "size": 18,
+            "token": "w.app.december2015.ui.catalogs",
+            "width": 263.95
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText2",
+            "originX": 112,
+            "originY": 252.4,
+            "size": 24,
+            "token": "w.app.december2015.ui.catalogsbtn",
+            "width": 199
+          }
+        ]
+      },
+      "name": "task2",
+      "originX": 0,
+      "originY": 0,
+      "width": 419
+    },
+    {
+      "height": 367.25,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "autoClose": true,
+            "height": 169.9,
+            "imageDisabled": "parties/151216_december/151216_partyinterfacepanels/gotherebtn1_disabled.png",
+            "imageDown": "parties/151216_december/151216_partyinterfacepanels/gotherebtn1_down.png",
+            "imageSelected": "parties/151216_december/151216_partyinterfacepanels/gotherebtn1_selected.png",
+            "imageUp": "parties/151216_december/151216_partyinterfacepanels/gotherebtn1_up.png",
+            "luaCommand": "player_showDailyItemCalendar",
+            "luaCommandArgs": "parties/151202_december/151202_item_calendar, parties/151202_december/151202_item_oops",
+            "name": "goThereBtn1",
+            "originX": 77.15,
+            "originY": 138.75,
+            "width": 266.45
+          }
+        ],
+        "images": [
+          {
+            "height": 367.25,
+            "image": "parties/151216_december/151216_partyinterfacepanels/task_bg1.png",
+            "name": "task_bg1",
+            "originX": 0,
+            "originY": 0,
+            "width": 419.05
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#584200",
+            "font": "cpBurbankSmallBold",
+            "height": 76.5,
+            "name": "descriptionText1",
+            "originX": 95,
+            "originY": 62,
+            "size": 18,
+            "token": "w.app.december2015.ui.calendar",
+            "width": 221.95
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText1",
+            "originX": 112,
+            "originY": 254.5,
+            "size": 24,
+            "token": "w.app.december2015.ui.calendarbtn",
+            "width": 199
+          }
+        ]
+      },
+      "name": "task1",
+      "originX": 0,
+      "originY": 0,
+      "width": 419.05
+    }
+  ],
+  "name": "151216_partyinterfacepanels",
+  "namespace": "151216_partyinterfacepanels",
+  "project-id": "cpUI",
+  "source-path": "/parties/151216_december/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024
+}

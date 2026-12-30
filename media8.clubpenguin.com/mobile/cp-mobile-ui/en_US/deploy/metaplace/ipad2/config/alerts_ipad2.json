@@ -1,0 +1,1573 @@
+{
+    "components": [
+        {
+            "height": 419,
+            "originX": 307,
+            "name": "alert_snowball_dialog",
+            "originY": 165,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 48.3,
+                        "originX": 9.5,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 64.5,
+                        "token": "alerts_ipad2.alert_snowball_dialog.snowball_alreadythrewsnowball_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "snowball_alreadythrewsnowball_text",
+                        "width": 394.45
+                    },
+                    {
+                        "align": "center",
+                        "height": 32.2,
+                        "originX": 9.5,
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originY": 25.5,
+                        "token": "alerts_ipad2.alert_snowball_dialog.snowball_thrownsnowballtitle_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "snowball_thrownsnowballtitle_text",
+                        "width": 394.45
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 0,
+                        "width": 40,
+                        "originX": 391,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 216.07894736842104,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 231,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.snowball_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 95,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 348,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.snowball_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.snowball_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 13.255263157894737,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "snowball_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 220,
+                        "originX": 85,
+                        "originY": 117,
+                        "image": "alerts_ipad2/thrown_snowball_graphic.png",
+                        "name": "thrown_snowball_graphic",
+                        "width": 252
+                    },
+                    {
+                        "height": 409,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 417,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 431
+        },
+        {
+            "height": 310,
+            "originX": 257,
+            "originY": 222,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 138.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 64,
+                        "token": "alerts_ipad2.friends_requestsent_message.friends_removedignore_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_removedignore_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 130.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 69,
+                        "token": "alerts_ipad2.friends_requestsent_message.friends_addedignore_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_addedignore_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 132.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 62,
+                        "token": "alerts_ipad2.friends_requestsent_message.friends_nolongerfriends_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_nolongerfriends_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 144.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 61,
+                        "token": "alerts_ipad2.friends_requestsent_message.friends_requestsent_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_requestsent_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 148.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 48,
+                        "token": "alerts_ipad2.friends_addfriend_message.friends_removeignore_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_removeignore_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 138.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 56,
+                        "token": "alerts_ipad2.friends_addfriend_message.friends_addignore_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_addignore_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 129.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 56,
+                        "token": "alerts_ipad2.friends_addfriend_message.friends_removefriend_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_removefriend_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 134.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 64,
+                        "token": "alerts_ipad2.friends_addfriend_message.friends_addrequest_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "friends_addrequest_text",
+                        "width": 439.95
+                    }
+                ]
+            },
+            "name": "alert_friends_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 491,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 216.07894736842104,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 231,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.friends_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 139,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 228,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.friends_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.friends_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 13.255263157894737,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "friends_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    },
+                    {
+                        "nineSliceRectRight": 216.07894736842104,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 231,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.friends_no_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 23,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 228,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.friends_no_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.friends_no_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 13.255263157894737,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "friends_no_btn",
+                        "nineSliceRectBottom": 35.1
+                    },
+                    {
+                        "nineSliceRectRight": 216.07894736842104,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 231,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.friends_yes_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 268,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 228,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.friends_yes_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.friends_yes_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 13.255263157894737,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "friends_yes_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 300,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 520,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 531
+        },
+        {
+            "height": 260,
+            "originX": 303,
+            "originY": 222,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 111.95,
+                        "originX": 20.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 71,
+                        "token": "alerts_ipad2.alert_chatsetting_dialog.chatsetting_error_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "chatsetting_error_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 40,
+                        "originX": 20.05000000000001,
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originY": 30,
+                        "token": "alerts_ipad2.alert_chatsetting_dialog.chatsetting_title_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "chatsetting_title_text",
+                        "width": 377
+                    }
+                ]
+            },
+            "name": "alert_chatsetting_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 391,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.chatsetting_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 114,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 190,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.chatsetting_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.chatsetting_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "chatsetting_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 250,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 420,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 431
+        },
+        {
+            "height": 310,
+            "originX": 257,
+            "originY": 222,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 104,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 60,
+                        "token": "alerts_ipad2.emailactivation_alert_messages.emailactivation_accessigloo_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "emailactivation_accessigloo_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 103,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 61,
+                        "token": "alerts_ipad2.emailactivation_alert_messages.emailactivation_alert_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "emailactivation_alert_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 32.95,
+                        "originX": 40,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 165,
+                        "token": "alerts_ipad2.emailactivation_alert_messages.emailactivation_email_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "emailactivation_email_text",
+                        "width": 439.95
+                    },
+                    {
+                        "align": "center",
+                        "height": 32.95,
+                        "originX": 40,
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originY": 25,
+                        "token": "alerts_ipad2.emailactivation_alert_messages.emailactivation_title_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "emailactivation_title_text",
+                        "width": 439.95
+                    }
+                ]
+            },
+            "name": "alert_emailactivation_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 491,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 216.07894736842104,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 231,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.emailactivation_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 145,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 240,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.emailactivation_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.emailactivation_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 13.255263157894737,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "emailactivation_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 300,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 520,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 531
+        },
+        {
+            "height": 260,
+            "originX": 303,
+            "originY": 222,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 107,
+                        "originX": 20.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 58,
+                        "token": "alerts_ipad2.alert_catalog_dialog.catalog_memberonly_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "catalog_memberonly_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 111.95,
+                        "originX": 20.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 56,
+                        "token": "alerts_ipad2.alert_catalog_dialog.catalog_error0_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "catalog_error0_text",
+                        "width": 377
+                    }
+                ]
+            },
+            "name": "alert_catalog_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 391,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.catalog_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 114,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 190,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.catalog_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.catalog_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "catalog_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 250,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 420,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 431
+        },
+        {
+            "height": 260,
+            "originX": 293,
+            "originY": 222,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 110.95,
+                        "originX": 42.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 67,
+                        "token": "alerts_ipad2.iglooeditor_alert_messages.visit_igloo_prompt_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "visit_igloo_prompt_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 137.95,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 40,
+                        "token": "alerts_ipad2.iglooeditor_alert_messages.maxfurniture_igloo_prompt_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "maxfurniture_igloo_prompt_text",
+                        "width": 409
+                    },
+                    {
+                        "align": "center",
+                        "height": 137.95,
+                        "originX": 42.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 40,
+                        "token": "alerts_ipad2.iglooeditor_alert_messages.remove_igloo_prompt_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "remove_igloo_prompt_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 137.95,
+                        "originX": 42.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 40,
+                        "token": "alerts_ipad2.iglooeditor_alert_messages.add_igloo_prompt_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "add_igloo_prompt_text",
+                        "width": 377
+                    }
+                ]
+            },
+            "name": "alert_iglooeditor_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 431,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.iglooeditor_yes_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 24,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 190,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.iglooeditor_yes_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.iglooeditor_yes_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "iglooeditor_yes_btn",
+                        "nineSliceRectBottom": 35.1
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.iglooeditor_no_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 244,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 190,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.iglooeditor_no_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.iglooeditor_no_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "iglooeditor_no_btn",
+                        "nineSliceRectBottom": 35.1
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.iglooeditor_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 144,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 190,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.iglooeditor_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.iglooeditor_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "iglooeditor_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 250,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 460,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 471
+        },
+        {
+            "height": 372,
+            "originX": 220,
+            "name": "alert_membership_tomorrow_dialog",
+            "originY": 227,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 71.8,
+                        "originX": 78,
+                        "size": "28",
+                        "color": "#f5fefd",
+                        "originY": 41,
+                        "token": "alerts_ipad2.alert_membership_tomorrow_dialog.membership_tomorrow_text",
+                        "font": "cpBurbankBgWdBold",
+                        "name": "membership_tomorrow_text",
+                        "width": 434
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 21,
+                        "width": 40,
+                        "originX": 497,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 262,
+                        "originX": 68,
+                        "originY": 33,
+                        "image": "alerts_ipad2/membership_tomorrow_base.png",
+                        "name": "membership_tomorrow_base",
+                        "width": 455
+                    }
+                ]
+            },
+            "width": 591
+        },
+        {
+            "height": 348,
+            "originX": 254,
+            "name": "alert_membership_soon_dialog",
+            "originY": 241,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 71.8,
+                        "originX": 44.35000000000002,
+                        "size": "28",
+                        "color": "#ffffff",
+                        "originY": 29,
+                        "token": "alerts_ipad2.alert_membership_soon_dialog.membership_soon_text",
+                        "font": "cpBurbankBgWdBold",
+                        "name": "membership_soon_text",
+                        "width": 440
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 7,
+                        "width": 40,
+                        "originX": 463,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 262,
+                        "originX": 34,
+                        "originY": 19,
+                        "image": "alerts_ipad2/membership_soon_base.png",
+                        "name": "membership_soon_base",
+                        "width": 455
+                    }
+                ]
+            },
+            "width": 557
+        },
+        {
+            "height": 446,
+            "originX": 188,
+            "name": "alert_membership_expired_dialog",
+            "originY": 157,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 45.1,
+                        "originX": 110,
+                        "size": "28",
+                        "color": "#f5fefd",
+                        "originY": 112,
+                        "token": "alerts_ipad2.alert_membership_expired_dialog.membership_expired_text",
+                        "font": "cpBurbankBgWdBold",
+                        "name": "membership_expired_text",
+                        "width": 432
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 91,
+                        "width": 40,
+                        "originX": 529,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 262,
+                        "originX": 100,
+                        "originY": 103,
+                        "image": "alerts_ipad2/membership_expired_base.png",
+                        "name": "membership_expired_base",
+                        "width": 455
+                    }
+                ]
+            },
+            "width": 635
+        },
+        {
+            "height": 485,
+            "originX": 267,
+            "name": "alert_accountactivated_dialog",
+            "originY": 132,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 32.1,
+                        "originX": 75,
+                        "size": "20",
+                        "color": "#ffffff",
+                        "originY": 362,
+                        "token": "",
+                        "font": "cpBurbankSmallBold",
+                        "name": "noloc_penguin_name_text",
+                        "width": 350
+                    },
+                    {
+                        "align": "left",
+                        "height": 27.5,
+                        "originX": 94,
+                        "size": "20",
+                        "color": "#ffffff",
+                        "originY": 38,
+                        "token": "alerts_ipad2.alert_accountactivated_dialog.accountactivated_title_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "accountactivated_title_text",
+                        "width": 375
+                    },
+                    {
+                        "align": "left",
+                        "height": 59,
+                        "originX": 94,
+                        "size": "16",
+                        "color": "#ffffff",
+                        "originY": 68,
+                        "token": "alerts_ipad2.alert_accountactivated_dialog.readytoplay_text",
+                        "font": "cpBurbankSmall",
+                        "name": "readytoplay_text",
+                        "width": 375
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 471,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 283.42499999999995,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 303,
+                        "height": 48,
+                        "imageDisabled": "global/ylw_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#6a4e27",
+                        "tokenDisabled": "alerts_ipad2.playnow_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 100,
+                        "imageDown": "global/ylw_btn_down.png",
+                        "originY": 406,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.playnow_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_down_text",
+                        "tColorUp": "#6a4e27",
+                        "tColorDown": "#6a4e27",
+                        "imageUp": "global/ylw_btn_up.png",
+                        "tokenUp": "alerts_ipad2.playnow_btn.__common_librarybuttonslib_ylw_btn.ylw_btn_up_text",
+                        "nineSliceRectTop": 9.8,
+                        "nineSliceRectLeft": 17.625,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "playnow_btn",
+                        "nineSliceRectBottom": 36
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 228,
+                        "originX": 136,
+                        "originY": 121,
+                        "image": "alerts_ipad2/new_penguin_excited.png",
+                        "name": "new_penguin_excited",
+                        "width": 228
+                    },
+                    {
+                        "height": 55,
+                        "originX": 26,
+                        "originY": 36,
+                        "image": "global/lib_memberbadge_level1_icon.png",
+                        "name": "lib_memberbadge_level1_icon",
+                        "width": 65
+                    },
+                    {
+                        "height": 475,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 500,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 511
+        },
+        {
+            "height": 230,
+            "originX": 297,
+            "originY": 254,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 102.4,
+                        "originX": 10.5,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 45,
+                        "token": "alerts_ipad2.alert_internet_dialog.auto_disconnect_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "auto_disconnect_text",
+                        "width": 397.25
+                    },
+                    {
+                        "align": "center",
+                        "height": 52.4,
+                        "originX": 10.5,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 95,
+                        "token": "alerts_ipad2.alert_internet_dialog.connection_lost_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "connection_lost_text",
+                        "width": 397.25
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 68,
+                        "originX": 176,
+                        "originY": 29,
+                        "image": "alerts_ipad2/internet_icon.png",
+                        "name": "internet_icon",
+                        "width": 74
+                    }
+                ]
+            },
+            "name": "alert_internet_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 391,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.games_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 114,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 159,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.games_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.games_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "games_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 220,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 420,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 431
+        },
+        {
+            "height": 260,
+            "originX": 303,
+            "originY": 222,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 101,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 58,
+                        "token": "alerts_ipad2.iap_alert_messages.dupeconnection_alert_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "dupeconnection_alert_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 110.95,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 67,
+                        "token": "alerts_ipad2.iap_alert_messages.error_iapdisabled_detail_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_iapdisabled_detail_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 32.2,
+                        "originX": 22.05000000000001,
+                        "size": "21",
+                        "color": "#ffffff",
+                        "originY": 22.05000000000001,
+                        "token": "alerts_ipad2.iap_alert_messages.error_iapdisabled_title_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_iapdisabled_title_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 102.95,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 67,
+                        "token": "alerts_ipad2.iap_alert_messages.error_recurringmember_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_recurringmember_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 32.2,
+                        "originX": 22.05000000000001,
+                        "size": "21",
+                        "color": "#ffffff",
+                        "originY": 22.05000000000001,
+                        "token": "alerts_ipad2.iap_alert_messages.error_recurringmember_title_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_recurringmember_title_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 110.95,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 56,
+                        "token": "alerts_ipad2.iap_alert_messages.error_5b_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_5b_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 76,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 78,
+                        "token": "alerts_ipad2.iap_alert_messages.error_5a_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_5a_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 109.95,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 58,
+                        "token": "alerts_ipad2.iap_alert_messages.error_4c_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_4c_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 109.95,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 60,
+                        "token": "alerts_ipad2.iap_alert_messages.error_4b_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_4b_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 96,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 64,
+                        "token": "alerts_ipad2.iap_alert_messages.error_4a_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_4a_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 103,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 61,
+                        "token": "alerts_ipad2.iap_alert_messages.error_2_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_2_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 97,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 67,
+                        "token": "alerts_ipad2.iap_alert_messages.error_1_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_1_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 101,
+                        "originX": 22.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 58,
+                        "token": "alerts_ipad2.iap_alert_messages.error_0_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "error_0_text",
+                        "width": 377
+                    }
+                ]
+            },
+            "name": "alert_iap_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 391,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.alert_iap_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 114,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 190,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.alert_iap_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.alert_iap_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "alert_iap_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 250,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 420,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 431
+        },
+        {
+            "height": 260,
+            "originX": 303,
+            "originY": 222,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 118.05,
+                        "originX": 19.05000000000001,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 62,
+                        "token": "alerts_ipad2.alert_puffle_dialog.puffle_alert_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "puffle_alert_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 32.2,
+                        "originX": 19.05000000000001,
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originY": 26,
+                        "token": "alerts_ipad2.alert_puffle_dialog.puffle_alert_title_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "puffle_alert_title_text",
+                        "width": 377
+                    }
+                ]
+            },
+            "name": "alert_puffle_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 391,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/blue_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.puffle_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 114,
+                        "imageDown": "global/blue_btn_down.png",
+                        "originY": 190,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.puffle_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/blue_btn_up.png",
+                        "tokenUp": "alerts_ipad2.puffle_okay_btn.__common_librarybuttonslib_blue_btn.blue_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "puffle_okay_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 250,
+                        "originX": 0,
+                        "originY": 10,
+                        "width": 420,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_bluedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_bluedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 431
+        },
+        {
+            "height": 263,
+            "originX": 302,
+            "originY": 219,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 100,
+                        "originX": 20,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 59,
+                        "token": "alerts_ipad2.alert_ban_dialog.permabanstatus_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "permabanstatus_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 100,
+                        "originX": 20,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 59,
+                        "token": "alerts_ipad2.alert_ban_dialog.banstatus_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "banstatus_text",
+                        "width": 377
+                    },
+                    {
+                        "align": "center",
+                        "height": 109.05,
+                        "originX": 20,
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originY": 61,
+                        "token": "alerts_ipad2.alert_ban_dialog.badword_ban_text",
+                        "font": "cpBurbankSmallBold",
+                        "name": "badword_ban_text",
+                        "width": 377
+                    }
+                ]
+            },
+            "name": "alert_ban_dialog",
+            "layout": {
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originY": 1,
+                        "width": 40,
+                        "originX": 392,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "name": "close_btn"
+                    },
+                    {
+                        "nineSliceRectRight": 178.5,
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "width": 191,
+                        "height": 49,
+                        "imageDisabled": "global/orange_btn_disabled.png",
+                        "tAlignUp": "center",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorDisabled": "#cccccc",
+                        "tokenDisabled": "alerts_ipad2.alert_confirm_btn.__common_librarybuttonslib_orange_btn.orange_btn_disabled_text",
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "tSizeUp": "18",
+                        "originX": 115,
+                        "imageDown": "global/orange_btn_down.png",
+                        "originY": 183,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "tokenDown": "alerts_ipad2.alert_confirm_btn.__common_librarybuttonslib_orange_btn.orange_btn_down_text",
+                        "tColorUp": "#ffffff",
+                        "tColorDown": "#ffffff",
+                        "imageUp": "global/orange_btn_up.png",
+                        "tokenUp": "alerts_ipad2.alert_confirm_btn.__common_librarybuttonslib_orange_btn.orange_btn_up_text",
+                        "nineSliceRectTop": 9.2,
+                        "nineSliceRectLeft": 10.95,
+                        "tFontUp": "cpBurbankSmallBold",
+                        "name": "alert_confirm_btn",
+                        "nineSliceRectBottom": 35.1
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 250,
+                        "originX": 0,
+                        "originY": 13,
+                        "width": 420,
+                        "nineSliceRectTop": 24.75,
+                        "nineSliceRectRight": 159.75,
+                        "image": "global/lib_orangedialog_bg.png",
+                        "nineSliceRectLeft": 24.65,
+                        "name": "lib_orangedialog_bg",
+                        "nineSliceRectBottom": 159.9
+                    }
+                ]
+            },
+            "width": 432
+        }
+    ]
+}

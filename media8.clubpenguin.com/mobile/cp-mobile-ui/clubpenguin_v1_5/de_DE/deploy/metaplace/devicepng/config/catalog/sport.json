@@ -1,0 +1,1351 @@
+{
+  "dynamic" : {
+    "images" : [ {
+      "name" : "sport_icon",
+      "originX" : 89,
+      "originY" : 35,
+      "width" : 47,
+      "height" : 49,
+      "image" : "catalog/sport/sport_icon.png"
+    } ]
+  },
+  "layout" : {
+    "labels" : [ {
+      "color" : "#6a4e27",
+      "originX" : 133,
+      "originY" : 43,
+      "width" : 273.8,
+      "size" : "20",
+      "name" : "sport_text",
+      "token" : "sport.catalog_header.sport_text",
+      "align" : "center",
+      "height" : 29.85,
+      "font" : "cpBurbankSmallBold"
+    } ],
+    "frames" : [ {
+      "name" : "sport",
+      "originX" : 15,
+      "originY" : 81,
+      "width" : 993,
+      "height" : 618,
+      "configurator_id" : 0
+    } ]
+  },
+  "sourceWidth" : 1024,
+  "sourceHeight" : 768,
+  "configurator" : [ {
+    "is_member" : "true",
+    "prompt" : "Referee Jersey",
+    "category" : "paper_item",
+    "id" : "722",
+    "label" : "Referee Jersey",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Silver Whistle",
+    "category" : "paper_item",
+    "id" : "3002",
+    "label" : "Silver Whistle",
+    "cost" : "100",
+    "type" : "4"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Splash",
+    "category" : "paper_item",
+    "id" : "958",
+    "label" : "Splash",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Sports Equipment",
+    "category" : "paper_item",
+    "id" : "993",
+    "label" : "Sports Equipment",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Basketball Backgroun",
+    "category" : "paper_item",
+    "id" : "920",
+    "label" : "Basketball Backgroun",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Soccer Background",
+    "category" : "paper_item",
+    "id" : "918",
+    "label" : "Soccer Background",
+    "cost" : "60",
+    "type" : "9"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Spiked Skateboard Helmet",
+    "category" : "paper_item",
+    "id" : "1906",
+    "label" : "Spiked Skateboard Helmet",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Skater Pigtails",
+    "category" : "paper_item",
+    "id" : "1907",
+    "label" : "Skater Pigtails",
+    "cost" : "200",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Fluffy Skateboard",
+    "category" : "paper_item",
+    "id" : "5472",
+    "label" : "Fluffy Skateboard",
+    "cost" : "100",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Sponsored Pro Skateboard",
+    "category" : "paper_item",
+    "id" : "5471",
+    "label" : "Sponsored Pro Skateboard",
+    "cost" : "100",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Galactic Pink Skateboard",
+    "category" : "paper_item",
+    "id" : "5473",
+    "label" : "Galactic Pink Skateboard",
+    "cost" : "100",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Bad Bear Skateboard",
+    "category" : "paper_item",
+    "id" : "5474",
+    "label" : "Bad Bear Skateboard",
+    "cost" : "100",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Tank Top Skater Outfit",
+    "category" : "paper_item",
+    "id" : "24191",
+    "label" : "Tank Top Skater Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Orange Skater Outfit",
+    "category" : "paper_item",
+    "id" : "24204",
+    "label" : "Orange Skater Outfit",
+    "cost" : "300",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Green Away Soccer Je",
+    "category" : "paper_item",
+    "id" : "4350",
+    "label" : "Green Away Soccer Je",
+    "cost" : "600",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Blue Away Soccer Jer",
+    "category" : "paper_item",
+    "id" : "4349",
+    "label" : "Blue Away Soccer Jer",
+    "cost" : "600",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Red Away Soccer Jers",
+    "category" : "paper_item",
+    "id" : "4348",
+    "label" : "Red Away Soccer Jers",
+    "cost" : "600",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Yellow Away Soccer J",
+    "category" : "paper_item",
+    "id" : "4347",
+    "label" : "Yellow Away Soccer J",
+    "cost" : "600",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Soccerball",
+    "category" : "paper_item",
+    "id" : "727",
+    "label" : "Soccerball",
+    "cost" : "300",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Jersey Goalie",
+    "category" : "paper_item",
+    "id" : "4091",
+    "label" : "Jersey Goalie",
+    "cost" : "600",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Hair - Sidetied Too",
+    "category" : "paper_item",
+    "id" : "671",
+    "label" : "Hair - Sidetied Too",
+    "cost" : "500",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Hair - Sidetied Stri",
+    "category" : "paper_item",
+    "id" : "1079",
+    "label" : "Hair - Sidetied Stri",
+    "cost" : "500",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Sidetied",
+    "category" : "paper_item",
+    "id" : "658",
+    "label" : "The Sidetied",
+    "cost" : "500",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Cheerleader Blue",
+    "category" : "paper_item",
+    "id" : "255",
+    "label" : "Cheerleader Blue",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Orange Pompoms",
+    "category" : "paper_item",
+    "id" : "329",
+    "label" : "Orange Pompoms",
+    "cost" : "120",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Cheerleader Green",
+    "category" : "paper_item",
+    "id" : "4116",
+    "label" : "Cheerleader Green",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "White Pompoms",
+    "category" : "paper_item",
+    "id" : "5048",
+    "label" : "White Pompoms",
+    "cost" : "120",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Red Cheerleader Outfit",
+    "category" : "paper_item",
+    "id" : "254",
+    "label" : "Red Cheerleader Outfit",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Pink Pompoms",
+    "category" : "paper_item",
+    "id" : "5136",
+    "label" : "Pink Pompoms",
+    "cost" : "120",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Jersey Football Gree",
+    "category" : "paper_item",
+    "id" : "4115",
+    "label" : "Jersey Football Gree",
+    "cost" : "500",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Jersey Football Red",
+    "category" : "paper_item",
+    "id" : "721",
+    "label" : "Jersey Football Red",
+    "cost" : "500",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Helmet Football Gree",
+    "category" : "paper_item",
+    "id" : "1078",
+    "label" : "Helmet Football Gree",
+    "cost" : "360",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Football Helmet Red",
+    "category" : "paper_item",
+    "id" : "462",
+    "label" : "Football Helmet Red",
+    "cost" : "360",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Jersey Football Blue",
+    "category" : "paper_item",
+    "id" : "720",
+    "label" : "Jersey Football Blue",
+    "cost" : "500",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Football",
+    "category" : "paper_item",
+    "id" : "726",
+    "label" : "Football",
+    "cost" : "300",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Football Helmet Blue",
+    "category" : "paper_item",
+    "id" : "463",
+    "label" : "Football Helmet Blue",
+    "cost" : "360",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Foam Finger Green",
+    "category" : "paper_item",
+    "id" : "5091",
+    "label" : "Foam Finger Green",
+    "cost" : "75",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Foam Finger Red",
+    "category" : "paper_item",
+    "id" : "5092",
+    "label" : "Foam Finger Red",
+    "cost" : "75",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Foam Finger Blue",
+    "category" : "paper_item",
+    "id" : "5093",
+    "label" : "Foam Finger Blue",
+    "cost" : "75",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Foam Finger Yellow",
+    "category" : "paper_item",
+    "id" : "5094",
+    "label" : "Foam Finger Yellow",
+    "cost" : "75",
+    "type" : "6"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Hiking Outfit Red",
+    "category" : "paper_item",
+    "id" : "4089",
+    "label" : "Hiking Outfit Red",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Hiking Outfit Pink",
+    "category" : "paper_item",
+    "id" : "4090",
+    "label" : "Hiking Outfit Pink",
+    "cost" : "350",
+    "type" : "5"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Hiking Boots",
+    "category" : "paper_item",
+    "id" : "372",
+    "label" : "Hiking Boots",
+    "cost" : "325",
+    "type" : "7"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Backpack Hiking",
+    "category" : "paper_item",
+    "id" : "313",
+    "label" : "Backpack Hiking",
+    "cost" : "300",
+    "type" : "4"
+  } ],
+  "components" : [ {
+    "name" : "sport_fc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/4234a636-aa7f-4ec6-8e98-460320363659_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page01",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Splash Background",
+        "originX" : 71,
+        "originY" : 101,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 958,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sports Equipment Background",
+        "originX" : 258,
+        "originY" : 98,
+        "width" : 162,
+        "height" : 200,
+        "configurator_id" : 993,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Basketball Background",
+        "originX" : 68,
+        "originY" : 332,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 920,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Soccer Background",
+        "originX" : 251,
+        "originY" : 332,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 918,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/a8173828-de17-4bc7-873c-f25192bc45ee_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page02",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Referee Jersey",
+        "originX" : 325,
+        "originY" : 126,
+        "width" : 138,
+        "height" : 168,
+        "configurator_id" : 722,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Silver Whistle",
+        "originX" : 329,
+        "originY" : 327,
+        "width" : 129,
+        "height" : 181,
+        "configurator_id" : 3002,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Splash Background",
+        "originX" : -426,
+        "originY" : 101,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 958,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sports Equipment Background",
+        "originX" : -239,
+        "originY" : 98,
+        "width" : 162,
+        "height" : 200,
+        "configurator_id" : 993,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Basketball Background",
+        "originX" : -429,
+        "originY" : 332,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 920,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Soccer Background",
+        "originX" : -246,
+        "originY" : 332,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 918,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/a8173828-de17-4bc7-873c-f25192bc45ee_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page03",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Spiked Skateboard Helmet",
+        "originX" : 251,
+        "originY" : 325,
+        "width" : 118,
+        "height" : 151,
+        "configurator_id" : 1906,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Skater Pigtails",
+        "originX" : 117,
+        "originY" : 335,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1907,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/db42a4e2-4c39-4533-9c55-81e4b8976e8f_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page04",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Spiked Skateboard Helmet",
+        "originX" : -246,
+        "originY" : 325,
+        "width" : 118,
+        "height" : 151,
+        "configurator_id" : 1906,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Skater Pigtails",
+        "originX" : -380,
+        "originY" : 335,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 1907,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Fluffy Skateboard",
+        "originX" : 278,
+        "originY" : 332,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5472,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Sponsored Pro Skateboard",
+        "originX" : 102,
+        "originY" : 333,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5471,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Galactic Pink Skateboard",
+        "originX" : 96,
+        "originY" : 89,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5473,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Bad Bear Skateboard",
+        "originX" : 272,
+        "originY" : 89,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 5474,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/db42a4e2-4c39-4533-9c55-81e4b8976e8f_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page05",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Tank Top Skater Outfit",
+        "originX" : 148,
+        "originY" : 91,
+        "width" : 147,
+        "height" : 178,
+        "configurator_id" : 24191,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Orange Skater Outfit",
+        "originX" : 144,
+        "originY" : 296,
+        "width" : 156,
+        "height" : 181,
+        "configurator_id" : 24204,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/ec798728-5329-4baf-8c10-503b9ca1468d_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page06",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Tank Top Skater Outfit",
+        "originX" : -349,
+        "originY" : 91,
+        "width" : 147,
+        "height" : 178,
+        "configurator_id" : 24191,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Orange Skater Outfit",
+        "originX" : -353,
+        "originY" : 296,
+        "width" : 156,
+        "height" : 181,
+        "configurator_id" : 24204,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/ec798728-5329-4baf-8c10-503b9ca1468d_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page07",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/50e9cb76-075c-4821-b765-76f6a67ff13a_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page08",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Green Away Soccer Jersey",
+        "originX" : 282,
+        "originY" : 324,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 4350,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blue Away Soccer Jersey",
+        "originX" : 70,
+        "originY" : 325,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 4349,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red Away Soccer Jersey",
+        "originX" : 282,
+        "originY" : 98,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 4348,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Yellow Away Soccer Jersey",
+        "originX" : 70,
+        "originY" : 98,
+        "width" : 162,
+        "height" : 193,
+        "configurator_id" : 4347,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/50e9cb76-075c-4821-b765-76f6a67ff13a_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page09",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Soccer Ball",
+        "originX" : 179,
+        "originY" : 97,
+        "width" : 138,
+        "height" : 184,
+        "configurator_id" : 727,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Goalie Jersey",
+        "originX" : 168,
+        "originY" : 305,
+        "width" : 162,
+        "height" : 194,
+        "configurator_id" : 4091,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/3200966a-0af9-4412-aa4f-91a136bbb0fa_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page10",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Soccer Ball",
+        "originX" : -318,
+        "originY" : 97,
+        "width" : 138,
+        "height" : 184,
+        "configurator_id" : 727,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Goalie Jersey",
+        "originX" : -329,
+        "originY" : 305,
+        "width" : 162,
+        "height" : 194,
+        "configurator_id" : 4091,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/3200966a-0af9-4412-aa4f-91a136bbb0fa_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page11",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/619e8fd3-2997-4f51-8255-4bbfef759450_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page12",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/619e8fd3-2997-4f51-8255-4bbfef759450_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page13",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Sidetied Too",
+        "originX" : 280,
+        "originY" : 115,
+        "width" : 144,
+        "height" : 177,
+        "configurator_id" : 671,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Sidetied Strikes Back",
+        "originX" : 171,
+        "originY" : 315,
+        "width" : 144,
+        "height" : 177,
+        "configurator_id" : 1079,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Sidetied",
+        "originX" : 75,
+        "originY" : 115,
+        "width" : 144,
+        "height" : 177,
+        "configurator_id" : 658,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/21060aeb-2346-4a66-be08-319485e281b6_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page14",
+    "layout" : {
+      "frames" : [ {
+        "name" : "The Sidetied Too",
+        "originX" : -217,
+        "originY" : 115,
+        "width" : 144,
+        "height" : 177,
+        "configurator_id" : 671,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Sidetied Strikes Back",
+        "originX" : -326,
+        "originY" : 315,
+        "width" : 144,
+        "height" : 177,
+        "configurator_id" : 1079,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "The Sidetied",
+        "originX" : -422,
+        "originY" : 115,
+        "width" : 144,
+        "height" : 177,
+        "configurator_id" : 658,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blue Cheerleader Outfit",
+        "originX" : 83,
+        "originY" : 16,
+        "width" : 129,
+        "height" : 179,
+        "configurator_id" : 255,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Orange Pompoms",
+        "originX" : 285,
+        "originY" : 16,
+        "width" : 129,
+        "height" : 173,
+        "configurator_id" : 329,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Green Cheerleader Outfit",
+        "originX" : 83,
+        "originY" : 196,
+        "width" : 129,
+        "height" : 178,
+        "configurator_id" : 4116,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "White Pompoms",
+        "originX" : 285,
+        "originY" : 196,
+        "width" : 129,
+        "height" : 181,
+        "configurator_id" : 5048,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red Cheerleader Outfit",
+        "originX" : 83,
+        "originY" : 378,
+        "width" : 129,
+        "height" : 186,
+        "configurator_id" : 254,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pink Pompoms",
+        "originX" : 285,
+        "originY" : 378,
+        "width" : 129,
+        "height" : 181,
+        "configurator_id" : 5136,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/21060aeb-2346-4a66-be08-319485e281b6_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page15",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/036ff2aa-0e9b-49e6-8cc2-6dcd841aba32_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page16",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Green Football Jersey",
+        "originX" : 275,
+        "originY" : 316,
+        "width" : 162,
+        "height" : 187,
+        "configurator_id" : 4115,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red Football Jersey",
+        "originX" : 65,
+        "originY" : 317,
+        "width" : 162,
+        "height" : 186,
+        "configurator_id" : 721,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Green Football Helmet",
+        "originX" : 282,
+        "originY" : 105,
+        "width" : 148,
+        "height" : 187,
+        "configurator_id" : 1078,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red Football Helmet",
+        "originX" : 72,
+        "originY" : 105,
+        "width" : 148,
+        "height" : 187,
+        "configurator_id" : 462,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/036ff2aa-0e9b-49e6-8cc2-6dcd841aba32_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page17",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Blue Football Jersey",
+        "originX" : 148,
+        "originY" : 320,
+        "width" : 175,
+        "height" : 218,
+        "configurator_id" : 720,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Football",
+        "originX" : 265,
+        "originY" : 88,
+        "width" : 134,
+        "height" : 196,
+        "configurator_id" : 726,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blue Football Helmet",
+        "originX" : 62,
+        "originY" : 82,
+        "width" : 180,
+        "height" : 200,
+        "configurator_id" : 463,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/73277d89-e458-469e-94a6-8ba7e2fe4f62_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page18",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Blue Football Jersey",
+        "originX" : -349,
+        "originY" : 320,
+        "width" : 175,
+        "height" : 218,
+        "configurator_id" : 720,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Football",
+        "originX" : -232,
+        "originY" : 88,
+        "width" : 134,
+        "height" : 196,
+        "configurator_id" : 726,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blue Football Helmet",
+        "originX" : -435,
+        "originY" : 82,
+        "width" : 180,
+        "height" : 200,
+        "configurator_id" : 463,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/73277d89-e458-469e-94a6-8ba7e2fe4f62_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page19",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Green Foam Finger",
+        "originX" : 81,
+        "originY" : 77,
+        "width" : 148,
+        "height" : 212,
+        "configurator_id" : 5091,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red Foam Finger",
+        "originX" : 277,
+        "originY" : 78,
+        "width" : 148,
+        "height" : 210,
+        "configurator_id" : 5092,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blue Foam Finger",
+        "originX" : 81,
+        "originY" : 300,
+        "width" : 148,
+        "height" : 217,
+        "configurator_id" : 5093,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Yellow Foam Finger",
+        "originX" : 277,
+        "originY" : 300,
+        "width" : 148,
+        "height" : 214,
+        "configurator_id" : 5094,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/daac09ec-6324-41c6-bf5e-c64a1a32355d_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page20",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Green Foam Finger",
+        "originX" : -416,
+        "originY" : 77,
+        "width" : 148,
+        "height" : 212,
+        "configurator_id" : 5091,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Red Foam Finger",
+        "originX" : -220,
+        "originY" : 78,
+        "width" : 148,
+        "height" : 210,
+        "configurator_id" : 5092,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Blue Foam Finger",
+        "originX" : -416,
+        "originY" : 300,
+        "width" : 148,
+        "height" : 217,
+        "configurator_id" : 5093,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Yellow Foam Finger",
+        "originX" : -220,
+        "originY" : 300,
+        "width" : 148,
+        "height" : 214,
+        "configurator_id" : 5094,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/daac09ec-6324-41c6-bf5e-c64a1a32355d_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page21",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/c6a749dd-e4bf-40ad-8e1e-e43905f1bba4_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_page22",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Red Hiking Outfit",
+        "originX" : 285,
+        "originY" : 95,
+        "width" : 148,
+        "height" : 190,
+        "configurator_id" : 4089,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Pink Hiking Outfit",
+        "originX" : 82,
+        "originY" : 95,
+        "width" : 148,
+        "height" : 190,
+        "configurator_id" : 4090,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Hiking Boots",
+        "originX" : 285,
+        "originY" : 326,
+        "width" : 148,
+        "height" : 187,
+        "configurator_id" : 372,
+        "configurator_category" : "paper_item"
+      }, {
+        "name" : "Hiking Backpack",
+        "originX" : 79,
+        "originY" : 310,
+        "width" : 148,
+        "height" : 203,
+        "configurator_id" : 313,
+        "configurator_category" : "paper_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/c6a749dd-e4bf-40ad-8e1e-e43905f1bba4_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "sport_bc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/sport/e03b967f-1d59-47d3-b8e4-039e1e869cef_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  } ]
+}

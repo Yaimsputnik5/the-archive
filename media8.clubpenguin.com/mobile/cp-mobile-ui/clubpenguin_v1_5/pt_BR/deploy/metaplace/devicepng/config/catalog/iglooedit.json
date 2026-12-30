@@ -1,0 +1,1492 @@
+{
+  "dynamic" : {
+    "images" : [ {
+      "name" : "iglooedit_icon",
+      "originX" : 89,
+      "originY" : 35,
+      "width" : 47,
+      "height" : 49,
+      "image" : "catalog/iglooedit/iglooedit_icon.png"
+    } ]
+  },
+  "layout" : {
+    "labels" : [ {
+      "color" : "#6a4e27",
+      "originX" : 133,
+      "originY" : 43,
+      "width" : 273.8,
+      "size" : "20",
+      "name" : "iglooedit_text",
+      "token" : "iglooedit.catalog_header.iglooedit_text",
+      "align" : "center",
+      "height" : 29.85,
+      "font" : "cpBurbankSmallBold"
+    } ],
+    "frames" : [ {
+      "name" : "iglooedit",
+      "originX" : 15,
+      "originY" : 81,
+      "width" : 993,
+      "height" : 618,
+      "configurator_id" : 0
+    } ]
+  },
+  "sourceWidth" : 1024,
+  "sourceHeight" : 768,
+  "configurator" : [ {
+    "is_member" : "true",
+    "prompt" : "Magic Crystal Ball",
+    "category" : "furniture_item",
+    "id" : "2293",
+    "label" : "Magic Crystal Ball",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Antique Post Box",
+    "category" : "furniture_item",
+    "id" : "2295",
+    "label" : "Antique Post Box",
+    "cost" : "150",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Spooky Hearth",
+    "category" : "furniture_item",
+    "id" : "2294",
+    "label" : "Spooky Hearth",
+    "cost" : "200",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Jack-O-Lantern Curtains",
+    "category" : "furniture_item",
+    "id" : "2296",
+    "label" : "Jack-O-Lantern Curtains",
+    "cost" : "150",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Pile O' Goo",
+    "category" : "furniture_item",
+    "id" : "646",
+    "label" : "Pile O' Goo",
+    "cost" : "50",
+    "type" : "3"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Jack-O-Lights",
+    "category" : "furniture_item",
+    "id" : "766",
+    "label" : "Jack-O-Lights",
+    "cost" : "100",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Glowing Grin",
+    "category" : "furniture_item",
+    "id" : "761",
+    "label" : "The Glowing Grin",
+    "cost" : "120",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Spooky Surprise",
+    "category" : "furniture_item",
+    "id" : "762",
+    "label" : "The Spooky Surprise",
+    "cost" : "120",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "The Laughing Lantern",
+    "category" : "furniture_item",
+    "id" : "763",
+    "label" : "The Laughing Lantern",
+    "cost" : "120",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Full Moon",
+    "category" : "furniture_item",
+    "id" : "908",
+    "label" : "Full Moon",
+    "cost" : "250",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Graveyard Gate",
+    "category" : "furniture_item",
+    "id" : "2119",
+    "label" : "Graveyard Gate",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Graveyard Fence",
+    "category" : "furniture_item",
+    "id" : "2120",
+    "label" : "Graveyard Fence",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Ornate Tombstone",
+    "category" : "furniture_item",
+    "id" : "912",
+    "label" : "Ornate Tombstone",
+    "cost" : "200",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Slimy Tentacles",
+    "category" : "furniture_item",
+    "id" : "2116",
+    "label" : "Slimy Tentacles",
+    "cost" : "200",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Modern Coffee Table",
+    "category" : "furniture_item",
+    "id" : "2248",
+    "label" : "Modern Coffee Table",
+    "cost" : "75",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Modern End Table",
+    "category" : "furniture_item",
+    "id" : "2249",
+    "label" : "Modern End Table",
+    "cost" : "50",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Brushed Steel Fridge",
+    "category" : "furniture_item",
+    "id" : "2255",
+    "label" : "Brushed Steel Fridge",
+    "cost" : "200",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Upper Cabinets",
+    "category" : "furniture_item",
+    "id" : "2257",
+    "label" : "Upper Cabinets",
+    "cost" : "100",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Brushed Steel Oven",
+    "category" : "furniture_item",
+    "id" : "2258",
+    "label" : "Brushed Steel Oven",
+    "cost" : "150",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Wall Cabinet",
+    "category" : "furniture_item",
+    "id" : "2260",
+    "label" : "Wall Cabinet",
+    "cost" : "50",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Double Wall Cabinet",
+    "category" : "furniture_item",
+    "id" : "2261",
+    "label" : "Double Wall Cabinet",
+    "cost" : "75",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Corner Wall Cabinet",
+    "category" : "furniture_item",
+    "id" : "2262",
+    "label" : "Corner Wall Cabinet",
+    "cost" : "75",
+    "type" : "2"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Granite Top Dishwasher",
+    "category" : "furniture_item",
+    "id" : "2250",
+    "label" : "Granite Top Dishwasher",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Granite Top Corner Cabinet",
+    "category" : "furniture_item",
+    "id" : "2251",
+    "label" : "Granite Top Corner Cabinet",
+    "cost" : "75",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Granite Top Cabinet",
+    "category" : "furniture_item",
+    "id" : "2252",
+    "label" : "Granite Top Cabinet",
+    "cost" : "50",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Granite Sink",
+    "category" : "furniture_item",
+    "id" : "2253",
+    "label" : "Granite Sink",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Granite Top Double Cabinet",
+    "category" : "furniture_item",
+    "id" : "2254",
+    "label" : "Granite Top Double Cabinet",
+    "cost" : "75",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Granite Kitchen Island",
+    "category" : "furniture_item",
+    "id" : "2256",
+    "label" : "Granite Kitchen Island",
+    "cost" : "150",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Kitchen Stool",
+    "category" : "furniture_item",
+    "id" : "2259",
+    "label" : "Kitchen Stool",
+    "cost" : "75",
+    "type" : "1"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Dance Floor",
+    "category" : "igloo_floor",
+    "id" : "7",
+    "label" : "Dance Floor",
+    "cost" : "1000"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Blue Turf",
+    "category" : "igloo_floor",
+    "id" : "11",
+    "label" : "Blue Turf",
+    "cost" : "530"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Phony Lawn",
+    "category" : "igloo_floor",
+    "id" : "14",
+    "label" : "Phony Lawn",
+    "cost" : "700"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Black Carpet",
+    "category" : "igloo_floor",
+    "id" : "15",
+    "label" : "Black Carpet",
+    "cost" : "530"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Pink Carpet",
+    "category" : "igloo_floor",
+    "id" : "17",
+    "label" : "Pink Carpet",
+    "cost" : "530"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Sunny Sky Floor",
+    "category" : "igloo_floor",
+    "id" : "19",
+    "label" : "Sunny Sky Floor",
+    "cost" : "530"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Snowy Floor",
+    "category" : "igloo_floor",
+    "id" : "21",
+    "label" : "Snowy Floor",
+    "cost" : "400"
+  }, {
+    "is_member" : "false",
+    "prompt" : "Lime Green Carpet",
+    "category" : "igloo_floor",
+    "id" : "22",
+    "label" : "Lime Green Carpet",
+    "cost" : "530"
+  }, {
+    "is_member" : "true",
+    "prompt" : "CPU Locker",
+    "category" : "furniture_item",
+    "id" : "2288",
+    "label" : "CPU Locker",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Teacher's Desk",
+    "category" : "furniture_item",
+    "id" : "2289",
+    "label" : "Teacher's Desk",
+    "cost" : "200",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Classy Bookshelf",
+    "category" : "furniture_item",
+    "id" : "2290",
+    "label" : "Classy Bookshelf",
+    "cost" : "150",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Wheelie Board",
+    "category" : "furniture_item",
+    "id" : "2291",
+    "label" : "Wheelie Board",
+    "cost" : "150",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Cafeteria Delights",
+    "category" : "furniture_item",
+    "id" : "2292",
+    "label" : "Cafeteria Delights",
+    "cost" : "150",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Equipment Rack",
+    "category" : "furniture_item",
+    "id" : "2240",
+    "label" : "Equipment Rack",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Smoothie Machine",
+    "category" : "furniture_item",
+    "id" : "736",
+    "label" : "Smoothie Machine",
+    "cost" : "350",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Aquarium Large",
+    "category" : "furniture_item",
+    "id" : "583",
+    "label" : "Aquarium Large",
+    "cost" : "450",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "CPU Student Desk",
+    "category" : "furniture_item",
+    "id" : "2286",
+    "label" : "CPU Student Desk",
+    "cost" : "150",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Computer Desk",
+    "category" : "furniture_item",
+    "id" : "570",
+    "label" : "Computer Desk",
+    "cost" : "900",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "CPU Chair",
+    "category" : "furniture_item",
+    "id" : "2287",
+    "label" : "CPU Chair",
+    "cost" : "100",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Puffle Bean Bag",
+    "category" : "furniture_item",
+    "id" : "575",
+    "label" : "Puffle Bean Bag",
+    "cost" : "350",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Easel",
+    "category" : "furniture_item",
+    "id" : "391",
+    "label" : "Easel",
+    "cost" : "180",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Inflatable Couch Ora",
+    "category" : "furniture_item",
+    "id" : "393",
+    "label" : "Inflatable Couch Ora",
+    "cost" : "400",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Inflatable Chair Ora",
+    "category" : "furniture_item",
+    "id" : "394",
+    "label" : "Inflatable Chair Ora",
+    "cost" : "275",
+    "type" : "1"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Inner Tube",
+    "category" : "furniture_item",
+    "id" : "2059",
+    "label" : "Inner Tube",
+    "cost" : "50",
+    "type" : "1"
+  } ],
+  "components" : [ {
+    "name" : "iglooedit_fc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/aaac89d5-f6ed-4439-aad8-c067374fc26a_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page01",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/f8114234-99a9-491a-a410-7b9e325f34cd_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page02",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/f8114234-99a9-491a-a410-7b9e325f34cd_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page03",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Magic Crystal Ball",
+        "originX" : 86,
+        "originY" : 118,
+        "width" : 268,
+        "height" : 178,
+        "configurator_id" : 2293,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Antique Post Box",
+        "originX" : 152,
+        "originY" : 397,
+        "width" : 245,
+        "height" : 151,
+        "configurator_id" : 2295,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/0641a88d-113f-4408-a7fa-0ee585804e42_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page04",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Magic Crystal Ball",
+        "originX" : -411,
+        "originY" : 118,
+        "width" : 268,
+        "height" : 178,
+        "configurator_id" : 2293,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Antique Post Box",
+        "originX" : -345,
+        "originY" : 397,
+        "width" : 245,
+        "height" : 151,
+        "configurator_id" : 2295,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Spooky Hearth",
+        "originX" : 64,
+        "originY" : 58,
+        "width" : 145,
+        "height" : 180,
+        "configurator_id" : 2294,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Jack-O-Lantern Curtains",
+        "originX" : 309,
+        "originY" : 99,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2296,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Pile O' Goo",
+        "originX" : 137,
+        "originY" : 379,
+        "width" : 259,
+        "height" : 178,
+        "configurator_id" : 646,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/0641a88d-113f-4408-a7fa-0ee585804e42_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page05",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Jack-O-Lights",
+        "originX" : 82,
+        "originY" : 103,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 766,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "The Glowing Grin",
+        "originX" : 300,
+        "originY" : 103,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 761,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "The Spooky Surprise",
+        "originX" : 305,
+        "originY" : 361,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 762,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "The Laughing Lantern",
+        "originX" : 82,
+        "originY" : 361,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 763,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/bb1b1fa4-426c-445f-9f0b-461dfac06df4_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page06",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Jack-O-Lights",
+        "originX" : -415,
+        "originY" : 103,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 766,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "The Glowing Grin",
+        "originX" : -197,
+        "originY" : 103,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 761,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "The Spooky Surprise",
+        "originX" : -192,
+        "originY" : 361,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 762,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "The Laughing Lantern",
+        "originX" : -415,
+        "originY" : 361,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 763,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Full Moon",
+        "originX" : 275,
+        "originY" : 34,
+        "width" : 175,
+        "height" : 209,
+        "configurator_id" : 908,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/bb1b1fa4-426c-445f-9f0b-461dfac06df4_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page07",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Slimy Tentacles",
+        "originX" : 49,
+        "originY" : 98,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2116,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/32df952c-5cbd-4b6d-a409-9b9046012388_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page08",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Graveyard Gate",
+        "originX" : 145,
+        "originY" : 222,
+        "width" : 242,
+        "height" : 108,
+        "configurator_id" : 2119,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Graveyard Fence",
+        "originX" : 136,
+        "originY" : 50,
+        "width" : 235,
+        "height" : 108,
+        "configurator_id" : 2120,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Ornate Tombstone",
+        "originX" : 132,
+        "originY" : 401,
+        "width" : 241,
+        "height" : 108,
+        "configurator_id" : 912,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Slimy Tentacles",
+        "originX" : -448,
+        "originY" : 98,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2116,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/32df952c-5cbd-4b6d-a409-9b9046012388_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page09",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Brushed Steel Fridge",
+        "originX" : 71,
+        "originY" : 80,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2255,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Upper Cabinets",
+        "originX" : 288,
+        "originY" : 80,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2257,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Brushed Steel Oven",
+        "originX" : 75,
+        "originY" : 333,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2258,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Wall Cabinet",
+        "originX" : 287,
+        "originY" : 333,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2260,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/4a358956-6eb4-44af-8d4e-9fdfc139939f_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page10",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Modern Coffee Table",
+        "originX" : 299,
+        "originY" : 80,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2248,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Modern End Table",
+        "originX" : 296,
+        "originY" : 333,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2249,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Brushed Steel Fridge",
+        "originX" : -426,
+        "originY" : 80,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2255,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Upper Cabinets",
+        "originX" : -209,
+        "originY" : 80,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2257,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Brushed Steel Oven",
+        "originX" : -422,
+        "originY" : 333,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2258,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Wall Cabinet",
+        "originX" : -210,
+        "originY" : 333,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2260,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Double Wall Cabinet",
+        "originX" : 92,
+        "originY" : 333,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2261,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Corner Wall Cabinet",
+        "originX" : 95,
+        "originY" : 80,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2262,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/4a358956-6eb4-44af-8d4e-9fdfc139939f_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page11",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Granite Top Double Cabinet",
+        "originX" : 80,
+        "originY" : 338,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2254,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Granite Kitchen Island",
+        "originX" : 65,
+        "originY" : 45,
+        "width" : 313,
+        "height" : 228,
+        "configurator_id" : 2256,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Kitchen Stool",
+        "originX" : 289,
+        "originY" : 338,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2259,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/a53ce7e7-e486-41c3-a1bc-d94f46584315_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page12",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Granite Top Dishwasher",
+        "originX" : 295,
+        "originY" : 338,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2250,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Granite Top Corner Cabinet",
+        "originX" : 92,
+        "originY" : 338,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2251,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Granite Top Cabinet",
+        "originX" : 96,
+        "originY" : 105,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2252,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Granite Sink",
+        "originX" : 292,
+        "originY" : 101,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2253,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Granite Top Double Cabinet",
+        "originX" : -417,
+        "originY" : 338,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2254,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Granite Kitchen Island",
+        "originX" : -432,
+        "originY" : 45,
+        "width" : 313,
+        "height" : 228,
+        "configurator_id" : 2256,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Kitchen Stool",
+        "originX" : -208,
+        "originY" : 338,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2259,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/a53ce7e7-e486-41c3-a1bc-d94f46584315_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page13",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Phony Lawn",
+        "originX" : 292,
+        "originY" : 355,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 14,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Pink Carpet",
+        "originX" : 106,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 17,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Snowy Floor",
+        "originX" : 292,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 21,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Lime Green Carpet",
+        "originX" : 106,
+        "originY" : 355,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 22,
+        "configurator_category" : "igloo_floor"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/d17c652c-6d43-4b62-85e6-30121160684e_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page14",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Dance Floor",
+        "originX" : 298,
+        "originY" : 355,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 7,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Blue Turf",
+        "originX" : 298,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 11,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Phony Lawn",
+        "originX" : -205,
+        "originY" : 355,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 14,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Black Carpet",
+        "originX" : 112,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 15,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Pink Carpet",
+        "originX" : -391,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 17,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Sunny Sky Floor",
+        "originX" : 112,
+        "originY" : 355,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 19,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Snowy Floor",
+        "originX" : -205,
+        "originY" : 135,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 21,
+        "configurator_category" : "igloo_floor"
+      }, {
+        "name" : "Lime Green Carpet",
+        "originX" : -391,
+        "originY" : 355,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 22,
+        "configurator_category" : "igloo_floor"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/d17c652c-6d43-4b62-85e6-30121160684e_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page15",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Teacher's Desk",
+        "originX" : 82,
+        "originY" : 65,
+        "width" : 333,
+        "height" : 195,
+        "configurator_id" : 2289,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Wheelie Board",
+        "originX" : 103,
+        "originY" : 336,
+        "width" : 308,
+        "height" : 180,
+        "configurator_id" : 2291,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/c23b3123-08b0-4031-847b-c5ffe0678281_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page16",
+    "layout" : {
+      "frames" : [ {
+        "name" : "CPU Locker",
+        "originX" : 299,
+        "originY" : 361,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2288,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Teacher's Desk",
+        "originX" : -415,
+        "originY" : 65,
+        "width" : 333,
+        "height" : 195,
+        "configurator_id" : 2289,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Classy Bookshelf",
+        "originX" : 75,
+        "originY" : 361,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 2290,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Wheelie Board",
+        "originX" : -394,
+        "originY" : 336,
+        "width" : 308,
+        "height" : 180,
+        "configurator_id" : 2291,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Cafeteria Delights",
+        "originX" : 88,
+        "originY" : 80,
+        "width" : 315,
+        "height" : 173,
+        "configurator_id" : 2292,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/c23b3123-08b0-4031-847b-c5ffe0678281_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page17",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Equipment Rack",
+        "originX" : 78,
+        "originY" : 92,
+        "width" : 118,
+        "height" : 156,
+        "configurator_id" : 2240,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Slushie Maker",
+        "originX" : 287,
+        "originY" : 67,
+        "width" : 148,
+        "height" : 181,
+        "configurator_id" : 736,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Large Aquarium",
+        "originX" : 82,
+        "originY" : 336,
+        "width" : 312,
+        "height" : 181,
+        "configurator_id" : 583,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/b52b7660-ca28-47e9-9dcb-382624cab0a7_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page18",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Equipment Rack",
+        "originX" : -419,
+        "originY" : 92,
+        "width" : 118,
+        "height" : 156,
+        "configurator_id" : 2240,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Slushie Maker",
+        "originX" : -210,
+        "originY" : 67,
+        "width" : 148,
+        "height" : 181,
+        "configurator_id" : 736,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Large Aquarium",
+        "originX" : -415,
+        "originY" : 336,
+        "width" : 312,
+        "height" : 181,
+        "configurator_id" : 583,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "CPU Student Desk",
+        "originX" : 84,
+        "originY" : 344,
+        "width" : 315,
+        "height" : 184,
+        "configurator_id" : 2286,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Computer Desk",
+        "originX" : 57,
+        "originY" : 63,
+        "width" : 166,
+        "height" : 185,
+        "configurator_id" : 570,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "CPU Chair",
+        "originX" : 308,
+        "originY" : 92,
+        "width" : 118,
+        "height" : 156,
+        "configurator_id" : 2287,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/b52b7660-ca28-47e9-9dcb-382624cab0a7_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page19",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Puffle Bean Bag",
+        "originX" : 66,
+        "originY" : 72,
+        "width" : 335,
+        "height" : 214,
+        "configurator_id" : 575,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Easel",
+        "originX" : 106,
+        "originY" : 354,
+        "width" : 265,
+        "height" : 155,
+        "configurator_id" : 391,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/e88c9ae4-d561-48ec-a604-d910ae3fe43a_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_page20",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Puffle Bean Bag",
+        "originX" : -431,
+        "originY" : 72,
+        "width" : 335,
+        "height" : 214,
+        "configurator_id" : 575,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Easel",
+        "originX" : -391,
+        "originY" : 354,
+        "width" : 265,
+        "height" : 155,
+        "configurator_id" : 391,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Orange Inflatable Sofa",
+        "originX" : 82,
+        "originY" : 51,
+        "width" : 312,
+        "height" : 184,
+        "configurator_id" : 393,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Orange Inflatable Chair",
+        "originX" : 138,
+        "originY" : 248,
+        "width" : 248,
+        "height" : 126,
+        "configurator_id" : 394,
+        "configurator_category" : "furniture_item"
+      }, {
+        "name" : "Inner Tube",
+        "originX" : 139,
+        "originY" : 425,
+        "width" : 232,
+        "height" : 108,
+        "configurator_id" : 2059,
+        "configurator_category" : "furniture_item"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/e88c9ae4-d561-48ec-a604-d910ae3fe43a_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "iglooedit_bc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/iglooedit/7f69b21c-3154-4cf3-a45b-d5ddaf78b7de_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  } ]
+}

@@ -1,0 +1,116 @@
+{
+  "namespace": "160706_partyinterface",
+  "project-id": "cpUI",
+  "source-path": "/parties/160706_july/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 4,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "global/close_btn_disabled.png",
+        "imageDown": "global/close_btn_down.png",
+        "imageUp": "global/close_btn_up.png",
+        "name": "close_btn",
+        "originX": 958,
+        "originY": 28,
+        "width": 40
+      },
+      {
+        "autoClose": true,
+        "height": 80,
+        "imageDown": "parties/160706_july/160706_partyinterface/catalogbtn_down.png",
+        "imageUp": "parties/160706_july/160706_partyinterface/catalogbtn_up.png",
+        "luaCommand": "player_sendClientEvent",
+        "luaCommandArgs": "launchCatalog, penstyle",
+        "name": "catalogBtn",
+        "originX": 500.55,
+        "originY": 638.7,
+        "width": 380
+      },
+      {
+        "autoClose": true,
+        "height": 80,
+        "imageDown": "parties/160706_july/160706_partyinterface/reefbtn_down.png",
+        "imageUp": "parties/160706_july/160706_partyinterface/reefbtn_up.png",
+        "luaCommand": "player_gotoRoom",
+        "luaCommandArgs": "town",
+        "name": "reefBtn",
+        "originX": 103.05,
+        "originY": 638.7,
+        "width": 380
+      }
+    ],
+    "images": [
+      {
+        "height": 895.35,
+        "image": "parties/160706_july/160706_partyinterface/questfg.png",
+        "name": "questfg",
+        "originX": -291,
+        "originY": -44,
+        "width": 1604.4
+      },
+      {
+        "height": 895.35,
+        "image": "parties/160706_july/160706_partyinterface/questbg.png",
+        "name": "questbg",
+        "originX": -291,
+        "originY": -44,
+        "width": 1604.4
+      }
+    ],
+    "labels": [
+      {
+        "align": "center",
+        "color": "#f4fef2",
+        "font": "cpBurbankSmallBold",
+        "height": 40.55,
+        "name": "catalogBtn_text",
+        "originX": 505.7,
+        "originY": 655.35,
+        "size": 30,
+        "token": "2016july.questui.btn.catalog",
+        "width": 371.2
+      },
+      {
+        "align": "center",
+        "color": "#f4fef2",
+        "font": "cpBurbankSmallBold",
+        "height": 40.55,
+        "name": "reefBtn_text",
+        "originX": 106.65,
+        "originY": 655.35,
+        "size": 30,
+        "token": "2016july.questui.btn.reef",
+        "width": 371.2
+      },
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 46.65,
+        "name": "title_text",
+        "originX": 68.15,
+        "originY": 14.45,
+        "size": 35,
+        "token": "2016july.questui.description.header",
+        "width": 868.65
+      }
+    ],
+    "scrollViews": [
+      {
+        "height": 477.1,
+        "name": "scrollView",
+        "originX": 0,
+        "originY": 110,
+        "width": 1025.2
+      }
+    ]
+  },
+  "name": "160706_partyinterface"
+}

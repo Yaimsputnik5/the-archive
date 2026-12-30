@@ -1,0 +1,188 @@
+{"frames": [
+
+{
+	"filename": "white_ambient1_anim_0000.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0001.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0002.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0003.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0004.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0005.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0006.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0007.png",
+	"frame": {"x":652,"y":2,"w":128,"h":113},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":3,"w":128,"h":113},
+	"sourceSize": {"w":128,"h":113}
+},
+{
+	"filename": "white_ambient1_anim_0008.png",
+	"frame": {"x":522,"y":2,"w":128,"h":113},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":3,"w":128,"h":113},
+	"sourceSize": {"w":128,"h":113}
+},
+{
+	"filename": "white_ambient1_anim_0009.png",
+	"frame": {"x":912,"y":2,"w":128,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":7,"w":128,"h":109},
+	"sourceSize": {"w":128,"h":109}
+},
+{
+	"filename": "white_ambient1_anim_0010.png",
+	"frame": {"x":1042,"y":2,"w":128,"h":105},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":11,"w":128,"h":105},
+	"sourceSize": {"w":128,"h":105}
+},
+{
+	"filename": "white_ambient1_anim_0011.png",
+	"frame": {"x":1042,"y":2,"w":128,"h":105},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":11,"w":128,"h":105},
+	"sourceSize": {"w":128,"h":105}
+},
+{
+	"filename": "white_ambient1_anim_0012.png",
+	"frame": {"x":782,"y":2,"w":128,"h":109},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":7,"w":128,"h":109},
+	"sourceSize": {"w":128,"h":109}
+},
+{
+	"filename": "white_ambient1_anim_0013.png",
+	"frame": {"x":392,"y":2,"w":128,"h":113},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":3,"w":128,"h":113},
+	"sourceSize": {"w":128,"h":113}
+},
+{
+	"filename": "white_ambient1_anim_0014.png",
+	"frame": {"x":262,"y":2,"w":128,"h":113},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":3,"w":128,"h":113},
+	"sourceSize": {"w":128,"h":113}
+},
+{
+	"filename": "white_ambient1_anim_0015.png",
+	"frame": {"x":2,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0016.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0017.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0018.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0019.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0020.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+},
+{
+	"filename": "white_ambient1_anim_0021.png",
+	"frame": {"x":132,"y":2,"w":128,"h":115},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":1,"w":128,"h":115},
+	"sourceSize": {"w":128,"h":115}
+}],
+"meta": {
+	"app": "http://www.texturepacker.com",
+	"version": "1.0",
+	"image": "white_ambient1_anim.png",
+	"format": "RGBA5555",
+	"size": {"w":1172,"h":119},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:18d04b8974a99aeaf5a2cfbc95067a57$"
+}
+}

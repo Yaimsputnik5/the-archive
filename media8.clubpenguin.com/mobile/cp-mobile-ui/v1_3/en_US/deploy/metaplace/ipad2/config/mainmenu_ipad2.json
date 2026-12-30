@@ -1,0 +1,544 @@
+{
+    "components": [
+        {
+            "layout": {
+                "textFields": [
+                    {
+                        "align": "left",
+                        "font": "cpBurbankSmall",
+                        "size": "16",
+                        "originY": 69,
+                        "width": 307.2,
+                        "originX": 360,
+                        "color": "#ffffff",
+                        "height": 23.2,
+                        "name": "chat_input_text",
+                        "token": "mainmenu_ipad2.chat_input.chat_input_text"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "imageDown": "global/igloo_btn_down.png",
+                        "name": "igloo_btn",
+                        "width": 75,
+                        "originX": 947,
+                        "height": 75,
+                        "imageUp": "global/igloo_btn_up.png",
+                        "originY": 44,
+                        "imageDisabled": "global/igloo_btn_disabled.png"
+                    },
+                    {
+                        "originX": 229,
+                        "imageDown": "global/throw_btn_down.png",
+                        "name": "throw_btn",
+                        "width": 77,
+                        "imageSelected": "global/throw_btn_selected.png",
+                        "height": 77,
+                        "imageUp": "global/throw_btn_up.png",
+                        "originY": 40,
+                        "imageDisabled": "global/throw_btn_disabled.png"
+                    },
+                    {
+                        "originX": 150,
+                        "imageDown": "global/actions_btn_down.png",
+                        "name": "actions_btn",
+                        "width": 75,
+                        "imageSelected": "global/actions_btn_selected.png",
+                        "height": 77,
+                        "imageUp": "global/actions_btn_up.png",
+                        "originY": 39,
+                        "imageDisabled": "global/actions_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "global/store_btn_down.png",
+                        "name": "store_btn",
+                        "width": 71,
+                        "originX": 874,
+                        "height": 71,
+                        "imageUp": "global/store_btn_up.png",
+                        "originY": 46,
+                        "imageDisabled": "global/store_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "global/friends_btn_down.png",
+                        "name": "friends_btn",
+                        "width": 71,
+                        "originX": 724,
+                        "height": 71,
+                        "imageUp": "global/friends_btn_up.png",
+                        "originY": 46,
+                        "imageDisabled": "global/friends_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "global/penguin_btn_down.png",
+                        "name": "penguin_btn",
+                        "width": 71,
+                        "originX": 799,
+                        "height": 71,
+                        "imageUp": "global/penguin_btn_up.png",
+                        "originY": 46,
+                        "imageDisabled": "global/penguin_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "global/blog_btn_down.png",
+                        "name": "blog_btn",
+                        "width": 71,
+                        "originX": 3,
+                        "height": 71,
+                        "imageUp": "global/blog_btn_up.png",
+                        "originY": 46,
+                        "imageDisabled": "global/blog_btn_disabled.png"
+                    },
+                    {
+                        "originX": 76,
+                        "imageDown": "global/map_btn_down.png",
+                        "name": "map_btn",
+                        "width": 75,
+                        "imageSelected": "global/map_btn_selected.png",
+                        "height": 75,
+                        "imageUp": "global/map_btn_up.png",
+                        "originY": 44,
+                        "imageDisabled": "global/map_btn_disabled.png"
+                    },
+                    {
+                        "originX": 309,
+                        "imageDown": "global/chatlog_btn_down.png",
+                        "name": "chatlog_btn",
+                        "width": 54,
+                        "imageSelected": "global/chatlog_btn_selected.png",
+                        "height": 54,
+                        "imageUp": "global/chatlog_btn_up.png",
+                        "originY": 54,
+                        "imageDisabled": "global/chatlog_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "global/chat_btn_down.png",
+                        "name": "chat_btn",
+                        "width": 54,
+                        "originX": 662,
+                        "height": 54,
+                        "imageUp": "global/chat_btn_up.png",
+                        "originY": 54,
+                        "imageDisabled": "global/chat_btn_disabled.png"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "mainmenu_ipad2/chat_input_base.png",
+                        "width": 402,
+                        "originX": 311,
+                        "height": 51,
+                        "name": "chat_input_base",
+                        "originY": 55
+                    },
+                    {
+                        "image": "global/lower_hud_world_base.png",
+                        "width": 1024,
+                        "originX": 0,
+                        "height": 128,
+                        "name": "lower_hud_world_base",
+                        "originY": 0
+                    }
+                ]
+            },
+            "width": 1024,
+            "originX": 0,
+            "height": 128,
+            "name": "lowerhud_mainmenu",
+            "originY": 640,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "size": "14",
+                        "originY": 36,
+                        "width": 26.6,
+                        "originX": 774.05,
+                        "color": "#ffffff",
+                        "height": 25.15,
+                        "name": "noloc_friend_notification_number_text",
+                        "token": ""
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "mainmenu_ipad2/networklost_icon.png",
+                        "width": 43,
+                        "originX": 491,
+                        "height": 39,
+                        "name": "networklost_icon",
+                        "originY": 61
+                    },
+                    {
+                        "image": "global/lib_breadcrumb_icon.png",
+                        "width": 21,
+                        "originX": 124,
+                        "height": 21,
+                        "name": "lib_breadcrumb_icon",
+                        "originY": 50
+                    },
+                    {
+                        "image": "mainmenu_ipad2/friends_notification_badge_base.png",
+                        "width": 30,
+                        "originX": 771,
+                        "height": 30,
+                        "name": "friends_notification_badge_base",
+                        "originY": 36
+                    }
+                ]
+            }
+        },
+        {
+            "layout": {
+                "buttons": [
+                    {
+                        "imageDown": "mainmenu_ipad2/options_btn_down.png",
+                        "name": "options_btn",
+                        "width": 52,
+                        "originX": 11,
+                        "height": 42,
+                        "imageUp": "mainmenu_ipad2/options_btn_up.png",
+                        "originY": 11,
+                        "imageDisabled": "mainmenu_ipad2/options_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "mainmenu_ipad2/taplogin_btn_down.png",
+                        "name": "taplogin_btn",
+                        "width": 361,
+                        "originX": 844,
+                        "height": 405,
+                        "imageUp": "mainmenu_ipad2/taplogin_btn_up.png",
+                        "originY": 226
+                    },
+                    {
+                        "imageDown": "mainmenu_ipad2/myigloo_btn_down.png",
+                        "name": "myigloo_btn",
+                        "width": 370,
+                        "originX": 1233,
+                        "height": 307,
+                        "imageUp": "mainmenu_ipad2/myigloo_btn_up.png",
+                        "originY": 151,
+                        "imageDisabled": "mainmenu_ipad2/myigloo_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "mainmenu_ipad2/igloocommunity_btn_down.png",
+                        "name": "igloocommunity_btn",
+                        "width": 573,
+                        "originX": 1433,
+                        "height": 541,
+                        "imageUp": "mainmenu_ipad2/igloocommunity_btn_up.png",
+                        "originY": 32,
+                        "imageDisabled": "mainmenu_ipad2/igloocommunity_btn_disabled.png"
+                    },
+                    {
+                        "imageDown": "mainmenu_ipad2/sushiboard_btn_down.png",
+                        "name": "sushiboard_btn",
+                        "width": 177,
+                        "originX": 1182,
+                        "height": 143,
+                        "imageUp": "mainmenu_ipad2/sushiboard_btn_up.png",
+                        "originY": 468,
+                        "imageDisabled": "mainmenu_ipad2/sushiboard_btn_disabled.png"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "mainmenu_ipad2/loggedout_penguin_btn_up.png",
+                        "width": 400,
+                        "originX": 825,
+                        "height": 400,
+                        "name": "loggedout_penguin_btn_up",
+                        "originY": 212
+                    },
+                    {
+                        "image": "mainmenu_ipad2/avatar_fill.png",
+                        "width": 245,
+                        "originX": 902,
+                        "height": 267,
+                        "name": "avatar_fill",
+                        "originY": 294
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 74,
+                        "height": 73,
+                        "name": "burstly_icon_frame",
+                        "originY": 11,
+                        "width": 73
+                    },
+                    {
+                        "originX": 845,
+                        "height": 360,
+                        "name": "avatar_anim_frame",
+                        "originY": 232,
+                        "width": 360
+                    },
+                    {
+                        "originX": 1,
+                        "height": 768,
+                        "name": "environment_frame",
+                        "originY": 0,
+                        "width": 1024
+                    }
+                ]
+            },
+            "components": [
+                {
+                    "layout": {
+                        "labels": [
+                            {
+                                "align": "center",
+                                "font": "cpBurbankSmallBold",
+                                "size": "12",
+                                "originY": 75,
+                                "width": 126.55,
+                                "originX": 13,
+                                "color": "#ffffff",
+                                "height": 32.5,
+                                "name": "learnmember_text",
+                                "token": "mainmenu_ipad2.learnmember_btn.learnmember_text"
+                            }
+                        ],
+                        "buttons": [
+                            {
+                                "imageDown": "mainmenu_ipad2/learnmember_btn_down.png",
+                                "name": "learnmember_btn",
+                                "width": 150,
+                                "originX": 0,
+                                "height": 115,
+                                "imageUp": "mainmenu_ipad2/learnmember_btn_up.png",
+                                "originY": 0,
+                                "imageDisabled": "mainmenu_ipad2/learnmember_btn_disabled.png"
+                            }
+                        ],
+                        "frames": [
+                            {
+                                "originX": 0,
+                                "height": 24,
+                                "name": "learnmember_btn_null",
+                                "originY": 0,
+                                "width": 24
+                            }
+                        ]
+                    },
+                    "width": 150,
+                    "originX": 873,
+                    "height": 115,
+                    "name": "learnmember_btn",
+                    "originY": 1
+                },
+                {
+                    "layout": {
+                        "images": [
+                            {
+                                "image": "mainmenu_ipad2/fg1_treeleft.png",
+                                "width": 394,
+                                "originX": 0,
+                                "height": 768,
+                                "name": "fg1_treeleft",
+                                "originY": 0
+                            },
+                            {
+                                "image": "mainmenu_ipad2/fg1_bushright.png",
+                                "width": 340,
+                                "originX": 1850,
+                                "height": 348,
+                                "name": "fg1_bushright",
+                                "originY": 420
+                            }
+                        ]
+                    },
+                    "width": 2190,
+                    "originX": 1,
+                    "height": 768,
+                    "name": "environment_fg1",
+                    "originY": 0
+                },
+                {
+                    "layout": {
+                        "frames": [
+                            {
+                                "originX": 229,
+                                "height": 365,
+                                "name": "burstly_graphic",
+                                "originY": 165,
+                                "width": 490
+                            }
+                        ],
+                        "images": [
+                            {
+                                "image": "mainmenu_ipad2/environment_graphic.png",
+                                "width": 2048,
+                                "originX": 0,
+                                "height": 768,
+                                "name": "environment_graphic",
+                                "originY": 0
+                            },
+                            {
+                                "image": "mainmenu_ipad2/default_billboard.png",
+                                "width": 520,
+                                "originX": 212,
+                                "height": 400,
+                                "name": "default_billboard",
+                                "originY": 154
+                            }
+                        ]
+                    },
+                    "width": 2048,
+                    "originX": 1,
+                    "height": 768,
+                    "name": "environment_main",
+                    "originY": 0
+                },
+                {
+                    "layout": {
+                        "images": [
+                            {
+                                "image": "mainmenu_ipad2/bg1_searchlight_right.png",
+                                "pivot": "23,78",
+                                "width": 39,
+                                "originX": 1095,
+                                "height": 83,
+                                "name": "bg1_searchlight_right",
+                                "originY": 107
+                            },
+                            {
+                                "image": "mainmenu_ipad2/bg1_searchlight_left.png",
+                                "pivot": "23,78",
+                                "width": 39,
+                                "originX": 1076,
+                                "height": 83,
+                                "name": "bg1_searchlight_left",
+                                "originY": 106
+                            },
+                            {
+                                "image": "mainmenu_ipad2/bg1.png",
+                                "width": 1844,
+                                "originX": 0,
+                                "height": 523,
+                                "name": "bg1",
+                                "originY": 0
+                            }
+                        ]
+                    },
+                    "width": 1844,
+                    "originX": 1,
+                    "height": 768,
+                    "name": "environment_bg1",
+                    "originY": 0
+                },
+                {
+                    "layout": {
+                        "images": [
+                            {
+                                "image": "mainmenu_ipad2/bg2.png",
+                                "width": 706,
+                                "originX": 415,
+                                "height": 321,
+                                "name": "bg2",
+                                "originY": 83
+                            }
+                        ]
+                    },
+                    "width": 1621,
+                    "originX": 1,
+                    "height": 768,
+                    "name": "environment_bg2",
+                    "originY": 0
+                },
+                {
+                    "layout": {
+                        "images": [
+                            {
+                                "image": "mainmenu_ipad2/bg3.png",
+                                "width": 1500,
+                                "originX": 0,
+                                "height": 563,
+                                "name": "bg3",
+                                "originY": 0
+                            }
+                        ]
+                    },
+                    "width": 1500,
+                    "originX": 1,
+                    "height": 768,
+                    "name": "environment_bg3",
+                    "originY": 0
+                }
+            ],
+            "width": 2190,
+            "originX": 0,
+            "height": 768,
+            "name": "mainmenu",
+            "originY": 0,
+            "dynamic": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "size": "14",
+                        "originY": 479,
+                        "width": 26.6,
+                        "originX": 1289.05,
+                        "color": "#ffffff",
+                        "height": 25.15,
+                        "name": "noloc_sushi_notification_number_text",
+                        "token": ""
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "originY": 596,
+                        "width": 361,
+                        "originX": 844,
+                        "color": "#0280cd",
+                        "height": 32.2,
+                        "name": "noloc_playername_text",
+                        "token": ""
+                    },
+                    {
+                        "align": "center",
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "originY": 596,
+                        "width": 361,
+                        "originX": 844,
+                        "color": "#0280cd",
+                        "height": 32.2,
+                        "name": "tap_login_text",
+                        "token": "mainmenu_ipad2.mainmenu.tap_login_text"
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "mainmenu_ipad2/sushi_laying_down.png",
+                        "width": 43,
+                        "originX": 1241,
+                        "height": 33,
+                        "name": "sushi_laying_down",
+                        "originY": 514
+                    },
+                    {
+                        "image": "mainmenu_ipad2/sushi_standing_up.png",
+                        "width": 40,
+                        "originX": 1202,
+                        "height": 41,
+                        "name": "sushi_standing_up",
+                        "originY": 496
+                    },
+                    {
+                        "image": "mainmenu_ipad2/sushi_notification_badge_base.png",
+                        "width": 30,
+                        "originX": 1287,
+                        "height": 30,
+                        "name": "sushi_notification_badge_base",
+                        "originY": 475
+                    }
+                ]
+            }
+        }
+    ]
+}

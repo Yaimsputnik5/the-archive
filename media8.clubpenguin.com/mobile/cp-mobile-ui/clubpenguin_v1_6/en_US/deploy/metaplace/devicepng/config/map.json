@@ -1,0 +1,1168 @@
+{
+  "sourceWidth": 1024,
+  "components": [
+    {
+      "width": 1024,
+      "components": [
+        {
+          "width": 160,
+          "layout": {
+            "images": [
+              {
+                "width": 159,
+                "height": 74,
+                "originX": 1,
+                "originY": 4,
+                "name": "filters_base",
+                "image": "map/filters_base.png"
+              }
+            ],
+            "buttons": [
+              {
+                "width": 75,
+                "imageSelected": "global/places_btn_selected.png",
+                "height": 85,
+                "imageDisabled": "global/places_btn_disabled.png",
+                "originX": 85,
+                "imageDown": "global/places_btn_down.png",
+                "originY": 0,
+                "name": "places_btn",
+                "imageUp": "global/places_btn_up.png"
+              },
+              {
+                "width": 75,
+                "imageSelected": "global/play_btn_selected.png",
+                "height": 75,
+                "imageDisabled": "global/play_btn_disabled.png",
+                "originX": 0,
+                "imageDown": "global/play_btn_down.png",
+                "originY": 3,
+                "name": "play_btn",
+                "imageUp": "global/play_btn_up.png"
+              }
+            ]
+          },
+          "height": 85,
+          "originX": 24,
+          "originY": 668,
+          "name": "map_filter_tabs"
+        },
+        {
+          "width": 1007,
+          "layout": {
+            "buttons": [
+              {
+                "width": 196,
+                "height": 147,
+                "imageDisabled": "map/places_igloos_btn_disabled.png",
+                "originX": 301,
+                "imageDown": "map/places_igloos_btn_down.png",
+                "originY": 202,
+                "place": "igloo_community",
+                "name": "places_igloos_btn",
+                "imageUp": "map/places_igloos_btn_up.png"
+              },
+              {
+                "width": 215,
+                "height": 128,
+                "imageDisabled": "map/places_town_btn_disabled.png",
+                "originX": 265,
+                "imageDown": "map/places_town_btn_down.png",
+                "originY": 100,
+                "place": "town",
+                "name": "places_town_btn",
+                "imageUp": "map/places_town_btn_up.png"
+              },
+              {
+                "width": 190,
+                "height": 110,
+                "imageDisabled": "map/places_my_igloo_btn_disabled.png",
+                "originX": 445,
+                "imageDown": "map/places_my_igloo_btn_down.png",
+                "originY": 176,
+                "place": "my_igloo",
+                "name": "places_my_igloo_btn",
+                "imageUp": "map/places_my_igloo_btn_up.png"
+              },
+              {
+                "width": 170,
+                "height": 140,
+                "imageDisabled": "map/places_beach_btn_disabled.png",
+                "originX": 0,
+                "imageDown": "map/places_beach_btn_down.png",
+                "originY": 112,
+                "place": "beach",
+                "name": "places_beach_btn",
+                "imageUp": "map/places_beach_btn_up.png"
+              },
+              {
+                "width": 195,
+                "height": 130,
+                "imageDisabled": "map/places_docks_btn_disabled.png",
+                "originX": 98,
+                "imageDown": "map/places_docks_btn_down.png",
+                "originY": 230,
+                "place": "dock",
+                "name": "places_docks_btn",
+                "imageUp": "map/places_docks_btn_up.png"
+              },
+              {
+                "width": 192,
+                "height": 162,
+                "imageDisabled": "map/places_cove_btn_disabled.png",
+                "originX": 815,
+                "imageDown": "map/places_cove_btn_down.png",
+                "originY": 148,
+                "place": "cove",
+                "name": "places_cove_btn",
+                "imageUp": "map/places_cove_btn_up.png"
+              },
+              {
+                "width": 145,
+                "height": 92,
+                "imageDisabled": "map/places_berg_btn_disabled.png",
+                "originX": 859,
+                "imageDown": "map/places_berg_btn_down.png",
+                "originY": 15,
+                "place": "berg",
+                "name": "places_berg_btn",
+                "imageUp": "map/places_berg_btn_up.png"
+              },
+              {
+                "width": 228,
+                "height": 125,
+                "imageDisabled": "map/places_mine_btn_disabled.png",
+                "originX": 672,
+                "imageDown": "map/places_mine_btn_down.png",
+                "originY": 37,
+                "place": "shack",
+                "name": "places_mine_btn",
+                "imageUp": "map/places_mine_btn_up.png"
+              },
+              {
+                "width": 191,
+                "height": 125,
+                "imageDisabled": "map/places_stadium_icerink_btn_disabled.png",
+                "originX": 345,
+                "imageDown": "map/places_stadium_icerink_btn_down.png",
+                "originY": 0,
+                "place": "stadium",
+                "name": "places_stadium_icerink_btn",
+                "imageUp": "map/places_stadium_icerink_btn_up.png"
+              },
+              {
+                "width": 191,
+                "height": 135,
+                "imageDisabled": "map/places_forest_btn_disabled.png",
+                "originX": 696,
+                "imageDown": "map/places_forest_btn_down.png",
+                "originY": 135,
+                "place": "forest",
+                "name": "places_forest_btn",
+                "imageUp": "map/places_forest_btn_up.png"
+              },
+              {
+                "width": 196,
+                "height": 121,
+                "imageDisabled": "map/places_plaza_btn_disabled.png",
+                "originX": 563,
+                "imageDown": "map/places_plaza_btn_down.png",
+                "originY": 105,
+                "place": "plaza",
+                "name": "places_plaza_btn",
+                "imageUp": "map/places_plaza_btn_up.png"
+              },
+              {
+                "width": 192,
+                "height": 125,
+                "imageDisabled": "map/places_snowfort_btn_disabled.png",
+                "originX": 450,
+                "imageDown": "map/places_snowfort_btn_down.png",
+                "originY": 68,
+                "place": "forts",
+                "name": "places_snowfort_btn",
+                "imageUp": "map/places_snowfort_btn_up.png"
+              },
+              {
+                "width": 168,
+                "height": 102,
+                "imageDisabled": "map/places_park_btn_disabled.png",
+                "originX": 546,
+                "imageDown": "map/places_park_btn_down.png",
+                "originY": 22,
+                "place": "park",
+                "name": "places_park_btn",
+                "imageUp": "map/places_park_btn_up.png"
+              },
+              {
+                "width": 174,
+                "height": 97,
+                "imageDisabled": "map/places_skatepark_btn_disabled.png",
+                "originX": 823,
+                "imageDown": "map/places_skatepark_btn_down.png",
+                "originY": 63,
+                "place": "skatepark",
+                "name": "places_skatepark_btn",
+                "imageUp": "map/places_skatepark_btn_up.png"
+              },
+              {
+                "width": 166,
+                "height": 96,
+                "imageDisabled": "map/places_skivillage_btn_disabled.png",
+                "originX": 160,
+                "imageDown": "map/places_skivillage_btn_down.png",
+                "originY": 45,
+                "place": "village",
+                "name": "places_skivillage_btn",
+                "imageUp": "map/places_skivillage_btn_up.png"
+              }
+            ],
+            "labels": [
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 309.25,
+                "hint_scale_text": 1.3,
+                "token": "map.places_igloos_btn.places_igloos_text",
+                "name": "places_igloos_text",
+                "hint_xOffset": 0,
+                "originY": 292,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 274.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_town_btn.places_town_text",
+                "name": "places_town_text",
+                "hint_xOffset": 0,
+                "originY": 182.15,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 452.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_my_igloo_btn.places_my_igloo_text",
+                "name": "places_my_igloo_text",
+                "hint_xOffset": 0,
+                "originY": 240,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 150,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 7.050000000000001,
+                "hint_scale_text": 1.3,
+                "token": "map.places_lighthouse_btn.places_beach_text",
+                "name": "places_beach_text",
+                "hint_xOffset": 0,
+                "originY": 212,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 106.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_docks_btn.places_docks_text",
+                "name": "places_docks_text",
+                "hint_xOffset": 0,
+                "originY": 310,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 821.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_cove_btn.places_cove_text",
+                "name": "places_cove_text",
+                "hint_xOffset": 0,
+                "originY": 268.5,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 155,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 676.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_mine_btn.places_mine_text",
+                "name": "places_mine_text",
+                "hint_xOffset": 0,
+                "originY": 96,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 351.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_stadium_icerink_btn.places_stadium_icerink_text",
+                "name": "places_stadium_icerink_text",
+                "hint_xOffset": 0,
+                "originY": 82,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 701.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_forest_btn.places_forest_text",
+                "name": "places_forest_text",
+                "hint_xOffset": 0,
+                "originY": 230,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 572.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_plaza_btn.places_plaza_text",
+                "name": "places_plaza_text",
+                "hint_xOffset": 0,
+                "originY": 184,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 175,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 455.05,
+                "hint_scale_text": 1.3,
+                "token": "map.places_snowfort_btn.places_snowfort_text",
+                "name": "places_snowfort_text",
+                "hint_xOffset": 0,
+                "originY": 146,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 150,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 552.8,
+                "hint_scale_text": 1.3,
+                "token": "map.places_park_btn.places_park_text",
+                "name": "places_park_text",
+                "hint_xOffset": 0,
+                "originY": 28.649999999999977,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 147.95,
+                "size": 16,
+                "align": "center",
+                "height": 30,
+                "originX": 837.55,
+                "hint_scale_text": 1.3,
+                "token": "map.places_skatepark_btn.places_skatepark_text",
+                "name": "places_skatepark_text",
+                "hint_xOffset": 0,
+                "originY": 119.75,
+                "font": "cpBurbankSmallBold",
+                "hint_floatLeft": 0,
+                "hint_scale": 0,
+                "hint_floatRight": 0,
+                "hint_yOffset": 0,
+                "color": "#ffffff",
+                "hint_scaleComponent": 0
+              },
+              {
+                "width": 148,
+                "font": "cpBurbankSmallBold",
+                "align": "center",
+                "height": 28,
+                "name": "places_skivillage_text",
+                "originX": 165.75,
+                "originY": 101.5,
+                "size": 16,
+                "token": "map.places_skivillage_btn.places_skivillage_text",
+                "color": "#ffffff"
+              }
+            ]
+          },
+          "height": 360,
+          "originX": 11,
+          "originY": 319,
+          "name": "places_buttons"
+        },
+        {
+          "width": 870,
+          "components": [
+            {
+              "width": 185,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 102,
+                  "originY": 13,
+                  "name": "game_pizzatron_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 135,
+              "originX": 392,
+              "originY": 110,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 6.050000000000011,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_pizzatron_btn.game_pizzatron_text",
+                    "name": "game_pizzatron_text",
+                    "hint_xOffset": 0,
+                    "originY": 90,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 97,
+                    "height": 10,
+                    "name": "game_pizzatron_btn_loadbar_frame",
+                    "originX": 6
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 185,
+                    "height": 135,
+                    "imageDisabled": "map/game_pizzatron_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_pizzatron_btn_down.png",
+                    "originY": 0,
+                    "name": "game_pizzatron_btn",
+                    "imageUp": "map/game_pizzatron_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_pizzatron_btn"
+            },
+            {
+              "width": 185,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 111,
+                  "originY": 19,
+                  "name": "game_smoothiesmash_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 140,
+              "originX": 298,
+              "originY": 223,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 7.050000000000011,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_smoothiesmash_btn.game_smoothiesmash_text",
+                    "name": "game_smoothiesmash_text",
+                    "hint_xOffset": 0,
+                    "originY": 96,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 103,
+                    "height": 10,
+                    "name": "game_smoothiesmash_btn_loadbar_frame",
+                    "originX": 7
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 185,
+                    "height": 140,
+                    "imageDisabled": "map/game_smoothiesmash_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_smoothiesmash_btn_down.png",
+                    "originY": 0,
+                    "name": "game_smoothiesmash_btn",
+                    "imageUp": "map/game_smoothiesmash_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_smoothiesmash_btn"
+            },
+            {
+              "width": 180,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 117,
+                  "originY": 11,
+                  "name": "game_jetpackreboot_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 135,
+              "originX": 0,
+              "originY": 196,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 163.5,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 3.0500000000000007,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_jetpack_btn.game_jetpackreboot_text",
+                    "name": "game_jetpackreboot_text",
+                    "hint_xOffset": 0,
+                    "originY": 88,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 96,
+                    "height": 10,
+                    "name": "game_jetpackreboot_btn_loadbar_frame",
+                    "originX": 3
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 180,
+                    "height": 135,
+                    "imageDisabled": "map/game_jetpackreboot_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_jetpackreboot_btn_down.png",
+                    "originY": 0,
+                    "name": "game_jetpackreboot_btn",
+                    "imageUp": "map/game_jetpackreboot_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_jetpackreboot_btn"
+            },
+            {
+              "width": 181,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 117,
+                  "originY": 11,
+                  "name": "game_beancounter_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 131,
+              "originX": 168,
+              "originY": 177,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 8.050000000000011,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_beancounter_btn.game_beancounter_text",
+                    "name": "game_beancounter_text",
+                    "hint_xOffset": 0,
+                    "originY": 93,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 101,
+                    "height": 10,
+                    "name": "game_beancounter_btn_loadbar_frame",
+                    "originX": 8
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 181,
+                    "height": 131,
+                    "imageDisabled": "map/game_beancounter_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_beancounter_btn_down.png",
+                    "originY": 0,
+                    "name": "game_beancounter_btn",
+                    "imageUp": "map/game_beancounter_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_beancounter_btn"
+            },
+            {
+              "width": 185,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 102,
+                  "originY": 13,
+                  "name": "game_cjsnow_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 135,
+              "originX": 517,
+              "originY": 0,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 6.0499999999999545,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_cjsnow_btn.game_cjsnow_text",
+                    "name": "game_cjsnow_text",
+                    "hint_xOffset": 0,
+                    "originY": 90,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 96,
+                    "height": 10,
+                    "name": "game_cjsnow_btn_loadbar_frame",
+                    "originX": 6
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 185,
+                    "height": 135,
+                    "imageDisabled": "map/game_cjsnow_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_cjsnow_btn_down.png",
+                    "originY": 0,
+                    "name": "game_cjsnow_btn",
+                    "imageUp": "map/game_cjsnow_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_cjsnow_btn"
+            },
+            {
+              "width": 185,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 102,
+                  "originY": 13,
+                  "name": "game_pufflescape_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 135,
+              "originX": 466,
+              "originY": 248,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 6.050000000000011,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_pufflescape_btn.game_pufflescape_text",
+                    "name": "game_pufflescape_text",
+                    "hint_xOffset": 0,
+                    "originY": 90,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 98,
+                    "height": 10,
+                    "name": "game_pufflescape_btn_loadbar_frame",
+                    "originX": 6
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 185,
+                    "height": 135,
+                    "imageDisabled": "map/game_pufflescape_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_pufflescape_btn_down.png",
+                    "originY": 0,
+                    "name": "game_pufflescape_btn",
+                    "imageUp": "map/game_pufflescape_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_pufflescape_btn"
+            },
+            {
+              "width": 185,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 102,
+                  "originY": 13,
+                  "name": "game_pufflerescue_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 135,
+              "originX": 685,
+              "originY": 89,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 3.0499999999999545,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_pufflerescue_btn.game_pufflerescue_text",
+                    "name": "game_pufflerescue_text",
+                    "hint_xOffset": 0,
+                    "originY": 90,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 98,
+                    "height": 10,
+                    "name": "game_pufflerescue_btn_loadbar_frame",
+                    "originX": 5
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 185,
+                    "height": 135,
+                    "imageDisabled": "map/game_pufflerescue_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_pufflerescue_btn_down.png",
+                    "originY": 0,
+                    "name": "game_pufflerescue_btn",
+                    "imageUp": "map/game_pufflerescue_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_pufflerescue_btn"
+            },
+            {
+              "width": 185,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 102,
+                  "originY": 13,
+                  "name": "game_puffleroundup_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 135,
+              "originX": 618,
+              "originY": 201,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 3.0499999999999545,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_puffleroundup_btn.game_puffleroundup_text",
+                    "name": "game_puffleroundup_text",
+                    "hint_xOffset": 0,
+                    "originY": 90,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 97,
+                    "height": 10,
+                    "name": "game_puffleroundup_btn_loadbar_frame",
+                    "originX": 3
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 185,
+                    "height": 135,
+                    "imageDisabled": "map/game_puffleroundup_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_puffleroundup_btn_down.png",
+                    "originY": 0,
+                    "name": "game_puffleroundup_btn",
+                    "imageUp": "map/game_puffleroundup_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_puffleroundup_btn"
+            },
+            {
+              "width": 185,
+              "components": [
+                {
+                  "width": 25,
+                  "height": 26,
+                  "originX": 107,
+                  "originY": 13,
+                  "name": "game_icefishing_content_icon",
+                  "dynamic": {
+                    "images": [
+                      {
+                        "width": 26,
+                        "height": 27,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "lib_breadcrumb_icon",
+                        "image": "global/lib_breadcrumb_icon.png"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "height": 135,
+              "originX": 236,
+              "originY": 35,
+              "layout": {
+                "labels": [
+                  {
+                    "width": 165,
+                    "size": 16,
+                    "align": "center",
+                    "height": 30,
+                    "originX": 8.050000000000011,
+                    "hint_scale_text": 1.3,
+                    "token": "map.buttonsgame_icefishing_btn.game_icefishing_text",
+                    "name": "game_icefishing_text",
+                    "hint_xOffset": 0,
+                    "originY": 90,
+                    "font": "cpBurbankSmallBold",
+                    "hint_floatLeft": 0,
+                    "hint_scale": 0,
+                    "hint_floatRight": 0,
+                    "hint_yOffset": 0,
+                    "color": "#ffffff",
+                    "hint_scaleComponent": 0
+                  }
+                ],
+                "frames": [
+                  {
+                    "width": 163,
+                    "originY": 98,
+                    "height": 10,
+                    "name": "game_icefishing_btn_loadbar_frame",
+                    "originX": 7
+                  }
+                ],
+                "buttons": [
+                  {
+                    "width": 185,
+                    "height": 135,
+                    "imageDisabled": "map/game_icefishing_btn_disabled.png",
+                    "originX": 0,
+                    "imageDown": "map/game_icefishing_btn_down.png",
+                    "originY": 0,
+                    "name": "game_icefishing_btn",
+                    "imageUp": "map/game_icefishing_btn_up.png"
+                  }
+                ]
+              },
+              "name": "game_icefishing_btn"
+            }
+          ],
+          "height": 383,
+          "originX": 14,
+          "originY": 224,
+          "name": "games_buttons"
+        }
+      ],
+      "height": 768,
+      "originX": 0,
+      "originY": 0,
+      "layout": {
+        "buttons": [
+          {
+            "width": 40,
+            "height": 40,
+            "imageDisabled": "global/close_btn_disabled.png",
+            "originX": 965,
+            "hint_scale": 1.5,
+            "imageDown": "global/close_btn_down.png",
+            "originY": 18,
+            "name": "close_btn",
+            "imageUp": "global/close_btn_up.png",
+            "hint_floatRight": 1
+          }
+        ]
+      },
+      "name": "map"
+    }
+  ],
+  "sourceHeight": 768
+}

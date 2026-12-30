@@ -1,0 +1,247 @@
+{
+  "layout": {
+    "frames": [
+      {
+        "originY": 726,
+        "width": 980,
+        "height": 25,
+        "originX": 21,
+        "name": "pagination_scrollview"
+      },
+      {
+        "originY": 101,
+        "width": 1335,
+        "height": 614,
+        "originX": -155,
+        "name": "quest_tasks_scrollview"
+      }
+    ],
+    "images": [
+      {
+        "width": 339,
+        "height": 769,
+        "originX": -170,
+        "name": "gradient_overlay_left",
+        "originY": -1,
+        "image": "quests/questinterface/gradient_overlay_left.png"
+      },
+      {
+        "width": 339,
+        "height": 769,
+        "originX": 854,
+        "name": "gradient_overlay_right",
+        "originY": -1,
+        "image": "quests/questinterface/gradient_overlay_right.png"
+      },
+      {
+        "width": 1365,
+        "height": 768,
+        "originX": -170,
+        "name": "quest_bg",
+        "originY": -2,
+        "image": "quests/questinterface/quest_bg.png"
+      }
+    ],
+    "textFields": [
+      {
+        "originY": 22,
+        "width": 955.95,
+        "align": "center",
+        "height": 56,
+        "originX": 34.05,
+        "color": "#ffffff",
+        "name": "quest_interface_title",
+        "token": "questinterface.quest_interface_title.quest_interface_title",
+        "size": 24,
+        "font": "cpBurbankSmallBold"
+      }
+    ],
+    "buttons": [
+      {
+        "imageDisabled": "global/close_btn_disabled.png",
+        "width": 40,
+        "imageDown": "global/close_btn_down.png",
+        "height": 40,
+        "originX": 970,
+        "hint_floatRight": 1,
+        "originY": 11,
+        "hint_yOffset": 10,
+        "imageUp": "global/close_btn_up.png",
+        "hint_xOffset": -10,
+        "name": "close_btn"
+      }
+    ]
+  },
+  "components": [
+    {
+      "layout": {
+        "labels": [
+          {
+            "token": "",
+            "width": 622,
+            "align": "left",
+            "height": 150,
+            "color": "#3e4e56",
+            "hint_floatRight": 0,
+            "hint_yOffset": 0,
+            "hint_floatLeft": 0,
+            "font": "cpBurbankSmall",
+            "hint_scaleComponent": 1.3,
+            "hint_xOffset": 0,
+            "originX": 530.1,
+            "name": "noloc_character_speech_text",
+            "originY": 529.95,
+            "size": 27,
+            "hint_scale_text": 0,
+            "hint_scale": 0
+          }
+        ],
+        "images": [
+          {
+            "width": 681,
+            "height": 271,
+            "originX": 503,
+            "name": "character_speech_bubble",
+            "originY": 468,
+            "image": "quests/questinterface/character_speech_bubble.png"
+          },
+          {
+            "width": 801,
+            "height": 546,
+            "originX": 16,
+            "name": "character_holder",
+            "originY": 228,
+            "image": "quests/questinterface/character_holder.png"
+          },
+          {
+            "width": 1366,
+            "height": 768,
+            "originX": 0,
+            "name": "character_intro_bg",
+            "originY": 0,
+            "image": "quests/questinterface/character_intro_bg.png"
+          }
+        ]
+      },
+      "width": 1365,
+      "height": 774,
+      "originX": -170,
+      "name": "character_intro",
+      "originY": 0,
+      "dynamic": {
+        "buttons": [
+          {
+            "width": 170,
+            "imageDown": "quests/questinterface/lib_party2_btn_down.png",
+            "height": 50,
+            "tSizeDisabled": 18,
+            "imageSelected": "quests/questinterface/lib_party2_btn_selected.png",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tColorDisabled": "#ffffff7f",
+            "tokenDisabled": "questinterface.party_ok_btn.__common_librarybuttonslib_party2_btn.lib_party2_btn_disabled_text",
+            "tSizeUp": 18,
+            "tAlignUp": "center",
+            "tAlignDisabled": "center",
+            "originX": 983,
+            "name": "party_ok_btn",
+            "originY": 655,
+            "tFontUp": "cpBurbankSmallBold",
+            "imageUp": "quests/questinterface/lib_party2_btn_up.png",
+            "tColorUp": "#ffffff",
+            "tokenUp": "questinterface.party_ok_btn.__common_librarybuttonslib_party2_btn.lib_party2_btn_up_text",
+            "imageDisabled": "quests/questinterface/lib_party2_btn_disabled.png"
+          },
+          {
+            "imageSelected": "quests/questinterface/evergreen_back_btn_selected.png",
+            "luaCommandArgs": "back_btn",
+            "height": 52,
+            "nineSliceRectRight": 14.75,
+            "autoClose": true,
+            "nineSliceRectLeft": 15.5,
+            "imageDown": "quests/questinterface/evergreen_back_btn_down.png",
+            "nineSliceRectBottom": 12.5,
+            "tColorUp": "#ffffff",
+            "tSizeUp": 18,
+            "width": 182,
+            "tokenUp": "questinterface.buttons_grey_btn.evergreen_back_btn_up_text",
+            "originX": 769,
+            "name": "evergreen_back_btn",
+            "originY": 652,
+            "tFontUp": "cpBurbankSmallBold",
+            "imageUp": "quests/questinterface/evergreen_back_btn_up.png",
+            "luaCommand": "QUEST_INTERFACE_CHARACTER_DIALOG_BUTTON_EVENT",
+            "tAlignUp": "center",
+            "nineSliceRectTop": 14.75,
+            "imageDisabled": "quests/questinterface/evergreen_back_btn_disabled.png"
+          },
+          {
+            "imageSelected": "quests/questinterface/evergreen_go_btn_selected.png",
+            "luaCommandArgs": "go_btn",
+            "height": 52,
+            "nineSliceRectRight": 14.75,
+            "autoClose": true,
+            "nineSliceRectLeft": 15.5,
+            "imageDown": "quests/questinterface/evergreen_go_btn_down.png",
+            "nineSliceRectBottom": 12.5,
+            "tColorUp": "#ffffff",
+            "tSizeUp": 18,
+            "width": 182,
+            "tokenUp": "questinterface.buttons_evergreen_go_btn.evergreen_go_btn_up_text",
+            "originX": 972,
+            "name": "evergreen_go_btn",
+            "originY": 652,
+            "tFontUp": "cpBurbankSmallBold",
+            "imageUp": "quests/questinterface/evergreen_go_btn_up.png",
+            "luaCommand": "QUEST_INTERFACE_CHARACTER_DIALOG_BUTTON_EVENT",
+            "tAlignUp": "center",
+            "nineSliceRectTop": 14.75,
+            "imageDisabled": "quests/questinterface/evergreen_go_btn_disabled.png"
+          }
+        ]
+      }
+    },
+    {
+      "layout": {
+        "labels": [
+          {
+            "originY": 18.5,
+            "width": 147.25,
+            "align": "center",
+            "height": 51,
+            "originX": 78.5,
+            "color": "#ffffff",
+            "name": "currency_balance_text",
+            "token": "questinterface.components_currency_balance.currency_balance_text",
+            "size": 40,
+            "font": "cpBurbankSmallBold"
+          }
+        ],
+        "images": [
+          {
+            "width": 79,
+            "height": 56,
+            "originX": 0,
+            "name": "currency_balance_icon",
+            "originY": 8,
+            "image": "quests/questinterface/currency_balance_icon.png"
+          },
+          {
+            "width": 227,
+            "height": 87,
+            "originX": 0,
+            "name": "currency_balance_background",
+            "originY": 0,
+            "image": "quests/questinterface/currency_balance_background.png"
+          }
+        ]
+      },
+      "width": 235,
+      "height": 87,
+      "originX": 8,
+      "name": "currency_balance",
+      "originY": 8
+    }
+  ],
+  "sourceWidth": 1024,
+  "sourceHeight": 768
+}

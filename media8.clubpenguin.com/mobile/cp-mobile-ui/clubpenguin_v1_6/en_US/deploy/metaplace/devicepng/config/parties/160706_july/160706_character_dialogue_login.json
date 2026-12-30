@@ -1,0 +1,100 @@
+{
+  "namespace": "160706_character_dialogue_login",
+  "project-id": "cpUI",
+  "source-path": "/parties/160706_july/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 2,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "parties/160706_july/160706_character_dialogue_login/close_btn_disabled.png",
+        "imageDown": "parties/160706_july/160706_character_dialogue_login/close_btn_down.png",
+        "imageUp": "parties/160706_july/160706_character_dialogue_login/close_btn_up.png",
+        "name": "close_btn",
+        "originX": 975,
+        "originY": 11,
+        "width": 40
+      },
+      {
+        "autoClose": true,
+        "height": 58,
+        "imageDown": "parties/160706_july/160706_character_dialogue_login/character_ok_btn_down.png",
+        "imageUp": "parties/160706_july/160706_character_dialogue_login/character_ok_btn_up.png",
+		"luaCommand": "",
+        "name": "character_ok_btn",
+        "originX": 756.4,
+        "originY": 691.6,
+        "width": 216
+      }
+    ],
+    "images": [
+      {
+        "height": 199.4,
+        "image": "parties/160706_july/160706_character_dialogue_login/party_icon.png",
+        "name": "party_icon",
+        "originX": 666,
+        "originY": 175,
+        "width": 206
+      },
+      {
+        "height": 228.95,
+        "image": "parties/160706_july/160706_character_dialogue_login/character_speech_bubble.png",
+        "name": "character_speech_bubble",
+        "originX": 283.75,
+        "originY": 524.45,
+        "width": 703.4
+      },
+      {
+        "height": 692.95,
+        "image": "parties/160706_july/160706_character_dialogue_login/character_holder.png",
+        "name": "character_holder",
+        "originX": -93.35,
+        "originY": 74,
+        "width": 729.05
+      },
+      {
+        "height": 768,
+        "image": "parties/160706_july/160706_character_dialogue_login/character_intro_bg.png",
+        "name": "character_intro_bg",
+        "originX": -170,
+        "originY": 0,
+        "width": 1365
+      }
+    ],
+    "labels": [
+      {
+        "align": "left",
+        "color": "#3e4e56",
+        "font": "cpBurbankSmall",
+        "height": 112,
+        "hint_scale_text": 1.3,
+        "name": "character_text",
+        "originX": 294,
+        "originY": 578.25,
+        "size": 20,
+        "token": "july2016.dialogue.login0706",
+        "width": 676.15
+      },
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 34,
+        "hint_scale_text": 1.3,
+        "name": "character_gothere_btn_text",
+        "originX": 779.4,
+        "originY": 701.5,
+        "size": 20,
+        "token": "c72cfd0b-7fc9-42e9-a039-f84c82b0243c",
+        "width": 170.95
+      }
+    ]
+  },
+  "name": "160706_character_dialogue_login"
+}

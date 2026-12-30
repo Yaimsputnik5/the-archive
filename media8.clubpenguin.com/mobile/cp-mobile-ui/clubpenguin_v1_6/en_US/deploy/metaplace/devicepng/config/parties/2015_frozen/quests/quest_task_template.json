@@ -1,0 +1,3595 @@
+{
+  "namespace": "quest_task_template",
+  "project-id": "cpUI",
+  "source-path": "/quests/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "components": [
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_claimreward_task1",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 583,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_lg_btn1_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_lg_btn1_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_lg_btn1_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_lg_btn1_up.png",
+            "name": "item_nonmember_lg_btn1",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 523
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_claimreward_bg1.png",
+            "name": "quest_claimreward_bg1",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_claimreward_task1_collect_up_text",
+            "originX": 199,
+            "originY": 500,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 221
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 100,
+            "name": "quest_claimreward_task1_text",
+            "originX": 153,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_text",
+            "width": 303
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task2",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn2_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn2_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn2_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn2_up.png",
+            "name": "item_member_btn2",
+            "luaCommand": "",
+            "originX": 312,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn2_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn2_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn2_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn2_up.png",
+            "name": "item_nonmember_btn2",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn2_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn2_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn2_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn2_up.png",
+            "name": "scavenger_go_there_btn2",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg2.png",
+            "name": "quest_scavenger_bg2",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 90,
+            "name": "quest_scavenger_task2_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task2.quest_scavenger_task2_description_text",
+            "width": 333
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task3",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn3_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn3_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn3_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn3_up.png",
+            "name": "item_member_btn3",
+            "luaCommand": "",
+            "originX": 312,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn3_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn3_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn3_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn3_up.png",
+            "name": "item_nonmember_btn3",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn3_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn3_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn3_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn3_up.png",
+            "name": "scavenger_go_there_btn3",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg3.png",
+            "name": "quest_scavenger_bg3",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 83,
+            "name": "quest_scavenger_task3_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_description_text",
+            "width": 333
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task4",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn4_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn4_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn4_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn4_up.png",
+            "name": "item_member_btn4",
+            "luaCommand": "",
+            "originX": 307,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn4_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn4_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn4_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn4_up.png",
+            "name": "item_nonmember_btn4",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn4_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn4_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn4_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn4_up.png",
+            "name": "scavenger_go_there_btn4",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg4.png",
+            "name": "quest_scavenger_bg4",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 80,
+            "name": "quest_scavenger_task4_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task4.quest_scavenger_task4_description_text",
+            "width": 334
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task5",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn5_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn5_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn5_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn5_up.png",
+            "name": "item_member_btn5",
+            "luaCommand": "",
+            "originX": 312,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn5_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn5_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn5_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn5_up.png",
+            "name": "item_nonmember_btn5",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn5_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn5_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn5_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn5_up.png",
+            "name": "scavenger_go_there_btn5",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg5.png",
+            "name": "quest_scavenger_bg5",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 88,
+            "name": "quest_scavenger_task5_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task5.quest_scavenger_task5_description_text",
+            "width": 333
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task6",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn6_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn6_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn6_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn6_up.png",
+            "name": "item_member_btn6",
+            "luaCommand": "",
+            "originX": 305,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn6_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn6_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn6_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn6_up.png",
+            "name": "item_nonmember_btn6",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn6_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn6_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn6_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn6_up.png",
+            "name": "scavenger_go_there_btn6",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg6.png",
+            "name": "quest_scavenger_bg6",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 92,
+            "name": "quest_scavenger_task6_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task6.quest_scavenger_task6_description_text",
+            "width": 334
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task6.quest_scavenger_task6_description_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task7",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn7_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn7_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn7_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn7_up.png",
+            "name": "item_member_btn7",
+            "luaCommand": "",
+            "originX": 311,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn7_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn7_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn7_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn7_up.png",
+            "name": "item_nonmember_btn7",
+            "luaCommand": "",
+            "originX": 52,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn7_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn7_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn7_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn7_up.png",
+            "name": "scavenger_go_there_btn7",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg7.png",
+            "name": "quest_scavenger_bg7",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 86,
+            "name": "quest_scavenger_task7_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task7.quest_scavenger_task7_description_text",
+            "width": 335
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_membercollect_up_text",
+            "originX": 387,
+            "originY": 507,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_nonmembercollect_up_text",
+            "originX": 114,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task8",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn8_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn8_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn8_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn8_up.png",
+            "name": "item_member_btn8",
+            "luaCommand": "",
+            "originX": 311,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn8_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn8_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn8_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn8_up.png",
+            "name": "item_nonmember_btn8",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn8_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn8_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn8_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn8_up.png",
+            "name": "scavenger_go_there_btn8",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg8.png",
+            "name": "quest_scavenger_bg8",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003559",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 28,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 86,
+            "name": "quest_scavenger_task8_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task8.quest_scavenger_task8_description_text",
+            "width": 335
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_claimreward_task9",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 583,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_lg_btn9_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_lg_btn9_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_lg_btn9_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_lg_btn9_up.png",
+            "name": "item_nonmember_lg_btn9",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 523
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_claimreward_bg9.png",
+            "name": "quest_claimreward_bg9",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_claimreward_task9_collect_up_text",
+            "originX": 199,
+            "originY": 500,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 221
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 100,
+            "name": "quest_claimreward_task9_text",
+            "originX": 153,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task9.quest_claimreward_task9_text",
+            "width": 303
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_composite_task10",
+      "originX": 121,
+      "originY": 76,
+      "width": 848,
+      "dynamic": {
+        "images": [
+          {
+            "height": 600,
+            "image": "quests/quest_task_template/quest_composite_task10_disabled.png",
+            "name": "quest_composite_task10_disabled",
+            "originX": 37,
+            "originY": 6,
+            "width": 300
+          },
+          {
+            "height": 600,
+            "image": "quests/quest_task_template/quest_composite_task10_active.png",
+            "name": "quest_composite_task10_active",
+            "originX": 37,
+            "originY": 6,
+            "width": 300
+          }
+        ]
+      },
+      "layout": {
+        "buttons": [
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_bottom_btn10_disabled.png",
+            "imageDown": "quests/quest_task_template/item_bottom_btn10_down.png",
+            "imageSelected": "quests/quest_task_template/item_bottom_btn10_selected.png",
+            "imageUp": "quests/quest_task_template/item_bottom_btn10_up.png",
+            "name": "item_bottom_btn10",
+            "luaCommand": "",
+            "originX": 353,
+            "originY": 402,
+            "width": 440
+          },
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_middle_btn10_disabled.png",
+            "imageDown": "quests/quest_task_template/item_middle_btn10_down.png",
+            "imageSelected": "quests/quest_task_template/item_middle_btn10_selected.png",
+            "imageUp": "quests/quest_task_template/item_middle_btn10_up.png",
+            "name": "item_middle_btn10",
+            "luaCommand": "",
+            "originX": 353,
+            "originY": 221,
+            "width": 440
+          },
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_top_btn10_disabled.png",
+            "imageDown": "quests/quest_task_template/item_top_btn10_down.png",
+            "imageSelected": "quests/quest_task_template/item_top_btn10_selected.png",
+            "imageUp": "quests/quest_task_template/item_top_btn10_up.png",
+            "name": "item_top_btn10",
+            "luaCommand": "",
+            "originX": 353,
+            "originY": 42,
+            "width": 441
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_composite_bg10.png",
+            "name": "quest_composite_bg10",
+            "originX": 1,
+            "originY": 1,
+            "width": 848
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 336,
+            "name": "quest_composite_task10_description_text",
+            "originX": 85,
+            "originY": 193,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_description_text",
+            "width": 245
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_bottom_disabled_text",
+            "originX": 527,
+            "originY": 472,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_bottom_up_text",
+            "originX": 527,
+            "originY": 472,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_middle_disabled_text",
+            "originX": 527,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_middle_up_text",
+            "originX": 527,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_top_disabled_text",
+            "originX": 527,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_top_up_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_top_up_text",
+            "originX": 527,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_top_up_text",
+            "width": 169
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_timelocked_task11",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 205,
+            "imageDisabled": "quests/quest_task_template/item_member_wide_btn11_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_wide_btn11_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_wide_btn11_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_wide_btn11_up.png",
+            "name": "item_member_wide_btn11",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 380,
+            "width": 543
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/timelocked_go_there_btn11_disabled.png",
+            "imageDown": "quests/quest_task_template/timelocked_go_there_btn11_down.png",
+            "imageSelected": "quests/quest_task_template/timelocked_go_there_btn11_selected.png",
+            "imageUp": "quests/quest_task_template/timelocked_go_there_btn11_up.png",
+            "name": "timelocked_go_there_btn11",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_timelocked_bg11.png",
+            "name": "quest_timelocked_bg11",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 88,
+            "name": "quest_timelocked_task11_description_active_text",
+            "originX": 140,
+            "originY": 200,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_timelocked_task11.quest_timelocked_task11_description_active_text",
+            "width": 338
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 89,
+            "name": "quest_timelocked_task11_description_disabled_text",
+            "originX": 143,
+            "originY": 200,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_timelocked_task11.quest_timelock_task11_description_text",
+            "width": 329
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_timelocked_task11_gothere_text",
+            "originX": 198,
+            "originY": 298,
+            "size": 18,
+            "token": "Aquest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_timelocked_task11_collect_up_text",
+            "originX": 142,
+            "originY": 501,
+            "size": 18,
+            "token": "Bquest_task_template.2015_frozen_tasks_quest_timelocked_task11.quest_timelocked_task11_collect_up_text",
+            "width": 338
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_catalog_task12",
+      "originX": 22,
+      "originY": 77,
+      "width": 983,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itema_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itema_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itema_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itema_btn12_up.png",
+            "name": "quest_catalog_itema_btn12",
+            "luaCommand": "",
+            "originX": 91,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemb_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemb_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemb_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemb_btn12_up.png",
+            "name": "quest_catalog_itemb_btn12",
+            "luaCommand": "",
+            "originX": 363,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemc_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemc_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemc_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemc_btn12_up.png",
+            "name": "quest_catalog_itemc_btn12",
+            "luaCommand": "",
+            "originX": 635,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemd_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemd_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemd_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemd_btn12_up.png",
+            "name": "quest_catalog_itemd_btn12",
+            "luaCommand": "",
+            "originX": 91,
+            "originY": 355,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_iteme_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_iteme_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_iteme_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_iteme_btn12_up.png",
+            "name": "quest_catalog_iteme_btn12",
+            "luaCommand": "",
+            "originX": 363,
+            "originY": 355,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemf_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemf_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemf_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemf_btn12_up.png",
+            "name": "quest_catalog_itemf_btn12",
+            "luaCommand": "",
+            "originX": 635,
+            "originY": 355,
+            "width": 250
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_catalog_bg12.png",
+            "name": "quest_catalog_bg12",
+            "originX": 0,
+            "originY": 0,
+            "width": 984
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#1a4757",
+            "font": "cpBurbankSmallBold",
+            "height": 69,
+            "name": "quest_catalog_task12_description_text",
+            "originX": 116,
+            "originY": 26,
+            "size": 28,
+            "token": "quest_catalog_task12_description_text",
+            "width": 747
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itema_top_text",
+            "originX": 186,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemb_top_text",
+            "originX": 459,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemc_top_text",
+            "originX": 729,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemd_top_text",
+            "originX": 183,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_iteme_top_text",
+            "originX": 455,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemf_top_text",
+            "originX": 729,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_claimreward_task1",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 583,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_lg_btn1_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_lg_btn1_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_lg_btn1_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_lg_btn1_up.png",
+            "name": "item_nonmember_lg_btn1",
+            "originX": 37,
+            "originY": 6,
+            "width": 523
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_claimreward_bg1.png",
+            "name": "quest_claimreward_bg1",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_claimreward_task1_collect_up_text",
+            "originX": 199,
+            "originY": 500,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 221
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 100,
+            "name": "quest_claimreward_task1_text",
+            "originX": 153,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_text",
+            "width": 303
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task2",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn2_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn2_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn2_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn2_up.png",
+            "name": "item_member_btn2",
+            "luaCommand": "",
+            "originX": 312,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn2_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn2_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn2_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn2_up.png",
+            "name": "item_nonmember_btn2",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn2_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn2_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn2_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn2_up.png",
+            "name": "scavenger_go_there_btn2",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg2.png",
+            "name": "quest_scavenger_bg2",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 90,
+            "name": "quest_scavenger_task2_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task2.quest_scavenger_task2_description_text",
+            "width": 333
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task2_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task3",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn3_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn3_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn3_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn3_up.png",
+            "name": "item_member_btn3",
+            "luaCommand": "",
+            "originX": 312,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn3_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn3_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn3_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn3_up.png",
+            "name": "item_nonmember_btn3",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn3_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn3_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn3_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn3_up.png",
+            "name": "scavenger_go_there_btn3",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg3.png",
+            "name": "quest_scavenger_bg3",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 83,
+            "name": "quest_scavenger_task3_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_description_text",
+            "width": 333
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task3_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task4",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn4_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn4_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn4_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn4_up.png",
+            "name": "item_member_btn4",
+            "luaCommand": "",
+            "originX": 307,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn4_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn4_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn4_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn4_up.png",
+            "name": "item_nonmember_btn4",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn4_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn4_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn4_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn4_up.png",
+            "name": "scavenger_go_there_btn4",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg4.png",
+            "name": "quest_scavenger_bg4",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 80,
+            "name": "quest_scavenger_task4_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task4.quest_scavenger_task4_description_text",
+            "width": 334
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task4_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task5",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn5_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn5_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn5_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn5_up.png",
+            "name": "item_member_btn5",
+            "luaCommand": "",
+            "originX": 312,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn5_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn5_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn5_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn5_up.png",
+            "name": "item_nonmember_btn5",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn5_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn5_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn5_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn5_up.png",
+            "name": "scavenger_go_there_btn5",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg5.png",
+            "name": "quest_scavenger_bg5",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 88,
+            "name": "quest_scavenger_task5_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task5.quest_scavenger_task5_description_text",
+            "width": 333
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task5_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task6",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn6_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn6_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn6_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn6_up.png",
+            "name": "item_member_btn6",
+            "luaCommand": "",
+            "originX": 305,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn6_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn6_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn6_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn6_up.png",
+            "name": "item_nonmember_btn6",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn6_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn6_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn6_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn6_up.png",
+            "name": "scavenger_go_there_btn6",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg6.png",
+            "name": "quest_scavenger_bg6",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 92,
+            "name": "quest_scavenger_task6_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task6.quest_scavenger_task6_description_text",
+            "width": 334
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task6.quest_scavenger_task6_description_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task6_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task7",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn7_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn7_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn7_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn7_up.png",
+            "name": "item_member_btn7",
+            "luaCommand": "",
+            "originX": 311,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn7_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn7_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn7_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn7_up.png",
+            "name": "item_nonmember_btn7",
+            "luaCommand": "",
+            "originX": 52,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn7_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn7_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn7_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn7_up.png",
+            "name": "scavenger_go_there_btn7",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg7.png",
+            "name": "quest_scavenger_bg7",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 26,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 86,
+            "name": "quest_scavenger_task7_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task7.quest_scavenger_task7_description_text",
+            "width": 335
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_membercollect_up_text",
+            "originX": 387,
+            "originY": 507,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task7_nonmembercollect_up_text",
+            "originX": 114,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_scavenger_task8",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_member_btn8_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn8_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn8_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn8_up.png",
+            "name": "item_member_btn8",
+            "luaCommand": "",
+            "originX": 311,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn8_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn8_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn8_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn8_up.png",
+            "name": "item_nonmember_btn8",
+            "luaCommand": "",
+            "originX": 53,
+            "originY": 369,
+            "width": 250
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn8_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn8_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn8_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn8_up.png",
+            "name": "scavenger_go_there_btn8",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_scavenger_bg8.png",
+            "name": "quest_scavenger_bg8",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003559",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_progress_text",
+            "originX": 310,
+            "originY": 17,
+            "size": 28,
+            "width": 64
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 86,
+            "name": "quest_scavenger_task8_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task8.quest_scavenger_task8_description_text",
+            "width": 335
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_membercollect_up_text",
+            "originX": 398,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_scavenger_task8_nonmembercollect_up_text",
+            "originX": 119,
+            "originY": 506,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 166
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_claimreward_task9",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 583,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_lg_btn9_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_lg_btn9_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_lg_btn9_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_lg_btn9_up.png",
+            "name": "item_nonmember_lg_btn9",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 523
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_claimreward_bg9.png",
+            "name": "quest_claimreward_bg9",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_claimreward_task9_collect_up_text",
+            "originX": 199,
+            "originY": 500,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 221
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 100,
+            "name": "quest_claimreward_task9_text",
+            "originX": 153,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task9.quest_claimreward_task9_text",
+            "width": 303
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_composite_task10",
+      "originX": 121,
+      "originY": 76,
+      "width": 848,
+      "dynamic": {
+        "images": [
+          {
+            "height": 600,
+            "image": "quests/quest_task_template/quest_composite_task10_disabled.png",
+            "name": "quest_composite_task10_disabled",
+            "originX": 37,
+            "originY": 6,
+            "width": 300
+          },
+          {
+            "height": 600,
+            "image": "quests/quest_task_template/quest_composite_task10_active.png",
+            "name": "quest_composite_task10_active",
+            "originX": 37,
+            "originY": 6,
+            "width": 300
+          }
+        ]
+      },
+      "layout": {
+        "buttons": [
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_bottom_btn10_disabled.png",
+            "imageDown": "quests/quest_task_template/item_bottom_btn10_down.png",
+            "imageSelected": "quests/quest_task_template/item_bottom_btn10_selected.png",
+            "imageUp": "quests/quest_task_template/item_bottom_btn10_up.png",
+            "name": "item_bottom_btn10",
+            "luaCommand": "",
+            "originX": 353,
+            "originY": 402,
+            "width": 440
+          },
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_middle_btn10_disabled.png",
+            "imageDown": "quests/quest_task_template/item_middle_btn10_down.png",
+            "imageSelected": "quests/quest_task_template/item_middle_btn10_selected.png",
+            "imageUp": "quests/quest_task_template/item_middle_btn10_up.png",
+            "name": "item_middle_btn10",
+            "luaCommand": "",
+            "originX": 353,
+            "originY": 221,
+            "width": 440
+          },
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_top_btn10_disabled.png",
+            "imageDown": "quests/quest_task_template/item_top_btn10_down.png",
+            "imageSelected": "quests/quest_task_template/item_top_btn10_selected.png",
+            "imageUp": "quests/quest_task_template/item_top_btn10_up.png",
+            "name": "item_top_btn10",
+            "luaCommand": "",
+            "originX": 353,
+            "originY": 42,
+            "width": 441
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_composite_bg10.png",
+            "name": "quest_composite_bg10",
+            "originX": 1,
+            "originY": 1,
+            "width": 848
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 336,
+            "name": "quest_composite_task10_description_text",
+            "originX": 85,
+            "originY": 193,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_description_text",
+            "width": 245
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_bottom_disabled_text",
+            "originX": 527,
+            "originY": 472,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_bottom_up_text",
+            "originX": 527,
+            "originY": 472,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_middle_disabled_text",
+            "originX": 527,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_middle_up_text",
+            "originX": 527,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_top_disabled_text",
+            "originX": 527,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_top_up_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_composite_task10_top_up_text",
+            "originX": 527,
+            "originY": 120,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_top_up_text",
+            "width": 169
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_timelocked_task11",
+      "originX": 233,
+      "originY": 76,
+      "width": 612,
+      "layout": {
+        "buttons": [
+          {
+            "height": 205,
+            "imageDisabled": "quests/quest_task_template/item_member_wide_btn11_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_wide_btn11_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_wide_btn11_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_wide_btn11_up.png",
+            "name": "item_member_wide_btn11",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 380,
+            "width": 543
+          },
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/timelocked_go_there_btn11_disabled.png",
+            "imageDown": "quests/quest_task_template/timelocked_go_there_btn11_down.png",
+            "imageSelected": "quests/quest_task_template/timelocked_go_there_btn11_selected.png",
+            "imageUp": "quests/quest_task_template/timelocked_go_there_btn11_up.png",
+            "name": "timelocked_go_there_btn11",
+            "luaCommand": "",
+            "originX": 37,
+            "originY": 6,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_timelocked_bg11.png",
+            "name": "quest_timelocked_bg11",
+            "originX": 1,
+            "originY": 1,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 88,
+            "name": "quest_timelocked_task11_description_active_text",
+            "originX": 140,
+            "originY": 200,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_timelocked_task11.quest_timelocked_task11_description_active_text",
+            "width": 338
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 89,
+            "name": "quest_timelocked_task11_description_disabled_text",
+            "originX": 143,
+            "originY": 200,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_timelocked_task11.quest_timelock_task11_description_text",
+            "width": 329
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_timelocked_task11_gothere_text",
+            "originX": 198,
+            "originY": 298,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_scavenger_task3.quest_scavenger_task3_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "quest_timelocked_task11_collect_up_text",
+            "originX": 142,
+            "originY": 501,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_timelocked_task11.quest_timelocked_task11_collect_up_text",
+            "width": 338
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "name": "quest_catalog_task12",
+      "originX": 22,
+      "originY": 77,
+      "width": 983,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itema_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itema_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itema_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itema_btn12_up.png",
+            "name": "quest_catalog_itema_btn12",
+            "luaCommand": "",
+            "originX": 91,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemb_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemb_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemb_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemb_btn12_up.png",
+            "name": "quest_catalog_itemb_btn12",
+            "luaCommand": "",
+            "originX": 363,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemc_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemc_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemc_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemc_btn12_up.png",
+            "name": "quest_catalog_itemc_btn12",
+            "luaCommand": "",
+            "originX": 635,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemd_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemd_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemd_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemd_btn12_up.png",
+            "name": "quest_catalog_itemd_btn12",
+            "luaCommand": "",
+            "originX": 91,
+            "originY": 355,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_iteme_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_iteme_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_iteme_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_iteme_btn12_up.png",
+            "name": "quest_catalog_iteme_btn12",
+            "luaCommand": "",
+            "originX": 363,
+            "originY": 355,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemf_btn12_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemf_btn12_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemf_btn12_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemf_btn12_up.png",
+            "name": "quest_catalog_itemf_btn12",
+            "luaCommand": "",
+            "originX": 635,
+            "originY": 355,
+            "width": 250
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_catalog_bg12.png",
+            "name": "quest_catalog_bg12",
+            "originX": 0,
+            "originY": 0,
+            "width": 984
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#1a4757",
+            "font": "cpBurbankSmallBold",
+            "height": 69,
+            "name": "quest_catalog_task12_description_text",
+            "originX": 116,
+            "originY": 26,
+            "size": 28,
+            "token": "quest_catalog_task12_description_text",
+            "width": 747
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itema_top_text",
+            "originX": 186,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemb_top_text",
+            "originX": 459,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemc_top_text",
+            "originX": 729,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemd_top_text",
+            "originX": 183,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_iteme_top_text",
+            "originX": 455,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#885b1a",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "name": "noloc_quest_catalog_task12_itemf_top_text",
+            "originX": 729,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_claimreward_task1.quest_claimreward_task1_collect_up_text",
+            "width": 108
+          }
+        ]
+      }
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 583,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_lg_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_lg_btn_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_lg_btn_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_lg_btn_up.png",
+            "luaCommand": "item_nonmember_lg",
+            "name": "item_nonmember_lg_btn",
+            "originX": 37,
+            "originY": 6,
+            "width": 523
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_claimreward_bg.png",
+            "name": "quest_claimreward_bg",
+            "originX": 0,
+            "originY": 0,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 100,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_claimreward_task_text",
+            "originX": 153,
+            "originY": 120,
+            "size": 20,
+            "token": "quest_task_template.tasks_quest_claimreward_task.quest_claimreward_task_text",
+            "width": 303
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_claimreward_task_collect_up_text",
+            "originX": 199,
+            "originY": 500,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_claimreward_task.quest_claimreward_task_collect_up_text",
+            "width": 221
+          }
+        ]
+      },
+      "name": "quest_claimreward_task",
+      "originX": 0,
+      "originY": 0,
+      "width": 612
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 372,
+            "imageDisabled": "quests/quest_task_template/timelocked_go_there_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/timelocked_go_there_btn_down.png",
+            "imageSelected": "quests/quest_task_template/timelocked_go_there_btn_selected.png",
+            "imageUp": "quests/quest_task_template/timelocked_go_there_btn_up.png",
+            "luaCommand": "timelocked_go_there",
+            "name": "timelocked_go_there_btn",
+            "originX": 36,
+            "originY": 5,
+            "width": 543
+          },
+          {
+            "height": 205,
+            "imageDisabled": "quests/quest_task_template/item_member_wide_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_wide_btn_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_wide_btn_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_wide_btn_up.png",
+            "luaCommand": "item_member_wide",
+            "name": "item_member_wide_btn",
+            "originX": 36,
+            "originY": 379,
+            "width": 543
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_timelocked_bg.png",
+            "name": "quest_timelocked_bg",
+            "originX": 0,
+            "originY": 0,
+            "width": 612
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 89,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_timelocked_task_description_disabled_text",
+            "originX": 143,
+            "originY": 200,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_timelocked_task.quest_timelocked_task_description_disabled_text",
+            "width": 329
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 89,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_timelocked_task_description_active_text",
+            "originX": 143,
+            "originY": 200,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_timelocked_task.quest_timelocked_task_description_active_text",
+            "width": 329
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_timelocked_task_collect_up_text",
+            "originX": 142,
+            "originY": 501,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_timelocked_task.quest_timelocked_task_collect_up_text",
+            "width": 338
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_timelocked_task_gothere_text",
+            "originX": 198,
+            "originY": 298,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_timelocked_task.quest_timelocked_task_gothere_text",
+            "width": 221
+          }
+        ]
+      },
+      "name": "quest_timelocked_task",
+      "originX": 1,
+      "originY": 1,
+      "width": 612
+    },
+    {
+      "dynamic": {
+        "images": [
+          {
+            "height": 600,
+            "image": "quests/quest_task_template/quest_composite_task_disabled.png",
+            "name": "quest_composite_task_disabled",
+            "originX": 31,
+            "originY": 5,
+            "width": 300
+          },
+          {
+            "height": 600,
+            "image": "quests/quest_task_template/quest_composite_task_active.png",
+            "name": "quest_composite_task_active",
+            "originX": 31,
+            "originY": 5,
+            "width": 300
+          }
+        ]
+      },
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_top_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/item_top_btn_down.png",
+            "imageSelected": "quests/quest_task_template/item_top_btn_selected.png",
+            "imageUp": "quests/quest_task_template/item_top_btn_up.png",
+            "luaCommand": "item_top",
+            "name": "item_top_btn",
+            "originX": 351,
+            "originY": 41,
+            "width": 440
+          },
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_middle_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/item_middle_btn_down.png",
+            "imageSelected": "quests/quest_task_template/item_middle_btn_selected.png",
+            "imageUp": "quests/quest_task_template/item_middle_btn_up.png",
+            "luaCommand": "item_middle",
+            "name": "item_middle_btn",
+            "originX": 351,
+            "originY": 220,
+            "width": 440
+          },
+          {
+            "height": 172,
+            "imageDisabled": "quests/quest_task_template/item_bottom_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/item_bottom_btn_down.png",
+            "imageSelected": "quests/quest_task_template/item_bottom_btn_selected.png",
+            "imageUp": "quests/quest_task_template/item_bottom_btn_up.png",
+            "luaCommand": "item_bottom",
+            "name": "item_bottom_btn",
+            "originX": 351,
+            "originY": 401,
+            "width": 440
+          }
+        ],
+        "images": [
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_composite_bg.png",
+            "name": "quest_composite_bg",
+            "originX": 0,
+            "originY": 0,
+            "width": 848
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 336,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_composite_task_description_text",
+            "originX": 79,
+            "originY": 192,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_composite_task.quest_composite_task_description_text",
+            "width": 244.95
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_composite_task_bottom_disabled_text",
+            "originX": 521,
+            "originY": 471,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_composite_task_bottom_up_text",
+            "originX": 521,
+            "originY": 471,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_composite_task_middle_disabled_text",
+            "originX": 535,
+            "originY": 291,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_composite_task_middle_up_text",
+            "originX": 535,
+            "originY": 291,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_bottom_disabled_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#ffffff7f",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_composite_task_top_disabled_text",
+            "originX": 535,
+            "originY": 119,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_top_up_text",
+            "width": 169
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_composite_task_top_up_text",
+            "originX": 535,
+            "originY": 119,
+            "size": 18,
+            "token": "quest_task_template.2015_frozen_tasks_quest_composite_task10.quest_composite_task10_top_up_text",
+            "width": 169
+          }
+        ]
+      },
+      "name": "quest_composite_task",
+      "originX": 1,
+      "originY": 1,
+      "width": 848
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 219,
+            "imageDisabled": "quests/quest_task_template/item_nonmember_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/item_nonmember_btn_down.png",
+            "imageSelected": "quests/quest_task_template/item_nonmember_btn_selected.png",
+            "imageUp": "quests/quest_task_template/item_nonmember_btn_up.png",
+            "luaCommand": "item_nonmember",
+            "name": "item_nonmember_btn",
+            "originX": 52,
+            "originY": 379,
+            "width": 251
+          },
+          {
+            "height": 373,
+            "imageDisabled": "quests/quest_task_template/scavenger_go_there_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/scavenger_go_there_btn_down.png",
+            "imageSelected": "quests/quest_task_template/scavenger_go_there_btn_selected.png",
+            "imageUp": "quests/quest_task_template/scavenger_go_there_btn_up.png",
+            "luaCommand": "scavenger_go_there",
+            "name": "scavenger_go_there_btn",
+            "originX": 36,
+            "originY": 5,
+            "tAlignDisabled": "center",
+            "tColorDisabled": "#ffffff7f",
+            "tFontDisabled": "cpBurbankSmallBold",
+            "tSizeDisabled": 18,
+            "tokenDisabled": "quest_task_template.buttons_scavenger_go_there_btn.scavenger_go_there_btn_disabled_text",
+            "width": 544
+          },
+          {
+            "height": 219,
+            "imageDisabled": "quests/quest_task_template/item_member_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/item_member_btn_down.png",
+            "imageSelected": "quests/quest_task_template/item_member_btn_selected.png",
+            "imageUp": "quests/quest_task_template/item_member_btn_up.png",
+            "luaCommand": "item_member",
+            "name": "item_member_btn",
+            "originX": 315,
+            "originY": 379,
+            "width": 251
+          }
+        ],
+        "images": [
+          {
+            "height": 615,
+            "image": "quests/quest_task_template/quest_scavenger_bg.png",
+            "name": "quest_scavenger_bg",
+            "originX": 0,
+            "originY": 0,
+            "width": 613
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#003e5c",
+            "font": "cpBurbankSmallBold",
+            "height": 60,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_scavenger_task_progress_text",
+            "originX": 307,
+            "originY": 5,
+            "size": 30,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_progress_text",
+            "width": 70
+          },
+          {
+            "align": "center",
+            "color": "#000000",
+            "font": "cpBurbankSmall",
+            "height": 90,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.1,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_scavenger_task_description_text",
+            "originX": 138,
+            "originY": 197,
+            "size": 20,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_description_text",
+            "width": 335
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_scavenger_task_gothere_text",
+            "originX": 199,
+            "originY": 292,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 221
+          },
+          {
+            "align": "left",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_scavenger_task_membercollect_up_text",
+            "originX": 393.1,
+            "originY": 515.1,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_membercollect_up_text",
+            "width": 107
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "quest_scavenger_task_nonmembercollect_up_text",
+            "originX": 115,
+            "originY": 515,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_nonmembercollect_up_text",
+            "width": 166
+          }
+        ]
+      },
+      "name": "quest_scavenger_task",
+      "originX": 0,
+      "originY": 0,
+      "width": 612
+    },
+    {
+      "height": 614,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itema_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itema_btn_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itema_btn_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itema_btn_up.png",
+            "luaCommand": "quest_catalog_itema",
+            "name": "quest_catalog_itema_btn",
+            "originX": 91,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemb_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemb_btn_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemb_btn_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemb_btn_up.png",
+            "luaCommand": "quest_catalog_itemb",
+            "name": "quest_catalog_itemb_btn",
+            "originX": 363,
+            "originY": 110,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemc_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemc_btn_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemc_btn_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemc_btn_up.png",
+            "luaCommand": "quest_catalog_itemc",
+            "name": "quest_catalog_itemc_btn",
+            "originX": 635,
+            "originY": 110,
+            "width": 251
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemd_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemd_btn_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemd_btn_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemd_btn_up.png",
+            "luaCommand": "quest_catalog_itemd",
+            "name": "quest_catalog_itemd_btn",
+            "originX": 91,
+            "originY": 355,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_iteme_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_iteme_btn_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_iteme_btn_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_iteme_btn_up.png",
+            "luaCommand": "quest_catalog_iteme",
+            "name": "quest_catalog_iteme_btn",
+            "originX": 363,
+            "originY": 355,
+            "width": 250
+          },
+          {
+            "height": 218,
+            "imageDisabled": "quests/quest_task_template/quest_catalog_itemf_btn_disabled.png",
+            "imageDown": "quests/quest_task_template/quest_catalog_itemf_btn_down.png",
+            "imageSelected": "quests/quest_task_template/quest_catalog_itemf_btn_selected.png",
+            "imageUp": "quests/quest_task_template/quest_catalog_itemf_btn_up.png",
+            "luaCommand": "quest_catalog_itemf",
+            "name": "quest_catalog_itemf_btn",
+            "originX": 635,
+            "originY": 355,
+            "width": 251
+          }
+        ],
+        "images": [
+          {
+            "height": 50,
+            "image": "quests/quest_task_template/lib_party_currencey_icon.png",
+            "name": "lib_party_currencey_icon",
+            "originX": 283,
+            "originY": 274,
+            "width": 53
+          },
+          {
+            "height": 614,
+            "image": "quests/quest_task_template/quest_catalog_bg.png",
+            "name": "quest_catalog_bg",
+            "originX": 0,
+            "originY": 0,
+            "width": 980
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#1A4757",
+            "font": "cpBurbankSmallBold",
+            "height": 69,
+            "name": "quest_catalog_task_description",
+            "originX": 116,
+            "originY": 26,
+            "size": 26,
+            "token": "quest_task_template.tasks_quest_catalog_task.quest_catalog_task_description_text",
+            "width": 747
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "noloc_quest_catalog_task_itema_top_text",
+            "originX": 186,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_catalog_task.noloc_quest_catalog_task_itema_top_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "noloc_quest_catalog_task_itemb_top_text",
+            "originX": 459,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_catalog_task.noloc_quest_catalog_task_itemb_top_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "noloc_quest_catalog_task_itemc_top_text",
+            "originX": 729,
+            "originY": 279,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_catalog_task.noloc_quest_catalog_task_itemc_top_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "noloc_quest_catalog_task_itemd_top_text",
+            "originX": 186,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_catalog_task.noloc_quest_catalog_task_itemd_top_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "noloc_quest_catalog_task_iteme_top_text",
+            "originX": 459,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_catalog_task.noloc_quest_catalog_task_iteme_top_text",
+            "width": 108
+          },
+          {
+            "align": "center",
+            "color": "#553709",
+            "font": "cpBurbankSmallBold",
+            "height": 40,
+            "hint_floatLeft": 0,
+            "hint_floatRight": 0,
+            "hint_scale": 0,
+            "hint_scaleComponent": 0,
+            "hint_scale_text": 1.3,
+            "hint_xOffset": 0,
+            "hint_yOffset": 0,
+            "name": "noloc_quest_catalog_task_itemf_top_text",
+            "originX": 729,
+            "originY": 524,
+            "size": 18,
+            "token": "quest_task_template.tasks_quest_catalog_task.noloc_quest_catalog_task_itemf_top_text",
+            "width": 108
+          }
+        ]
+      },
+      "name": "quest_catalog_task",
+      "originX": 0,
+      "originY": 0,
+      "width": 980
+    }
+  ]
+}

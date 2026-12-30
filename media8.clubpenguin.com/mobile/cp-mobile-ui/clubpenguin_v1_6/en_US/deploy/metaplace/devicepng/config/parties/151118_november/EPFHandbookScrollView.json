@@ -1,0 +1,45 @@
+{
+    "layout": {
+        "buttons": [
+            {
+                "height": 40,
+                "hint_floatRight": 1,
+                "hint_scaleComponent": 2,
+                "hint_xOffset": -10,
+                "hint_yOffset": 10,
+                "imageDisabled": "global/close_btn_disabled.png",
+                "imageDown": "global/close_btn_down.png",
+                "imageUp": "global/close_btn_up.png",
+                "name": "close_btn",
+                "originX": 970,
+                "originY": 10,
+                "width": 40
+            }
+        ],
+        "images": [
+            {
+                "height": 768,
+                "image": "parties/151118_november/EPFHandbookScrollView/epfhandbookbackground.png",
+                "name": "EPFHandbookBackground",
+                "originX": -170,
+                "originY": 0,
+                "width": 1365
+            }
+        ],
+        "scrollViews": [
+            {
+                "height": 700.05,
+                "name": "scrollView",
+                "originX": 0,
+                "originY": 54,
+                "width": 1024
+            }
+        ]
+    },
+    "name": "EPFHandbookScrollView",
+    "namespace": "EPFHandbookScrollView",
+    "project-id": "cpUI",
+    "source-path": "/parties/151118_november/",
+    "sourceHeight": 768,
+    "sourceWidth": 1024
+}

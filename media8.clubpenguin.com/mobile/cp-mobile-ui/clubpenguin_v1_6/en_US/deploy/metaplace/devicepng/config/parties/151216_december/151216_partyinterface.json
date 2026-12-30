@@ -1,0 +1,153 @@
+{
+  "namespace": "151216_partyinterface",
+  "project-id": "cpUI",
+  "source-path": "/parties/151216_december/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "layout": {
+    "buttons": [
+      {
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 2,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "global/close_btn_disabled.png",
+        "imageDown": "global/close_btn_down.png",
+        "imageUp": "global/close_btn_up.png",
+        "name": "close_btn",
+        "originX": 971,
+        "originY": 19,
+        "width": 40
+      },
+      {
+        "autoClose": true,
+        "height": 64.8,
+        "imageDown": "parties/151216_december/151216_partyinterface/adoptsnowmanpufflebtn_down.png",
+        "imageUp": "parties/151216_december/151216_partyinterface/adoptsnowmanpufflebtn_up.png",
+        "luaCommand": "player_adoptPuffle",
+        "luaCommandArgs": "1021, puffles/adoption/naming/snowman_puffle_adopt, 1, puffles/crystalpuffle_oops",
+        "name": "adoptSnowmanPuffleBtn",
+        "originX": 313.35,
+        "originY": 687.15,
+        "width": 242
+      },
+      {
+        "autoClose": true,
+        "height": 64.8,
+        "imageDown": "parties/151216_december/151216_partyinterface/adoptcrystalpufflebtn_down.png",
+        "imageUp": "parties/151216_december/151216_partyinterface/adoptcrystalpufflebtn_up.png",
+        "luaCommand": "player_adoptPuffle",
+        "luaCommandArgs": "1023, puffles/adoption/naming/crystal_puffle_adopt, 1, puffles/crystalpuffle_oops",
+        "name": "adoptCrystalPuffleBtn",
+        "originX": 34.15,
+        "originY": 687.15,
+        "width": 242
+      },
+      {
+        "autoClose": true,
+        "height": 64.8,
+        "imageDown": "parties/151216_december/151216_partyinterface/donatebtn_down.png",
+        "imageUp": "parties/151216_december/151216_partyinterface/donatebtn_up.png",
+        "luaCommand": "player_showCFCDonationUI",
+        "luaCommandArgs": "",
+        "name": "donateBtn",
+        "originX": 750.95,
+        "originY": 688.6,
+        "width": 242
+      },
+      {
+        "autoClose": true,
+        "height": 61.65,
+        "luaCommand": "player_showDynamicQuestInterface",
+        "luaCommandArgs": "parties/151118_november/151118_partyinterface, parties/151118_november/151118_partyinterfacepanels, parties/151118_november/oops_catalog_clothing, parties/151118_november/alien_puffle_oops",
+        "name": "tabs_november",
+        "originX": 98.35,
+        "originY": 0,
+        "width": 382.6
+      }
+    ],
+    "images": [
+      {
+        "height": 766,
+        "image": "parties/151216_december/151216_partyinterface/questbg.png",
+        "name": "questbg",
+        "originX": -170.25,
+        "originY": 2.6,
+        "width": 1364.15
+      }
+    ],
+    "labels": [
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 50,
+        "name": "donateText1",
+        "originX": 792.4,
+        "originY": 691.9,
+        "size": 24,
+        "token": "cfcprogression.stage.subheader_text",
+        "width": 157.1
+      },
+      {
+        "align": "center",
+        "color": "#6e4813",
+        "font": "cpBurbankSmallBold",
+        "height": 50,
+        "name": "adopttext2",
+        "originX": 386.6,
+        "originY": 691.9,
+        "size": 24,
+        "token": "puffleadoption.adopt_btn.__common_librarybuttonslib_gold_btn.gold_btn_up_text",
+        "width": 154.4
+      },
+      {
+        "align": "center",
+        "color": "#6e4813",
+        "font": "cpBurbankSmallBold",
+        "height": 50,
+        "name": "adopttext",
+        "originX": 106.05,
+        "originY": 691.9,
+        "size": 24,
+        "token": "puffleadoption.adopt_btn.__common_librarybuttonslib_gold_btn.gold_btn_up_text",
+        "width": 154.4
+      },
+      {
+        "align": "center",
+        "color": "#c7ff00",
+        "font": "cpProximaNovaCndBold",
+        "height": 40.55,
+        "name": "titletext1",
+        "originX": 156,
+        "originY": 19,
+        "size": 30,
+        "token": "generic.questui.header",
+        "width": 292.95
+      },
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 40.55,
+        "name": "titletext2",
+        "originX": 581,
+        "originY": 19,
+        "size": 30,
+        "token": "generic.questui.header2",
+        "width": 292.95
+      }
+    ],
+    "scrollViews": [
+      {
+        "height": 371.65,
+        "name": "scrollView",
+        "originX": 43.8,
+        "originY": 84.2,
+        "width": 945.9
+      }
+    ]
+  },
+  "name": "151216_partyinterface"
+}

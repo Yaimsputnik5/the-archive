@@ -1,0 +1,167 @@
+{
+  "namespace": "160316_character_dialogue_green",
+  "project-id": "cpUI",
+  "source-path": "/parties/160316_march/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 2,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "parties/160316_march/160316_character_dialogue_green/close_btn_disabled.png",
+        "imageDown": "parties/160316_march/160316_character_dialogue_green/close_btn_down.png",
+        "imageUp": "parties/160316_march/160316_character_dialogue_green/close_btn_up.png",
+        "name": "close_btn",
+        "originX": 975,
+        "originY": 11,
+        "width": 40
+      },
+      {
+        "autoClose": true,
+        "height": 58,
+        "imageDown": "parties/160316_march/160316_character_dialogue_green/character_ok_btn_down.png",
+        "imageUp": "parties/160316_march/160316_character_dialogue_green/character_ok_btn_up.png",
+        "name": "character_ok_btn",
+"luaCommand": "",
+        "originX": 785,
+        "originY": 696.1,
+        "width": 216
+      },
+      {
+        "height": 142.8,
+        "imageDown": "parties/160316_march/160316_character_dialogue_green/itembtn3_down.png",
+        "imageSelected": "parties/160316_march/160316_character_dialogue_green/itembtn3_selected.png",
+        "imageUp": "parties/160316_march/160316_character_dialogue_green/itembtn3_up.png",
+"luaCommand": "player_collectItemUi_itemBtnTapped",
+"luaCommandArgs": "itemBtn3",
+"itemId": 6286,
+"itemType": "PAPER_ITEM",
+"isMemberOnly": "true",
+"name": "itemBtn3", 
+        "originX": 550,
+        "originY": 290.05,
+        "width": 140
+      },
+      {
+        "height": 100.95,
+        "imageDown": "parties/160316_march/160316_character_dialogue_green/itembtn0_down.png",
+        "imageSelected": "parties/160316_march/160316_character_dialogue_green/itembtn0_selected.png",
+        "imageUp": "parties/160316_march/160316_character_dialogue_green/itembtn0_up.png",
+"luaCommand": "player_collectItemUi_itemBtnTapped",
+"luaCommandArgs": "itemBtn0",
+"itemId": 7266,
+"itemType": "PAPER_ITEM",
+"isMemberOnly": "false",
+"name": "itemBtn0", 
+        "originX": 422.75,
+        "originY": 238.45,
+        "width": 100
+      },
+      {
+        "height": 194,
+        "imageDown": "parties/160316_march/160316_character_dialogue_green/itembtn1_down.png",
+        "imageSelected": "parties/160316_march/160316_character_dialogue_green/itembtn1_selected.png",
+        "imageUp": "parties/160316_march/160316_character_dialogue_green/itembtn1_up.png",
+"luaCommand": "player_collectItemUi_itemBtnTapped",
+"luaCommandArgs": "itemBtn1",
+"itemId": 5567,
+"itemType": "PAPER_ITEM",
+"isMemberOnly": "true",
+"name": "itemBtn1", 
+        "originX": 550,
+        "originY": 82.05,
+        "width": 140
+      },
+      {
+        "height": 142.8,
+        "imageDown": "parties/160316_march/160316_character_dialogue_green/itembtn4_down.png",
+        "imageSelected": "parties/160316_march/160316_character_dialogue_green/itembtn4_selected.png",
+        "imageUp": "parties/160316_march/160316_character_dialogue_green/itembtn4_up.png",
+"luaCommand": "player_collectItemUi_itemBtnTapped",
+"luaCommandArgs": "itemBtn4",
+"itemId": 24360,
+"itemType": "PAPER_ITEM",
+"isMemberOnly": "true",
+"name": "itemBtn4", 
+        "originX": 706,
+        "originY": 290.05,
+        "width": 140
+      },
+      {
+        "height": 142.8,
+        "imageDown": "parties/160316_march/160316_character_dialogue_green/itembtn2_down.png",
+        "imageSelected": "parties/160316_march/160316_character_dialogue_green/itembtn2_selected.png",
+        "imageUp": "parties/160316_march/160316_character_dialogue_green/itembtn2_up.png",
+"luaCommand": "player_collectItemUi_itemBtnTapped",
+"luaCommandArgs": "itemBtn2",
+"itemId": 21081,
+"itemType": "PAPER_ITEM",
+"isMemberOnly": "true",
+"name": "itemBtn2", 
+        "originX": 706,
+        "originY": 132.05,
+        "width": 140
+      }
+    ],
+    "images": [
+      {
+        "height": 258.95,
+        "image": "parties/160316_march/160316_character_dialogue_green/character_speech_bubble.png",
+        "name": "character_speech_bubble",
+        "originX": 277,
+        "originY": 500.4,
+        "width": 736.5
+      },
+      {
+        "height": 700,
+        "image": "parties/160316_march/160316_character_dialogue_green/character_holder.png",
+        "name": "character_holder",
+        "originX": -13.95,
+        "originY": 69.85,
+        "width": 612.25
+      },
+      {
+        "height": 768,
+        "image": "parties/160316_march/160316_character_dialogue_green/character_intro_bg.png",
+        "name": "character_intro_bg",
+        "originX": -170,
+        "originY": 0,
+        "width": 1365
+      }
+    ],
+    "labels": [
+      {
+        "align": "left",
+        "color": "#3e4e56",
+        "font": "cpBurbankSmall",
+        "height": 134.95,
+        "hint_scale_text": 1.3,
+        "name": "character_text",
+        "originX": 289,
+        "originY": 558,
+        "size": 20,
+        "token": "march2016.dialogue.clue.green",
+        "width": 711.95
+      },
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 34,
+        "hint_scale_text": 1.3,
+        "name": "character_ok_btn_text",
+        "originX": 818,
+        "originY": 703.1,
+        "size": 20,
+        "token": "c72cfd0b-7fc9-42e9-a039-f84c82b0243c",
+        "width": 152
+      }
+    ]
+  },
+  "name": "160316_character_dialogue_green"
+}

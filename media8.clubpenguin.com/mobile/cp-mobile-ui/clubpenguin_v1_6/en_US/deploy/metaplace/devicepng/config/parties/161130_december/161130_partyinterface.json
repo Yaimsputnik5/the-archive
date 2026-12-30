@@ -1,0 +1,144 @@
+{
+  "namespace": "161130_partyinterface",
+  "project-id": "cpUI",
+  "source-path": "/parties/161130_december/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 4,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "global/close_btn_disabled.png",
+        "imageDown": "global/close_btn_down.png",
+        "imageUp": "global/close_btn_up.png",
+        "name": "close_btn",
+        "depthOrder": "front",
+        "originX": 958,
+        "originY": 28,
+        "width": 40
+      },
+      {
+        "autoClose": true,
+        "height": 64.8,
+        "imageDown": "parties/161130_december/161130_partyinterface/adoptsnowmanpufflebtn_down.png",
+        "imageUp": "parties/161130_december/161130_partyinterface/adoptsnowmanpufflebtn_up.png",
+        "luaCommand": "player_adoptPuffle",
+        "luaCommandArgs": "1021, puffles/adoption/naming/snowman_puffle_adopt, 1, puffles/crystalpuffle_oops",
+        "name": "adoptSnowmanPuffleBtn",
+        "originX": 526.25,
+        "originY": 676.8,
+        "width": 220
+      },
+      {
+        "autoClose": true,
+        "height": 64.8,
+        "imageDown": "parties/161130_december/161130_partyinterface/adoptcrystalpufflebtn_down.png",
+        "imageUp": "parties/161130_december/161130_partyinterface/adoptcrystalpufflebtn_up.png",
+        "luaCommand": "player_adoptPuffle",
+        "luaCommandArgs": "1023, puffles/adoption/naming/crystal_puffle_adopt, 1, puffles/crystalpuffle_oops",
+        "name": "adoptCrystalPuffleBtn",
+        "originX": 777.25,
+        "originY": 676.8,
+        "width": 220
+      },
+      {
+        "autoClose": true,
+        "height": 64.8,
+        "imageDown": "parties/161130_december/161130_partyinterface/donatebtn_down.png",
+        "imageUp": "parties/161130_december/161130_partyinterface/donatebtn_up.png",
+        "luaCommand": "player_showCFCDonationUI",
+        "name": "donateBtn",
+        "originX": 272.7,
+        "originY": 678.25,
+        "width": 200
+      },
+      {
+        "autoClose": true,
+        "height": 64.8,
+        "imageDown": "parties/161130_december/161130_partyinterface/donatebtn_down.png",
+        "imageUp": "parties/161130_december/161130_partyinterface/donatebtn_up.png",
+        "luaCommand": "player_showDailyItemCalendar",
+        "luaCommandArgs": "parties/161130_december/161130_item_calendar, parties/161130_december/161130_item_oops",
+        "name": "adventBtn",
+        "originX": 21.65,
+        "originY": 678.25,
+        "width": 220
+      }
+    ],
+    "images": [
+      {
+        "height": 766,
+        "image": "parties/161130_december/161130_partyinterface/questbg.png",
+        "name": "questbg",
+        "originX": -170.25,
+        "originY": 2.6,
+        "width": 1364.15
+      }
+    ],
+    "labels": [
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 53.3,
+        "name": "adventText1",
+        "originX": 29,
+        "originY": 681.9,
+        "size": 21,
+        "token": "35dcad3d-c757-48c4-86b5-d5d102d8312c",
+        "width": 204.05
+      },
+      {
+        "align": "center",
+        "color": "#6e4813",
+        "font": "cpBurbankSmallBold",
+        "height": 50,
+        "name": "adopttext2",
+        "originX": 836.7,
+        "originY": 681.9,
+        "size": 24,
+        "token": "puffleadoption.adopt_btn.__common_librarybuttonslib_gold_btn.gold_btn_up_text",
+        "width": 154.4
+      },
+      {
+        "align": "center",
+        "color": "#6e4813",
+        "font": "cpBurbankSmallBold",
+        "height": 50,
+        "name": "adopttext",
+        "originX": 585.15,
+        "originY": 681.9,
+        "size": 24,
+        "token": "puffleadoption.adopt_btn.__common_librarybuttonslib_gold_btn.gold_btn_up_text",
+        "width": 154.4
+      },
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpBurbankSmallBold",
+        "height": 50,
+        "name": "donateText1",
+        "originX": 278.05,
+        "originY": 681.9,
+        "size": 24,
+        "token": "cfcprogression.stage.subheader_text",
+        "width": 187.05
+      }
+    ],
+    "scrollViews": [
+      {
+        "height": 475,
+        "name": "scrollView",
+        "originX": 44,
+        "originY": 0,
+        "width": 945.1
+      }
+    ]
+  },
+  "name": "161130_partyinterface"
+}

@@ -1,0 +1,428 @@
+{"frames": [
+
+{
+	"filename": "pink_attention_anim_0000.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0001.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0002.png",
+	"frame": {"x":831,"y":2,"w":139,"h":111},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":90,"w":139,"h":111},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0003.png",
+	"frame": {"x":103,"y":2,"w":143,"h":99},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":102,"w":143,"h":99},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0004.png",
+	"frame": {"x":301,"y":2,"w":143,"h":95},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":106,"w":143,"h":95},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0005.png",
+	"frame": {"x":1648,"y":2,"w":119,"h":163},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":119,"h":163},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0006.png",
+	"frame": {"x":1648,"y":2,"w":119,"h":163},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":119,"h":163},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0007.png",
+	"frame": {"x":1455,"y":2,"w":123,"h":191},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":6,"w":123,"h":191},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0008.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0009.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0010.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0011.png",
+	"frame": {"x":398,"y":2,"w":139,"h":179},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":18,"w":139,"h":179},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0012.png",
+	"frame": {"x":1101,"y":2,"w":131,"h":155},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":46,"w":131,"h":155},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0013.png",
+	"frame": {"x":1101,"y":2,"w":131,"h":155},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":46,"w":131,"h":155},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0014.png",
+	"frame": {"x":204,"y":2,"w":143,"h":95},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":106,"w":143,"h":95},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0015.png",
+	"frame": {"x":1813,"y":2,"w":153,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":112,"w":153,"h":89},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0016.png",
+	"frame": {"x":1813,"y":2,"w":153,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":112,"w":153,"h":89},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0017.png",
+	"frame": {"x":1648,"y":2,"w":119,"h":163},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":119,"h":163},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0018.png",
+	"frame": {"x":1648,"y":2,"w":119,"h":163},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":119,"h":163},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0019.png",
+	"frame": {"x":1455,"y":2,"w":123,"h":191},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":6,"w":123,"h":191},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0020.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0021.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0022.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0023.png",
+	"frame": {"x":398,"y":2,"w":139,"h":179},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":18,"w":139,"h":179},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0024.png",
+	"frame": {"x":944,"y":2,"w":131,"h":155},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":46,"w":131,"h":155},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0025.png",
+	"frame": {"x":944,"y":2,"w":131,"h":155},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":46,"w":131,"h":155},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0026.png",
+	"frame": {"x":204,"y":2,"w":143,"h":95},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":106,"w":143,"h":95},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0027.png",
+	"frame": {"x":1813,"y":2,"w":153,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":112,"w":153,"h":89},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0028.png",
+	"frame": {"x":1813,"y":2,"w":153,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":112,"w":153,"h":89},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0029.png",
+	"frame": {"x":1648,"y":2,"w":119,"h":163},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":119,"h":163},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0030.png",
+	"frame": {"x":1648,"y":2,"w":119,"h":163},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":36,"w":119,"h":163},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0031.png",
+	"frame": {"x":1455,"y":2,"w":123,"h":191},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":6,"w":123,"h":191},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0032.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0033.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0034.png",
+	"frame": {"x":1258,"y":2,"w":123,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":15,"y":0,"w":123,"h":195},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0035.png",
+	"frame": {"x":398,"y":2,"w":139,"h":179},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":18,"w":139,"h":179},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0036.png",
+	"frame": {"x":944,"y":2,"w":131,"h":155},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":46,"w":131,"h":155},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0037.png",
+	"frame": {"x":944,"y":2,"w":131,"h":155},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":46,"w":131,"h":155},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0038.png",
+	"frame": {"x":204,"y":2,"w":143,"h":95},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":106,"w":143,"h":95},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0039.png",
+	"frame": {"x":1813,"y":2,"w":153,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":112,"w":153,"h":89},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0040.png",
+	"frame": {"x":1813,"y":2,"w":153,"h":89},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":112,"w":153,"h":89},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0041.png",
+	"frame": {"x":2,"y":2,"w":143,"h":99},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":102,"w":143,"h":99},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0042.png",
+	"frame": {"x":831,"y":2,"w":139,"h":111},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":90,"w":139,"h":111},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0043.png",
+	"frame": {"x":831,"y":2,"w":139,"h":111},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":90,"w":139,"h":111},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0044.png",
+	"frame": {"x":579,"y":2,"w":139,"h":125},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":76,"w":139,"h":125},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0045.png",
+	"frame": {"x":579,"y":2,"w":139,"h":125},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":76,"w":139,"h":125},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0046.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0047.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0048.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0049.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0050.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+},
+{
+	"filename": "pink_attention_anim_0051.png",
+	"frame": {"x":706,"y":2,"w":139,"h":123},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":78,"w":139,"h":123},
+	"sourceSize": {"w":153,"h":201}
+}],
+"meta": {
+	"app": "http://www.texturepacker.com",
+	"version": "1.0",
+	"image": "pink_attention_anim.png",
+	"format": "RGBA5555",
+	"size": {"w":1968,"h":147},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:10a17ff5b337527e55c7b56fd4f84d56$"
+}
+}

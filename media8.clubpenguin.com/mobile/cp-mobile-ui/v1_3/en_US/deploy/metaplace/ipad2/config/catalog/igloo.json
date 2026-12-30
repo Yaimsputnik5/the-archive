@@ -1,0 +1,1374 @@
+{
+    "components": [
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page01",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page01_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page01_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#000000",
+                        "originX": 59,
+                        "token": "igloo.pages_donotdeletecatalog_page01.mountain_text",
+                        "originY": 403,
+                        "name": "mountain_text",
+                        "width": 280.75
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#000000",
+                        "originX": 56,
+                        "token": "igloo.pages_donotdeletecatalog_page01.mtn_description_text",
+                        "originY": 436,
+                        "name": "mtn_description_text",
+                        "width": 285.45
+                    },
+                    {
+                        "align": "left",
+                        "height": 49.55,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 17,
+                        "token": "igloo.pages_donotdeletecatalog_page01.want_to_live_01_text",
+                        "originY": 24,
+                        "name": "want_to_live_01_text",
+                        "width": 444.7
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 58,
+                        "originX": 136,
+                        "configurator_category": "igloo_location",
+                        "originY": 499,
+                        "name": "mtn_home",
+                        "configurator_id": 4,
+                        "width": 162
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page03",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page03_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page03_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#000000",
+                        "originX": 65,
+                        "token": "igloo.pages_donotdeletecatalog_page03.beach_text",
+                        "originY": 405,
+                        "name": "beach_text",
+                        "width": 289.85
+                    },
+                    {
+                        "align": "left",
+                        "height": 61.35,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#000000",
+                        "originX": 64,
+                        "token": "igloo.pages_donotdeletecatalog_page03.beach_discription_text",
+                        "originY": 436,
+                        "name": "beach_discription_text",
+                        "width": 292.1
+                    },
+                    {
+                        "align": "left",
+                        "height": 49.55,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 17,
+                        "token": "igloo.pages_donotdeletecatalog_page03.want_to_live_03_text",
+                        "originY": 24,
+                        "name": "want_to_live_03_text",
+                        "width": 444.7
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 58,
+                        "originX": 134,
+                        "configurator_category": "igloo_location",
+                        "originY": 497,
+                        "name": "beach_home",
+                        "configurator_id": 2,
+                        "width": 162
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page05",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page05_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page05_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#000000",
+                        "originX": 76,
+                        "token": "igloo.pages_donotdeletecatalog_page05.forest_text",
+                        "originY": 407,
+                        "name": "forest_text",
+                        "width": 290.6
+                    },
+                    {
+                        "align": "left",
+                        "height": 61.35,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#000000",
+                        "originX": 74,
+                        "token": "igloo.pages_donotdeletecatalog_page05.forest_discription_text",
+                        "originY": 438,
+                        "name": "forest_discription_text",
+                        "width": 292.1
+                    },
+                    {
+                        "align": "left",
+                        "height": 49.55,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 17,
+                        "token": "igloo.pages_donotdeletecatalog_page05.want_to_live_05_text",
+                        "originY": 24,
+                        "name": "want_to_live_05_text",
+                        "width": 444.7
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 54,
+                        "originX": 136,
+                        "configurator_category": "igloo_location",
+                        "originY": 500,
+                        "name": "forest_home",
+                        "configurator_id": 3,
+                        "width": 161
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page07",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page07_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page07_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate1.trainstation_description_text",
+                        "originY": 58,
+                        "name": "trainstation_description_text",
+                        "width": 413.05
+                    },
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate1.trainstation_text",
+                        "originY": 20,
+                        "name": "trainstation_text",
+                        "width": 412
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 53,
+                        "originX": 169,
+                        "configurator_category": "igloo",
+                        "originY": 518,
+                        "name": "trainstation_68_btn",
+                        "configurator_id": 68,
+                        "width": 160
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page09",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page09_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page09_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate3.backyard_description_text",
+                        "originY": 58,
+                        "name": "backyard_description_text",
+                        "width": 413.05
+                    },
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate3.backyard_text",
+                        "originY": 20,
+                        "name": "backyard_text",
+                        "width": 412
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 53,
+                        "originX": 181,
+                        "configurator_category": "igloo",
+                        "originY": 505,
+                        "name": "backyard_30_btn",
+                        "configurator_id": 30,
+                        "width": 160
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page11",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page11_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page11_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_octupdate1.eeriecastle_description_text",
+                        "originY": 58,
+                        "name": "eeriecastle_description_text",
+                        "width": 413.05
+                    },
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_octupdate1.eeriecastle_text",
+                        "originY": 20,
+                        "name": "eeriecastle_text",
+                        "width": 412
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 53,
+                        "originX": 153,
+                        "configurator_category": "igloo",
+                        "originY": 518,
+                        "name": "eeriecastle_btn",
+                        "configurator_id": 66,
+                        "width": 160
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page13",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page13_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page13_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_page07.magichideout_description_text",
+                        "originY": 52,
+                        "name": "magichideout_description_text",
+                        "width": 413.05
+                    },
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 75,
+                        "token": "igloo.pages_donotdeletecatalog_page07.magichideout_text",
+                        "originY": 20,
+                        "name": "magichideout_text",
+                        "width": 412
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 63,
+                        "originX": 149,
+                        "configurator_category": "igloo",
+                        "originY": 511,
+                        "name": "igloo_magichideout",
+                        "configurator_id": 65,
+                        "width": 173
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page15",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page15_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page15_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 71,
+                        "token": "igloo.pages_donotdeletecatalog_page09.medievalmanor_description_text",
+                        "originY": 59,
+                        "name": "medievalmanor_description_text",
+                        "width": 377.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 72,
+                        "token": "igloo.pages_donotdeletecatalog_page09.medievalmanor_text",
+                        "originY": 27,
+                        "name": "medievalmanor_text",
+                        "width": 404.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 63,
+                        "originX": 153,
+                        "configurator_category": "igloo",
+                        "originY": 513,
+                        "name": "igloo_medievalmanor",
+                        "configurator_id": 51,
+                        "width": 161
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page17",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page17_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page17_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 68,
+                        "token": "igloo.pages_donotdeletecatalog_page13.candysplit_text",
+                        "originY": 21,
+                        "name": "candysplit_text",
+                        "width": 419
+                    },
+                    {
+                        "align": "left",
+                        "height": 57.55,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 67,
+                        "token": "igloo.pages_donotdeletecatalog_page13.candysplit_description_text",
+                        "originY": 55,
+                        "name": "candysplit_description_text",
+                        "width": 419
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 58,
+                        "originX": 160,
+                        "configurator_category": "igloo",
+                        "originY": 468,
+                        "name": "igloo_candysplit",
+                        "configurator_id": 14,
+                        "width": 174
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 15,
+            "originY": 81,
+            "name": "igloo_page19",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page19_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page19_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 67,
+                        "token": "igloo.pages_donotdeletecatalog_page15.deluxesnow_text",
+                        "originY": 19,
+                        "name": "deluxesnow_text",
+                        "width": 411.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 68,
+                        "token": "igloo.pages_donotdeletecatalog_page15.deluxesnow_description_text",
+                        "originY": 53,
+                        "name": "deluxesnow_description_text",
+                        "width": 408.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 48,
+                        "originX": 167,
+                        "configurator_category": "igloo",
+                        "originY": 471,
+                        "name": "igloo_deluxesnow",
+                        "configurator_id": 9,
+                        "width": 157
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 15,
+            "originY": 80,
+            "name": "igloo_bc",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_bc_bg.png",
+                        "originY": 0,
+                        "name": "igloo_bc_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 511,
+            "originY": 80,
+            "name": "igloo_fc",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_fc_bg.png",
+                        "originY": 0,
+                        "name": "igloo_fc_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 65.1,
+                        "font": "cpBurbankSmallBold",
+                        "size": "42",
+                        "color": "#ffffff",
+                        "originX": 6,
+                        "token": "igloo.pages_donotdeletecatalog_fc.igloo_oct2013_fc_text",
+                        "originY": 44,
+                        "name": "igloo_oct2013_fc_text",
+                        "width": 481
+                    },
+                    {
+                        "align": "center",
+                        "height": 36.9,
+                        "font": "cpBurbankSmallBold",
+                        "size": "25",
+                        "color": "#ffffff",
+                        "originX": 101.95000000000005,
+                        "token": "igloo.pages_donotdeletecatalog_fc.igloo_december2013_text",
+                        "originY": 105,
+                        "name": "igloo_december2013_text",
+                        "width": 369
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 511,
+            "originY": 80,
+            "name": "igloo_page02",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page02_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page02_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 511,
+            "originY": 80,
+            "name": "igloo_page04",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page04_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page04_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 511,
+            "originY": 80,
+            "name": "igloo_page06",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page06_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page06_bg",
+                        "width": 497
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 511,
+            "originY": 80,
+            "name": "igloo_page08",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page08_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page08_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 35,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate2.freshbaked_text",
+                        "originY": 27,
+                        "name": "freshbaked_text",
+                        "width": 366.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 35,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate2.freshbaked_discription_text",
+                        "originY": 59,
+                        "name": "freshbaked_discription_text",
+                        "width": 369.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 54,
+                        "originX": 167,
+                        "configurator_category": "igloo",
+                        "originY": 518,
+                        "name": "gingerbread_56_btn",
+                        "configurator_id": 56,
+                        "width": 161
+                    },
+                    {
+                        "height": 54,
+                        "originX": 167,
+                        "configurator_category": "igloo_location",
+                        "originY": 458,
+                        "name": "trickortreat_btn",
+                        "configurator_id": 3,
+                        "width": 161
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 511,
+            "originY": 80,
+            "name": "igloo_page10",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page10_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page10_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 41,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate4.cottage_text",
+                        "originY": 27,
+                        "name": "cottage_text",
+                        "width": 366.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 39,
+                        "token": "igloo.pages_donotdeletecatalog_decupdate4.cottage_discription_text",
+                        "originY": 59,
+                        "name": "cottage_discription_text",
+                        "width": 369.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 54,
+                        "originX": 167,
+                        "configurator_category": "igloo",
+                        "originY": 519,
+                        "name": "cottage_35_btn",
+                        "configurator_id": 35,
+                        "width": 161
+                    },
+                    {
+                        "height": 54,
+                        "originX": 167,
+                        "configurator_category": "igloo_location",
+                        "originY": 458,
+                        "name": "trickortreat_btn",
+                        "configurator_id": 3,
+                        "width": 161
+                    }
+                ]
+            }
+        },
+        {
+            "height": 618,
+            "originX": 511,
+            "originY": 80,
+            "name": "igloo_page12",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page12_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page12_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 41,
+                        "token": "igloo.pages_donotdeletecatalog_octupdate2.trickortreat_text",
+                        "originY": 27,
+                        "name": "trickortreat_text",
+                        "width": 366.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 39,
+                        "token": "igloo.pages_donotdeletecatalog_octupdate2.trickortreat_discription_text",
+                        "originY": 59,
+                        "name": "trickortreat_discription_text",
+                        "width": 369.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 54,
+                        "originX": 167,
+                        "configurator_category": "igloo",
+                        "originY": 458,
+                        "name": "trickortreat_btn",
+                        "configurator_id": 42,
+                        "width": 161
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "originY": 81,
+            "name": "igloo_page14",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page14_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page14_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 41,
+                        "token": "igloo.pages_donotdeletecatalog_page08.beachparty_text",
+                        "originY": 26,
+                        "name": "beachparty_text",
+                        "width": 366.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 39,
+                        "token": "igloo.pages_donotdeletecatalog_page08.beachparty_discription_text",
+                        "originY": 58,
+                        "name": "beachparty_discription_text",
+                        "width": 369.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 48.3,
+                        "font": "cpBurbankSmallBold",
+                        "size": "18",
+                        "color": "#f3e791",
+                        "originX": 66.60000000000002,
+                        "token": "igloo.pages_donotdeletecatalog_page08.igloo_sept2013_me_text",
+                        "originY": 513.85,
+                        "name": "igloo_sept2013_me_text",
+                        "width": 215.35
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 54,
+                        "originX": 298,
+                        "configurator_category": "igloo",
+                        "originY": 510,
+                        "name": "igloo_beachparty",
+                        "configurator_id": 63,
+                        "width": 157
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "originY": 81,
+            "name": "igloo_page16",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page16_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page16_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 41,
+                        "token": "igloo.pages_donotdeletecatalog_page10.dragonslair_text",
+                        "originY": 31,
+                        "name": "dragonslair_text",
+                        "width": 387.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 39,
+                        "token": "igloo.pages_donotdeletecatalog_page10.dragonslair_description_text",
+                        "originY": 63,
+                        "name": "dragonslair_description_text",
+                        "width": 435.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 63,
+                        "originX": 161,
+                        "configurator_category": "igloo",
+                        "originY": 465,
+                        "name": "igloo_dragonslair",
+                        "configurator_id": 39,
+                        "width": 161
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "originY": 81,
+            "name": "igloo_page18",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page18_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page18_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 42,
+                        "token": "igloo.pages_donotdeletecatalog_page14.candy_text",
+                        "originY": 20,
+                        "name": "candy_text",
+                        "width": 388.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 42,
+                        "token": "igloo.pages_donotdeletecatalog_page14.candy_description_text",
+                        "originY": 53,
+                        "name": "candy_description_text",
+                        "width": 387.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 53,
+                        "originX": 169,
+                        "configurator_category": "igloo",
+                        "originY": 469,
+                        "name": "igloo_candy",
+                        "configurator_id": 2,
+                        "width": 162
+                    }
+                ]
+            }
+        },
+        {
+            "height": 617,
+            "originX": 511,
+            "originY": 81,
+            "name": "igloo_page20",
+            "width": 497,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "originX": 0,
+                        "image": "catalog/igloo/igloo_page20_bg.png",
+                        "originY": 0,
+                        "name": "igloo_page20_bg",
+                        "width": 497
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 32.2,
+                        "font": "cpBurbankSmallBold",
+                        "size": "24",
+                        "color": "#ffffff",
+                        "originX": 49,
+                        "token": "igloo.pages_donotdeletecatalog_page16.snow_text",
+                        "originY": 27,
+                        "name": "snow_text",
+                        "width": 384.95
+                    },
+                    {
+                        "align": "left",
+                        "height": 72.8,
+                        "font": "cpBurbankSmall",
+                        "size": "18",
+                        "color": "#ffffff",
+                        "originX": 48,
+                        "token": "igloo.pages_donotdeletecatalog_page16.snow_description_text",
+                        "originY": 60,
+                        "name": "snow_description_text",
+                        "width": 398.95
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 58,
+                        "originX": 164,
+                        "configurator_category": "igloo",
+                        "originY": 467,
+                        "name": "igloo_snow",
+                        "configurator_id": 6,
+                        "width": 167
+                    }
+                ]
+            }
+        }
+    ],
+    "dynamic": {
+        "images": [
+            {
+                "height": 45,
+                "originX": 87,
+                "image": "catalog/igloo/igloo_icon.png",
+                "originY": 38,
+                "name": "igloo_icon",
+                "width": 55
+            }
+        ]
+    },
+    "sourceWidth": 1024,
+    "sourceHeight": 768,
+    "configurator": [
+        {
+            "category": "igloo_location",
+            "id": "4",
+            "prompt": "items.igloo_location.4.prompt",
+            "is_member": "true",
+            "label": "items.igloo_location.4.label",
+            "cost": "2800",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo_location",
+            "id": "2",
+            "prompt": "items.igloo_location.2.prompt",
+            "is_member": "true",
+            "label": "items.igloo_location.2.label",
+            "cost": "2800",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo_location",
+            "id": "3",
+            "prompt": "items.igloo_location.3.prompt",
+            "is_member": "true",
+            "label": "items.igloo_location.3.label",
+            "cost": "2700",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "68",
+            "prompt": "Train Station Igloo",
+            "is_member": "true",
+            "label": "Train Station Igloo",
+            "cost": "1100",
+            "layer": "",
+            "type": ""
+        },
+        {
+            "category": "igloo",
+            "id": "30",
+            "prompt": "Snowy Backyard Igloo",
+            "is_member": "true",
+            "label": "Snowy Backyard Igloo",
+            "cost": "3500",
+            "layer": "",
+            "type": ""
+        },
+        {
+            "category": "igloo",
+            "id": "66",
+            "prompt": "Eerie Castle",
+            "is_member": "true",
+            "label": "Eerie Castle",
+            "cost": "2000",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "65",
+            "prompt": "Magical Hideout",
+            "is_member": "true",
+            "label": "Magical Hideout",
+            "cost": "1500",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "51",
+            "prompt": "Medieval Manor",
+            "is_member": "true",
+            "label": "Medieval Manor",
+            "cost": "1200",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "14",
+            "prompt": "items.igloo.14.prompt",
+            "is_member": "true",
+            "label": "items.igloo.14.label",
+            "cost": "4600",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "9",
+            "prompt": "items.igloo.9.prompt",
+            "is_member": "true",
+            "label": "items.igloo.9.label",
+            "cost": "3000",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "56",
+            "prompt": "Fresh Baked Gingerbread House",
+            "is_member": "true",
+            "label": "Fresh Baked Gingerbread House",
+            "cost": "2500",
+            "layer": "",
+            "type": ""
+        },
+        {
+            "category": "igloo_location",
+            "id": "3",
+            "prompt": "items.igloo_location.3.prompt",
+            "is_member": "true",
+            "label": "items.igloo_location.3.label",
+            "cost": "2700",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "35",
+            "prompt": "Cozy Cottage",
+            "is_member": "true",
+            "label": "Cozy Cottage",
+            "cost": "2500",
+            "layer": "",
+            "type": ""
+        },
+        {
+            "category": "igloo_location",
+            "id": "3",
+            "prompt": "items.igloo_location.3.prompt",
+            "is_member": "true",
+            "label": "items.igloo_location.3.label",
+            "cost": "2700",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "42",
+            "prompt": "Trick-or-Treat Igloo",
+            "is_member": "true",
+            "label": "Trick-or-Treat Igloo",
+            "cost": "2000",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "63",
+            "prompt": "Beach Party Igloo",
+            "is_member": "true",
+            "label": "Beach Party Igloo",
+            "cost": "1500",
+            "layer": "",
+            "type": ""
+        },
+        {
+            "category": "igloo",
+            "id": "39",
+            "prompt": "Dragons Lair",
+            "is_member": "true",
+            "label": "Dragons Lair",
+            "cost": "3000",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "2",
+            "prompt": "items.igloo.2.prompt",
+            "is_member": "true",
+            "label": "items.igloo.2.label",
+            "cost": "1500",
+            "layer": "0",
+            "type": "0"
+        },
+        {
+            "category": "igloo",
+            "id": "6",
+            "prompt": "items.igloo.6.prompt",
+            "is_member": "true",
+            "label": "items.igloo.6.label",
+            "cost": "1000",
+            "layer": "0",
+            "type": "0"
+        }
+    ],
+    "layout": {
+        "frames": [
+            {
+                "originY": 81,
+                "height": 618,
+                "name": "igloo",
+                "originX": 15,
+                "width": 993
+            }
+        ],
+        "labels": [
+            {
+                "align": "center",
+                "height": 29.85,
+                "font": "cpBurbankSmallBold",
+                "size": "20",
+                "color": "#6a4e27",
+                "originX": 133,
+                "token": "igloo.catalog_header.igloo_text",
+                "originY": 41,
+                "name": "igloo_text",
+                "width": 273.8
+            }
+        ]
+    }
+}

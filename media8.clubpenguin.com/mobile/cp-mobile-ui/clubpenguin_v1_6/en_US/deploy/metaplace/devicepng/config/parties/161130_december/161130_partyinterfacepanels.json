@@ -1,0 +1,254 @@
+{
+  "namespace": "161130_partyinterfacepanels",
+  "project-id": "cpUI",
+  "source-path": "/parties/161130_december/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "components": [
+    {
+      "height": 473,
+      "hint_ignoreCenter": true,
+      "name": "task3",
+      "originX": 0,
+      "originY": 0,
+      "width": 292.15,
+      "layout": {
+        "buttons": [
+          {
+            "autoClose": true,
+            "height": 64.8,
+            "imageDown": "parties/161130_december/161130_partyinterfacepanels/gotherebtn3_down.png",
+            "imageUp": "parties/161130_december/161130_partyinterfacepanels/gotherebtn3_up.png",
+            "luaCommand": "player_sendClientEvent",
+            "luaCommandArgs": "launchCatalog, penstyle",
+            "name": "goThereBtn3",
+            "originX": 35.5,
+            "originY": 359.95,
+            "width": 220
+          }
+        ],
+        "images": [
+          {
+            "height": 487.05,
+            "image": "parties/161130_december/161130_partyinterfacepanels/task_bg3.png",
+            "name": "task_bg3",
+            "originX": 0,
+            "originY": 0,
+            "width": 292.15
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 124,
+            "hint_scale_text": 1.1,
+            "name": "descriptionText2",
+            "originX": 28.8,
+            "originY": 187.35,
+            "size": 18,
+            "token": "w.app.december2015.ui.catalogs",
+            "width": 232.05
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText2",
+            "originX": 45.35,
+            "originY": 371.45,
+            "size": 22,
+            "token": "w.app.december2015.ui.catalogsbtn",
+            "width": 199
+          }
+        ]
+      }
+    },
+    {
+      "height": 473,
+      "hint_ignoreCenter": true,
+      "name": "task2",
+      "originX": 0,
+      "originY": 0,
+      "width": 292.15,
+      "layout": {
+        "buttons": [
+          {
+            "autoClose": true,
+            "height": 64.8,
+            "imageDown": "parties/161130_december/161130_partyinterfacepanels/gotherebtn2_down.png",
+            "imageUp": "parties/161130_december/161130_partyinterfacepanels/gotherebtn2_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "plaza",
+            "name": "goThereBtn2",
+            "originX": 34.9,
+            "originY": 380.9,
+            "width": 220
+          }
+        ],
+        "images": [
+          {
+            "height": 487.05,
+            "image": "parties/161130_december/161130_partyinterfacepanels/task_bg2.png",
+            "name": "task_bg2",
+            "originX": 0.05,
+            "originY": 0.05,
+            "width": 292.15
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 124,
+            "hint_scale_text": 1.1,
+            "name": "descriptionText2",
+            "originX": 28.85,
+            "originY": 160.1,
+            "size": 18,
+            "token": "w.app.december2015.ui.plaza",
+            "width": 232.05
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText2",
+            "originX": 45.4,
+            "originY": 391,
+            "size": 24,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 199
+          }
+        ]
+      }
+    },
+    {
+      "height": 473,
+      "hint_ignoreCenter": true,
+      "name": "task1",
+      "originX": 0,
+      "originY": 0,
+      "width": 292.15,
+      "layout": {
+        "buttons": [
+          {
+            "autoClose": true,
+            "height": 64.8,
+            "imageDown": "parties/161130_december/161130_partyinterfacepanels/gotherebtn1_down.png",
+            "imageUp": "parties/161130_december/161130_partyinterfacepanels/gotherebtn1_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "beach",
+            "name": "goThereBtn1",
+            "originX": 34.7,
+            "originY": 361.3,
+            "width": 220
+          }
+        ],
+        "images": [
+          {
+            "height": 487.05,
+            "image": "parties/161130_december/161130_partyinterfacepanels/task_bg1.png",
+            "name": "task_bg1",
+            "originX": 0,
+            "originY": 0,
+            "width": 292.15
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 124,
+            "hint_scale_text": 1.1,
+            "name": "descriptionText1",
+            "originX": 28.65,
+            "originY": 140.5,
+            "size": 18,
+            "token": "w.app.december2015.ui.beach",
+            "width": 232.05
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText1",
+            "originX": 45.2,
+            "originY": 371.4,
+            "size": 24,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 199
+          }
+        ]
+      }
+    },
+    {
+      "height": 473,
+      "hint_ignoreCenter": true,
+      "name": "task0",
+      "originX": 0,
+      "originY": 0,
+      "width": 310.15,
+      "layout": {
+        "buttons": [
+          {
+            "autoClose": true,
+            "height": 64.8,
+            "imageDown": "parties/161130_december/161130_partyinterfacepanels/gotherebtn0_down.png",
+            "imageUp": "parties/161130_december/161130_partyinterfacepanels/gotherebtn0_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "forest",
+            "name": "goThereBtn0",
+            "originX": 44.45,
+            "originY": 380.8,
+            "width": 220
+          }
+        ],
+        "images": [
+          {
+            "height": 487.05,
+            "image": "parties/161130_december/161130_partyinterfacepanels/task_bg0.png",
+            "name": "task_bg0",
+            "originX": -0.15,
+            "originY": -0.05,
+            "width": 310.15
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 124,
+            "hint_scale_text": 1.1,
+            "name": "descriptionText0",
+            "originX": 38.4,
+            "originY": 160,
+            "size": 18,
+            "token": "w.app.december2015.ui.snowforts",
+            "width": 232.05
+          },
+          {
+            "align": "center",
+            "color": "#ffffff",
+            "font": "cpBurbankSmallBold",
+            "height": 35.65,
+            "name": "goThereBtnText0",
+            "originX": 54.95,
+            "originY": 390.9,
+            "size": 24,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 199
+          }
+        ]
+      }
+    }
+  ],
+  "name": "161130_partyinterfacepanels"
+}

@@ -1,0 +1,3108 @@
+{
+    "sourceHeight": 768,
+    "components": [
+        {
+            "height": 617,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 44.3,
+                        "size": "16",
+                        "color": "#61390d",
+                        "token": "iglooedit.pages_donotdeletedecember_page1.iglooedit_page01_decfurn_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 63,
+                        "name": "iglooedit_page01_decfurn_text",
+                        "width": 180,
+                        "originY": 13
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page01_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page01_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 389,
+                        "originX": 65,
+                        "originY": 88,
+                        "configurator_id": 2151,
+                        "name": "furniture_btn_2151",
+                        "width": 375,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page01",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page03_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page03_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 182,
+                        "originX": 139,
+                        "originY": 357,
+                        "configurator_id": 2145,
+                        "name": "furniture_btn_2145",
+                        "width": 249,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 220,
+                        "originX": 115,
+                        "originY": 68,
+                        "configurator_id": 2146,
+                        "name": "furniture_btn_2146",
+                        "width": 254,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page03",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page05_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page05_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 187,
+                        "originX": 278,
+                        "originY": 88,
+                        "configurator_id": 2160,
+                        "name": "furniture_btn_2160",
+                        "width": 164,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 187,
+                        "originX": 61,
+                        "originY": 114,
+                        "configurator_id": 2157,
+                        "name": "furniture_btn_2157",
+                        "width": 163,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 187,
+                        "originX": 60,
+                        "originY": 368,
+                        "configurator_id": 2158,
+                        "name": "furniture_btn_2158",
+                        "width": 164,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 220,
+                        "originX": 278,
+                        "originY": 333,
+                        "configurator_id": 2159,
+                        "name": "furniture_btn_2159",
+                        "width": 164,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page05",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page07_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page07_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 288,
+                        "originX": 105,
+                        "originY": 135,
+                        "configurator_id": 932,
+                        "name": "furniture_btn_2135",
+                        "width": 286,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page07",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page09_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page09_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 328,
+                        "originX": 45,
+                        "originY": 143,
+                        "configurator_id": 935,
+                        "name": "furniture_btn_935",
+                        "width": 174,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 366,
+                        "originX": 253,
+                        "originY": 105,
+                        "configurator_id": 931,
+                        "name": "furniture_btn_931",
+                        "width": 190,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page09",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 44.3,
+                        "size": "16",
+                        "color": "#61390d",
+                        "token": "iglooedit.pages_donotdeletenovember_page1.iglooedit_page01_novfurn_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 63,
+                        "name": "iglooedit_page01_novfurn_text",
+                        "width": 180,
+                        "originY": 13
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page11_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page11_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 453,
+                        "originX": 70,
+                        "originY": 103,
+                        "configurator_id": 2135,
+                        "name": "furniture_btn_2135",
+                        "width": 310,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page11",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page13_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page13_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 149,
+                        "originX": 70,
+                        "originY": 391,
+                        "configurator_id": 2139,
+                        "name": "btn_2139",
+                        "width": 327,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 162,
+                        "originX": 59,
+                        "originY": 129,
+                        "configurator_id": 2141,
+                        "name": "btn_2141",
+                        "width": 346,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page13",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page15_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page15_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 310,
+                        "originX": 64,
+                        "originY": 132,
+                        "configurator_id": 922,
+                        "name": "btn_922",
+                        "width": 362,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page15",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page17_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page17_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 108,
+                        "originX": 286,
+                        "originY": 383,
+                        "configurator_id": 921,
+                        "name": "btn_921",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 183,
+                        "originX": 286,
+                        "originY": 73,
+                        "configurator_id": 919,
+                        "name": "btn_919",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 168,
+                        "originX": 68,
+                        "originY": 93,
+                        "configurator_id": 918,
+                        "name": "btn_918",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 185,
+                        "originX": 68,
+                        "originY": 335,
+                        "configurator_id": 452,
+                        "name": "btn_452",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page17",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "left",
+                        "height": 44.3,
+                        "size": "16",
+                        "color": "#61390d",
+                        "token": "iglooedit.pages_donotdeleteoctober_page1.iglooedit_page01_untiljan7_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 63,
+                        "name": "iglooedit_page01_untiljan7_text",
+                        "width": 180,
+                        "originY": 13
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page19_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page19_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 139,
+                        "originX": 101,
+                        "originY": 360,
+                        "configurator_id": 2110,
+                        "name": "abandonedminewall_btn",
+                        "width": 288,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 154,
+                        "originX": 89,
+                        "originY": 100,
+                        "configurator_id": 2106,
+                        "name": "mysteriousmist_btn",
+                        "width": 322,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page19",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page21_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page21_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 241,
+                        "originX": 89,
+                        "originY": 148,
+                        "configurator_id": 2111,
+                        "name": "abandonedmineentrance_btn",
+                        "width": 300,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page21",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page23_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page23_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 290,
+                        "originX": 104,
+                        "originY": 139,
+                        "configurator_id": 2112,
+                        "name": "graveyardplot_btn",
+                        "width": 295,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page23",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page25_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page25_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 164,
+                        "originX": 80,
+                        "originY": 350,
+                        "configurator_id": 2120,
+                        "name": "graveyardfence_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 168,
+                        "originX": 285,
+                        "originY": 100,
+                        "configurator_id": 2119,
+                        "name": "graveyardgate_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 164,
+                        "originX": 80,
+                        "originY": 104,
+                        "configurator_id": 2118,
+                        "name": "lazybones_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 182,
+                        "originX": 285,
+                        "originY": 332,
+                        "configurator_id": 2122,
+                        "name": "hauntedhousewall_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page25",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page27_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page27_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 176,
+                        "originX": 126,
+                        "originY": 362,
+                        "configurator_id": 2089,
+                        "name": "gnarledtree_btn",
+                        "width": 266,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 162,
+                        "originX": 77,
+                        "originY": 119,
+                        "configurator_id": 2090,
+                        "name": "eeriecave_btn",
+                        "width": 344,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page27",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page29_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page29_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 143,
+                        "originX": 56,
+                        "originY": 390,
+                        "configurator_id": 2093,
+                        "name": "garlandofsweets_btn",
+                        "width": 189,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 121,
+                        "originX": 283,
+                        "originY": 145,
+                        "configurator_id": 2099,
+                        "name": "batdecal_btn",
+                        "width": 155,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 117,
+                        "originX": 58,
+                        "originY": 149,
+                        "configurator_id": 2098,
+                        "name": "battygarland_btn",
+                        "width": 182,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 158,
+                        "originX": 260,
+                        "originY": 373,
+                        "configurator_id": 2094,
+                        "name": "ghostgarland_btn",
+                        "width": 190,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page29",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page31_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page31_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 179,
+                        "originX": 84,
+                        "originY": 342,
+                        "configurator_id": 906,
+                        "name": "gothiccandleholder_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 144,
+                        "originX": 293,
+                        "originY": 114,
+                        "configurator_id": 905,
+                        "name": "shadylamp_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 148,
+                        "originX": 88,
+                        "originY": 110,
+                        "configurator_id": 904,
+                        "name": "ogreottoman_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 160,
+                        "originX": 293,
+                        "originY": 361,
+                        "configurator_id": 907,
+                        "name": "cursedvolume_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page31",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page33_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page33_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 139,
+                        "originX": 75,
+                        "originY": 399,
+                        "configurator_id": 784,
+                        "name": "yellowpaperlantern_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 152,
+                        "originX": 280,
+                        "originY": 83,
+                        "configurator_id": 782,
+                        "name": "bluepaperlantern_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 158,
+                        "originX": 69,
+                        "originY": 79,
+                        "configurator_id": 785,
+                        "name": "purplepaperlantern_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 147,
+                        "originX": 281,
+                        "originY": 392,
+                        "configurator_id": 775,
+                        "name": "greenpaperlantern_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 136,
+                        "originX": 173,
+                        "originY": 247,
+                        "configurator_id": 783,
+                        "name": "redpaperlantern_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page33",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 25.15,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page19.iglooedit_page17_drkstonetile_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 204,
+                        "name": "iglooedit_page17_drkstonetile_text",
+                        "width": 252,
+                        "originY": 147
+                    },
+                    {
+                        "align": "center",
+                        "height": 25.15,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page19.iglooedit_page17_wovenricemat_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 196,
+                        "name": "iglooedit_page17_wovenricemat_text",
+                        "width": 265,
+                        "originY": 421
+                    },
+                    {
+                        "align": "left",
+                        "height": 44.3,
+                        "size": "16",
+                        "color": "#61390d",
+                        "token": "iglooedit.pages_donotdeletecatalog_page19.iglooedit_page29_sept_iglooflooring_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 65,
+                        "name": "iglooedit_page29_sept_iglooflooring_text",
+                        "width": 168.95,
+                        "originY": 10
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page35_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page35_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 63,
+                        "originX": 249,
+                        "originY": 176,
+                        "configurator_id": 16,
+                        "name": "drk_stone_tile_iglooedit",
+                        "width": 165,
+                        "configurator_category": "igloo_floor"
+                    },
+                    {
+                        "height": 63,
+                        "originX": 249,
+                        "originY": 446,
+                        "configurator_id": 23,
+                        "name": "woven_rice_mat_iglooedit",
+                        "width": 165,
+                        "configurator_category": "igloo_floor"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page35",
+            "width": 497,
+            "originY": 81
+        },
+        {
+            "height": 617,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 25.15,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page21.iglooedit_page19_blkcarpet_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 212,
+                        "name": "iglooedit_page19_blkcarpet_text",
+                        "width": 247,
+                        "originY": 472
+                    },
+                    {
+                        "align": "center",
+                        "height": 25.15,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page21.iglooedit_page19_burgcarpet_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 209,
+                        "name": "iglooedit_page19_burgcarpet_text",
+                        "width": 249,
+                        "originY": 98
+                    },
+                    {
+                        "align": "center",
+                        "height": 25.15,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page21.iglooedit_page19_mapcarpet_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 203,
+                        "name": "iglooedit_page19_mapcarpet_text",
+                        "width": 256,
+                        "originY": 281
+                    },
+                    {
+                        "align": "left",
+                        "height": 44.3,
+                        "size": "16",
+                        "color": "#61390d",
+                        "token": "iglooedit.pages_donotdeletecatalog_page21.iglooedit_page31_sept_iglooflooring_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 65,
+                        "name": "iglooedit_page31_sept_iglooflooring_text",
+                        "width": 168.95,
+                        "originY": 10
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page37_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page37_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 63,
+                        "originX": 238,
+                        "originY": 126,
+                        "configurator_id": 4,
+                        "name": "burg_carpet_iglooedit",
+                        "width": 195,
+                        "configurator_category": "igloo_floor"
+                    },
+                    {
+                        "height": 63,
+                        "originX": 241,
+                        "originY": 310,
+                        "configurator_id": 2,
+                        "name": "map_hardwood_iglooedit",
+                        "width": 189,
+                        "configurator_category": "igloo_floor"
+                    },
+                    {
+                        "height": 63,
+                        "originX": 240,
+                        "originY": 497,
+                        "configurator_id": 15,
+                        "name": "blk_carpet_iglooedit",
+                        "width": 191,
+                        "configurator_category": "igloo_floor"
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_page37",
+            "width": 497,
+            "originY": 81
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_bc_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_bc_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ]
+            },
+            "originX": 15,
+            "name": "iglooedit_bc",
+            "width": 497,
+            "originY": 81
+        },
+        {
+            "height": 618,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 62.2,
+                        "size": "36",
+                        "color": "#ffffff",
+                        "token": "iglooedit.pages_donotdeletecatalog_fc.iglooedit_logo_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 12,
+                        "name": "iglooedit_logo_text",
+                        "width": 471,
+                        "originY": 41
+                    },
+                    {
+                        "align": "center",
+                        "height": 36.9,
+                        "size": "25",
+                        "color": "#ffffff",
+                        "token": "iglooedit.pages_donotdeletecatalog_fc.iglooedit_catalog_dec2013_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 104.95000000000005,
+                        "name": "iglooedit_catalog_dec2013_text",
+                        "width": 377.05,
+                        "originY": 81
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_fc_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_fc_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ]
+            },
+            "originX": 511,
+            "name": "iglooedit_fc",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page02_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page02_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 197,
+                        "originX": 50,
+                        "originY": 87,
+                        "configurator_id": 2147,
+                        "name": "btn_2147",
+                        "width": 183,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 200,
+                        "originX": 267,
+                        "originY": 86,
+                        "configurator_id": 2148,
+                        "name": "btn_2148",
+                        "width": 177,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 167,
+                        "originX": 45,
+                        "originY": 356,
+                        "configurator_id": 2150,
+                        "name": "btn_2150",
+                        "width": 190,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 178,
+                        "originX": 266,
+                        "originY": 351,
+                        "configurator_id": 2152,
+                        "name": "btn_2152",
+                        "width": 184,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page02",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page04_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page04_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 159,
+                        "originX": 76,
+                        "originY": 108,
+                        "configurator_id": 2154,
+                        "name": "btn_2154",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 156,
+                        "originX": 296,
+                        "originY": 112,
+                        "configurator_id": 2153,
+                        "name": "btn_2153",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 161,
+                        "originX": 70,
+                        "originY": 367,
+                        "configurator_id": 2155,
+                        "name": "btn_2155",
+                        "width": 137,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 160,
+                        "originX": 290,
+                        "originY": 367,
+                        "configurator_id": 2156,
+                        "name": "btn_2156",
+                        "width": 137,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page04",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page06_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page06_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 339,
+                        "originX": 160,
+                        "originY": 132,
+                        "configurator_id": 2149,
+                        "name": "btn_2149",
+                        "width": 171,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page06",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page08_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page08_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 225,
+                        "originX": 52,
+                        "originY": 120,
+                        "configurator_id": 933,
+                        "name": "btn_933",
+                        "width": 179,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 273,
+                        "originX": 280,
+                        "originY": 74,
+                        "configurator_id": 934,
+                        "name": "btn_934",
+                        "width": 162,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 109,
+                        "originX": 69,
+                        "originY": 426,
+                        "configurator_id": 659,
+                        "name": "btn_659",
+                        "width": 164,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 104,
+                        "originX": 292,
+                        "originY": 423,
+                        "configurator_id": 134,
+                        "name": "btn_134",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page08",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page10_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page10_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 364,
+                        "originX": 49,
+                        "originY": 112,
+                        "configurator_id": 930,
+                        "name": "btn_930",
+                        "width": 193,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 364,
+                        "originX": 266,
+                        "originY": 112,
+                        "configurator_id": 929,
+                        "name": "btn_929",
+                        "width": 194,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page10",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page12_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page12_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 185,
+                        "originX": 59,
+                        "originY": 80,
+                        "configurator_id": 2126,
+                        "name": "btn_2126",
+                        "width": 177,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 174,
+                        "originX": 305,
+                        "originY": 93,
+                        "configurator_id": 2140,
+                        "name": "btn_2140",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 148,
+                        "originX": 78,
+                        "originY": 363,
+                        "configurator_id": 2136,
+                        "name": "btn_2136",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 158,
+                        "originX": 301,
+                        "originY": 359,
+                        "configurator_id": 2138,
+                        "name": "btn_2138",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page12",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page14_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page14_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 257,
+                        "originX": 42,
+                        "originY": 45,
+                        "configurator_id": 2137,
+                        "name": "btn_2137",
+                        "width": 198,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 235,
+                        "originX": 267,
+                        "originY": 66,
+                        "configurator_id": 2144,
+                        "name": "btn_2144",
+                        "width": 191,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 217,
+                        "originX": 78,
+                        "originY": 336,
+                        "configurator_id": 2143,
+                        "name": "btn_2143",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 215,
+                        "originX": 299,
+                        "originY": 337,
+                        "configurator_id": 2142,
+                        "name": "btn_2142",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page14",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page16_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page16_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 171,
+                        "originX": 95,
+                        "originY": 91,
+                        "configurator_id": 917,
+                        "name": "btn_917",
+                        "width": 288,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 81,
+                        "originX": 103,
+                        "originY": 449,
+                        "configurator_id": 916,
+                        "name": "btn_916",
+                        "width": 311,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 83,
+                        "originX": 163,
+                        "originY": 324,
+                        "configurator_id": 915,
+                        "name": "btn_915",
+                        "width": 190,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page16",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page18_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page18_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 141,
+                        "originX": 62,
+                        "originY": 95,
+                        "configurator_id": 758,
+                        "name": "btn_758",
+                        "width": 378,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 200,
+                        "originX": 73,
+                        "originY": 304,
+                        "configurator_id": 597,
+                        "name": "btn_597",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 111,
+                        "originX": 294,
+                        "originY": 383,
+                        "configurator_id": 920,
+                        "name": "btn_920",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page18",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page20_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page20_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 124,
+                        "originX": 73,
+                        "originY": 119,
+                        "configurator_id": 2105,
+                        "name": "goblineye_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 133,
+                        "originX": 295,
+                        "originY": 110,
+                        "configurator_id": 2107,
+                        "name": "glowingcauldron_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 135,
+                        "originX": 79,
+                        "originY": 348,
+                        "configurator_id": 2109,
+                        "name": "gazingcrystal_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 134,
+                        "originX": 295,
+                        "originY": 349,
+                        "configurator_id": 2103,
+                        "name": "wallwebbing_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 509,
+            "name": "iglooedit_page20",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 618,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_page22_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page22_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 168,
+                        "originX": 74,
+                        "originY": 114,
+                        "configurator_id": 2104,
+                        "name": "decrepitchandelier_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 207,
+                        "originX": 277,
+                        "originY": 73,
+                        "configurator_id": 2116,
+                        "name": "slimytentacles_btn",
+                        "width": 171,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 158,
+                        "originX": 65,
+                        "originY": 349,
+                        "configurator_id": 2108,
+                        "name": "purplepit_btn",
+                        "width": 149,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 113,
+                        "originX": 294,
+                        "originY": 377,
+                        "configurator_id": 2113,
+                        "name": "minighost_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 510,
+            "name": "iglooedit_page22",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 618,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_page24_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page24_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 101,
+                        "originX": 138,
+                        "originY": 92,
+                        "configurator_id": 2124,
+                        "name": "thecountscouch_btn",
+                        "width": 242,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 92,
+                        "originX": 132,
+                        "originY": 259,
+                        "configurator_id": 2117,
+                        "name": "bonefence_btn",
+                        "width": 244,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 69,
+                        "originX": 155,
+                        "originY": 445,
+                        "configurator_id": 2115,
+                        "name": "candycauldron_btn",
+                        "width": 215,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 510,
+            "name": "iglooedit_page24",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 618,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_page26_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page26_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 284,
+                        "originX": 120,
+                        "originY": 150,
+                        "configurator_id": 2121,
+                        "name": "hauntedhouseentrance_btn",
+                        "width": 263,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 510,
+            "name": "iglooedit_page26",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 618,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_page28_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page28_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 95,
+                        "originX": 125,
+                        "originY": 273,
+                        "configurator_id": 2087,
+                        "name": "stonegatepost_btn",
+                        "width": 257,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 88,
+                        "originX": 139,
+                        "originY": 91,
+                        "configurator_id": 2088,
+                        "name": "coffincabinet_btn",
+                        "width": 225,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 107,
+                        "originX": 120,
+                        "originY": 428,
+                        "configurator_id": 2092,
+                        "name": "ghastlywindow_btn",
+                        "width": 266,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 510,
+            "name": "iglooedit_page28",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 618,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_page30_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page30_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 165,
+                        "originX": 81,
+                        "originY": 114,
+                        "configurator_id": 2102,
+                        "name": "scarylanternlight_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 155,
+                        "originX": 284,
+                        "originY": 126,
+                        "configurator_id": 2095,
+                        "name": "jackolanterngarland_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 116,
+                        "originX": 74,
+                        "originY": 399,
+                        "configurator_id": 2100,
+                        "name": "neonbat_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 141,
+                        "originX": 289,
+                        "originY": 374,
+                        "configurator_id": 2096,
+                        "name": "candygarland_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 510,
+            "name": "iglooedit_page30",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 618,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_page32_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page32_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 162,
+                        "originX": 145,
+                        "originY": 108,
+                        "configurator_id": 912,
+                        "name": "ornatetombstone_btn",
+                        "width": 239,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 124,
+                        "originX": 90,
+                        "originY": 381,
+                        "configurator_id": 908,
+                        "name": "fullmoon_btn",
+                        "width": 284,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 510,
+            "name": "iglooedit_page32",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 618,
+            "layout": {
+                "images": [
+                    {
+                        "height": 618,
+                        "image": "catalog/iglooedit/iglooedit_page34_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page34_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 201,
+                        "originX": 285,
+                        "originY": 92,
+                        "configurator_id": 719,
+                        "name": "laserlights_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 196,
+                        "originX": 80,
+                        "originY": 353,
+                        "configurator_id": 827,
+                        "name": "laughinglantern_btn",
+                        "width": 130,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 202,
+                        "originX": 67,
+                        "originY": 91,
+                        "configurator_id": 316,
+                        "name": "lanterns_btn",
+                        "width": 156,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 201,
+                        "originX": 289,
+                        "originY": 348,
+                        "configurator_id": 829,
+                        "name": "cheekylantern_btn",
+                        "width": 131,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 510,
+            "name": "iglooedit_page34",
+            "width": 497,
+            "originY": 80
+        },
+        {
+            "height": 617,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 47.3,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page20.iglooedit_page18_sunskyflr_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 201.1,
+                        "name": "iglooedit_page18_sunskyflr_text",
+                        "width": 256.95,
+                        "originY": 427
+                    },
+                    {
+                        "align": "center",
+                        "height": 25.15,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page20.iglooedit_page18_bluturf_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 209.1,
+                        "name": "iglooedit_page18_bluturf_text",
+                        "width": 255.95,
+                        "originY": 267
+                    },
+                    {
+                        "align": "center",
+                        "height": 47.3,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page20.iglooedit_page18_icefishdec_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 210.1,
+                        "name": "iglooedit_page18_icefishdec_text",
+                        "width": 250.95,
+                        "originY": 45
+                    },
+                    {
+                        "align": "center",
+                        "height": 43.4,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page20.iglooedit_page18_furnitem_text",
+                        "font": "cpBurbankSmall",
+                        "originX": 206.1,
+                        "name": "iglooedit_page18_furnitem_text",
+                        "width": 265.95,
+                        "originY": 155
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page36_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page36_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 63,
+                        "originX": 256,
+                        "originY": 92,
+                        "configurator_id": 607,
+                        "name": "ice_fishing_decal_iglooedit",
+                        "width": 165,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 63,
+                        "originX": 257,
+                        "originY": 290,
+                        "configurator_id": 11,
+                        "name": "blue_turf_iglooedit",
+                        "width": 165,
+                        "configurator_category": "igloo_floor"
+                    },
+                    {
+                        "height": 63,
+                        "originX": 256,
+                        "originY": 475,
+                        "configurator_id": 19,
+                        "name": "sunny_sky_flr_iglooedit",
+                        "width": 165,
+                        "configurator_category": "igloo_floor"
+                    }
+                ]
+            },
+            "originX": 508,
+            "name": "iglooedit_page36",
+            "width": 497,
+            "originY": 81
+        },
+        {
+            "height": 617,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 25.15,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page22.iglooedit_page20_tertile_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 215,
+                        "name": "iglooedit_page20_tertile_text",
+                        "width": 240.95,
+                        "originY": 123
+                    },
+                    {
+                        "align": "center",
+                        "height": 26.35,
+                        "size": "16",
+                        "color": "#000000",
+                        "token": "iglooedit.pages_donotdeletecatalog_page22.iglooedit_page20_danceflr_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 218,
+                        "name": "iglooedit_page20_danceflr_text",
+                        "width": 232.95,
+                        "originY": 427
+                    }
+                ],
+                "images": [
+                    {
+                        "height": 617,
+                        "image": "catalog/iglooedit/iglooedit_page38_bg.png",
+                        "originX": 0,
+                        "name": "iglooedit_page38_bg",
+                        "width": 497,
+                        "originY": 0
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 63,
+                        "originX": 229,
+                        "originY": 148,
+                        "configurator_id": 1,
+                        "name": "ter_tile_iglooedit",
+                        "width": 192,
+                        "configurator_category": "igloo_floor"
+                    },
+                    {
+                        "height": 63,
+                        "originX": 232,
+                        "originY": 448,
+                        "configurator_id": 7,
+                        "name": "dance_flr_iglooedit",
+                        "width": 191,
+                        "configurator_category": "igloo_floor"
+                    }
+                ]
+            },
+            "originX": 511,
+            "name": "iglooedit_page38",
+            "width": 497,
+            "originY": 81
+        }
+    ],
+    "layout": {
+        "labels": [
+            {
+                "align": "center",
+                "height": 29.85,
+                "size": "20",
+                "color": "#6a4e27",
+                "token": "iglooedit.catalog_header.iglooedit_text",
+                "font": "cpBurbankSmallBold",
+                "originX": 133,
+                "name": "iglooedit_text",
+                "width": 273.8,
+                "originY": 41
+            }
+        ],
+        "frames": [
+            {
+                "height": 618,
+                "originX": 15,
+                "name": "iglooedit",
+                "width": 993,
+                "originY": 81
+            }
+        ]
+    },
+    "dynamic": {
+        "images": [
+            {
+                "height": 48,
+                "image": "catalog/iglooedit/iglooedit_icon.png",
+                "originX": 87,
+                "name": "iglooedit_icon",
+                "width": 56,
+                "originY": 36
+            }
+        ]
+    },
+    "configurator": [
+        {
+            "cost": "200",
+            "layer": "",
+            "is_member": "true",
+            "label": "Railroad Crossing Sign",
+            "id": "2151",
+            "prompt": "Railroad Crossing Sign",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "",
+            "is_member": "true",
+            "label": "Candy Cane Lantern",
+            "id": "2145",
+            "prompt": "Candy Cane Lantern",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "250",
+            "layer": "",
+            "is_member": "true",
+            "label": "Holiday Station Clock",
+            "id": "2146",
+            "prompt": "Holiday Station Clock",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "75",
+            "layer": "",
+            "is_member": "true",
+            "label": "Newsstand",
+            "id": "2160",
+            "prompt": "Newsstand",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "75",
+            "layer": "",
+            "is_member": "true",
+            "label": "Train Car Present",
+            "id": "2157",
+            "prompt": "Train Car Present",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "",
+            "is_member": "true",
+            "label": "Train Engine Present",
+            "id": "2158",
+            "prompt": "Train Engine Present",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "75",
+            "layer": "",
+            "is_member": "true",
+            "label": "Station Bench",
+            "id": "2159",
+            "prompt": "Station Bench",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "700",
+            "layer": "",
+            "is_member": "true",
+            "label": "Tinker Train Engine",
+            "id": "932",
+            "prompt": "Tinker Train Engine",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "500",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Holiday Fireplace",
+            "id": "935",
+            "prompt": "Holiday Fireplace",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "800",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Cozy Blue Door",
+            "id": "931",
+            "prompt": "Cozy Blue Door",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Tall Snowy Tree",
+            "id": "2135",
+            "prompt": "Tall Snowy Tree",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Frozen Ledge",
+            "id": "2139",
+            "prompt": "Frozen Ledge",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "300",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Medic Tent",
+            "id": "2141",
+            "prompt": "Medic Tent",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "900",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Spy Car",
+            "id": "922",
+            "prompt": "Spy Car",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Paw Print",
+            "id": "921",
+            "prompt": "Paw Print",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "700",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Containment Cell",
+            "id": "919",
+            "prompt": "Containment Cell",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "450",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Safe",
+            "id": "918",
+            "prompt": "Safe",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "550",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Plasma Ball",
+            "id": "452",
+            "prompt": "Plasma Ball",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Abandoned Mine Wall",
+            "id": "2110",
+            "prompt": "Abandoned Mine Wall",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Mysterious Mist",
+            "id": "2106",
+            "prompt": "Mysterious Mist",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Abandoned Mine Entrance",
+            "id": "2111",
+            "prompt": "Abandoned Mine Entrance",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Graveyard Plot",
+            "id": "2112",
+            "prompt": "Graveyard Plot",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Graveyard Fence",
+            "id": "2120",
+            "prompt": "Graveyard Fence",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Graveyard Gate",
+            "id": "2119",
+            "prompt": "Graveyard Gate",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Lazy Bones",
+            "id": "2118",
+            "prompt": "Lazy Bones",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Haunted House Wall",
+            "id": "2122",
+            "prompt": "Haunted House Wall",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Gnarled Tree",
+            "id": "2089",
+            "prompt": "Gnarled Tree",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Eerie Cave",
+            "id": "2090",
+            "prompt": "Eerie Cave",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Garland of Sweets",
+            "id": "2093",
+            "prompt": "Garland of Sweets",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Bat Decal",
+            "id": "2099",
+            "prompt": "Bat Decal",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Batty Garland",
+            "id": "2098",
+            "prompt": "Batty Garland",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Ghost Garland",
+            "id": "2094",
+            "prompt": "Ghost Garland",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Gothic Candle Holder",
+            "id": "906",
+            "prompt": "Gothic Candle Holder",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Shady Lamp",
+            "id": "905",
+            "prompt": "Shady Lamp",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "300",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Ogre Ottoman",
+            "id": "904",
+            "prompt": "Ogre Ottoman",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Cursed Volume",
+            "id": "907",
+            "prompt": "Cursed Volume",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "30",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Purple Paper Lantern",
+            "id": "784",
+            "prompt": "Yellow Paper Lantern",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "30",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Blue Paper lantern",
+            "id": "782",
+            "prompt": "Blue Paper lantern",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "30",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Purple Paper Lantern",
+            "id": "785",
+            "prompt": "Purple Paper Lantern",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "30",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Green Paper Lantern",
+            "id": "775",
+            "prompt": "Green Paper Lantern",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "30",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Red Paper Lantern",
+            "id": "783",
+            "prompt": "Red Paper Lantern",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "800",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Dark Stone Tile",
+            "id": "16",
+            "prompt": "Dark Stone Tile",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "750",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Woven Rice Mat",
+            "id": "23",
+            "prompt": "Woven Rice Mat",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "530",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Burgundy Carpet",
+            "id": "4",
+            "prompt": "Burgundy Carpet",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "620",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Maple Hardwood",
+            "id": "2",
+            "prompt": "Maple Hardwood",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "530",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Black Carpet",
+            "id": "15",
+            "prompt": "Black Carpet",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "50",
+            "layer": "",
+            "is_member": "true",
+            "label": "Railroad Corner",
+            "id": "2147",
+            "prompt": "Railroad Corner",
+            "type": "3",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "",
+            "is_member": "true",
+            "label": "Railroad Crossing",
+            "id": "2148",
+            "prompt": "Railroad Crossing",
+            "type": "3",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Railroad Piece",
+            "id": "2150",
+            "prompt": "Railroad Piece",
+            "type": "3",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "",
+            "is_member": "true",
+            "label": "Railroad Intersection",
+            "id": "2152",
+            "prompt": "Railroad Intersection",
+            "type": "3",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Luggage Case",
+            "id": "2154",
+            "prompt": "Luggage Case",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "",
+            "is_member": "true",
+            "label": "Handbag",
+            "id": "2153",
+            "prompt": "Handbag",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "",
+            "is_member": "true",
+            "label": "Holiday Centerpiece",
+            "id": "2155",
+            "prompt": "Holiday Centerpiece",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "",
+            "is_member": "true",
+            "label": "Holiday Wreath",
+            "id": "2156",
+            "prompt": "Holiday Wreath",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "",
+            "is_member": "true",
+            "label": "Train Crossing Sign",
+            "id": "2149",
+            "prompt": "Train Crossing Sign",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "350",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Tinker Train Car",
+            "id": "933",
+            "prompt": "Tinker Train Car",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "300",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Holly Jolly Tree",
+            "id": "934",
+            "prompt": "Holly Jolly Tree",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Stockings",
+            "id": "659",
+            "prompt": "Stockings",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "30",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Holiday Lights",
+            "id": "134",
+            "prompt": "Holiday Lights",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "800",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Cozy Red House",
+            "id": "930",
+            "prompt": "Cozy Red House",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "800",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Cozy Green House",
+            "id": "929",
+            "prompt": "Cozy Green House",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "250",
+            "layer": "0",
+            "is_member": "true",
+            "label": "River Pontoon Boat",
+            "id": "2126",
+            "prompt": "River Pontoon Boat",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Hot n'Cold Crater",
+            "id": "2140",
+            "prompt": "Hot n'Cold Crater",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Puffle Kennel",
+            "id": "2136",
+            "prompt": "Puffle Kennel",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "0",
+            "label": "River's Edge",
+            "id": "2138",
+            "prompt": "River's Edge",
+            "type": "3",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Rope Climbing Wall",
+            "id": "2137",
+            "prompt": "Rope Climbing Wall",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "300",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Log Cabin",
+            "id": "2144",
+            "prompt": "Log Cabin",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Wooden Post",
+            "id": "2143",
+            "prompt": "Wooden Post",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Log Wall",
+            "id": "2142",
+            "prompt": "Log Wall",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "600",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Cardboard Herbert",
+            "id": "917",
+            "prompt": "Cardboard Herbert",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "300",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Long Security Laser",
+            "id": "916",
+            "prompt": "Long Security Laser",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Short Security Laser",
+            "id": "915",
+            "prompt": "Short Security Laser",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "700",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Boss Desk",
+            "id": "758",
+            "prompt": "Boss Desk",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Rosewood Chair",
+            "id": "597",
+            "prompt": "Rosewood Chair",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "0",
+            "label": "Emergency Light",
+            "id": "920",
+            "prompt": "Emergency Light",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Goblin Eye",
+            "id": "2105",
+            "prompt": "Goblin Eye",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Glowing Cauldron",
+            "id": "2107",
+            "prompt": "Glowing Cauldron",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Gazing Crystal",
+            "id": "2109",
+            "prompt": "Gazing Crystal",
+            "type": "0",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Wall Webbing",
+            "id": "2103",
+            "prompt": "Wall Webbing",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Decrepit Chandelier",
+            "id": "2104",
+            "prompt": "Decrepit Chandelier",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Slimy Tentacles",
+            "id": "2116",
+            "prompt": "Slimy Tentacles",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Purple Pit",
+            "id": "2108",
+            "prompt": "Purple Pit",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Mini Ghost",
+            "id": "2113",
+            "prompt": "Mini Ghost",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "The Counts Couch",
+            "id": "2124",
+            "prompt": "The Counts Couch",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Bone Fence",
+            "id": "2117",
+            "prompt": "Bone Fence",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Candy Cauldron",
+            "id": "2115",
+            "prompt": "Candy Cauldron",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "150",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Haunted House Entrance",
+            "id": "2121",
+            "prompt": "Haunted House Entrance",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Stone Gatepost",
+            "id": "2087",
+            "prompt": "Stone Gatepost",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Coffin Cabinet",
+            "id": "2088",
+            "prompt": "Coffin Cabinet",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "100",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Ghastly Window",
+            "id": "2092",
+            "prompt": "Ghastly Window",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Scary Lantern Light",
+            "id": "2102",
+            "prompt": "Scary Lantern Light",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Jack-O-Lantern Garland",
+            "id": "2095",
+            "prompt": "Jack-O-Lantern Garland",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Neon Bat",
+            "id": "2100",
+            "prompt": "Neon Bat",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Candy Garland",
+            "id": "2096",
+            "prompt": "Candy Garland",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "200",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Ornate Tombstone",
+            "id": "912",
+            "prompt": "Ornate Tombstone",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "250",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Full Moon",
+            "id": "908",
+            "prompt": "Full Moon",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "145",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Laser Light",
+            "id": "719",
+            "prompt": "Laser Light",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "175",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Laughing Lantern",
+            "id": "827",
+            "prompt": "Laughing Lantern",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "175",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Lanterns",
+            "id": "316",
+            "prompt": "Lanterns",
+            "type": "2",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "175",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Cheeky Lantern",
+            "id": "829",
+            "prompt": "Cheeky Lantern",
+            "type": "1",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "50",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Ice Fishing Decal",
+            "id": "607",
+            "prompt": "Ice Fishing Decal",
+            "type": "3",
+            "category": "furniture_item"
+        },
+        {
+            "cost": "530",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Blue Turf",
+            "id": "11",
+            "prompt": "Blue Turf",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "530",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Sunny Sky Floor",
+            "id": "19",
+            "prompt": "Sunny Sky Floor",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "680",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Terracotta Tile",
+            "id": "1",
+            "prompt": "Terracotta Tile",
+            "type": "0",
+            "category": "igloo_floor"
+        },
+        {
+            "cost": "1000",
+            "layer": "0",
+            "is_member": "true",
+            "label": "Dance Floor",
+            "id": "7",
+            "prompt": "Dance Floor",
+            "type": "0",
+            "category": "igloo_floor"
+        }
+    ],
+    "sourceWidth": 1024
+}

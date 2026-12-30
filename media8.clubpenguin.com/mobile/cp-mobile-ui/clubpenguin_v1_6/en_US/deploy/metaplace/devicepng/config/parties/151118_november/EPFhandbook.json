@@ -1,0 +1,1488 @@
+{
+    "components": [
+        {
+            "height": 682,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 682,
+                        "image": "parties/151118_november/EPFhandbook/pageclosebg.png",
+                        "name": "pageCloseBg",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 564.2
+                    }
+                ]
+            },
+            "name": "task20",
+            "originX": 439.7,
+            "originY": 41.7,
+            "width": 564.2
+        },
+        {
+            "height": 690,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 690,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage18.png",
+                        "name": "backgroundPage18",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 1007.65
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaBoldItal",
+                        "height": 44,
+                        "name": "page18_subheader",
+                        "originX": 60,
+                        "originY": 152,
+                        "size": 24,
+                        "token": "epfhandbook_page18_subheader",
+                        "width": 373.95
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 43,
+                        "name": "page18_header",
+                        "originX": 58,
+                        "originY": 76,
+                        "size": 30,
+                        "token": "epfhandbook_classes_header",
+                        "width": 328.05
+                    },
+                    {
+                        "align": "center",
+                        "color": "#a6270f",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 64.9,
+                        "name": "page18_classifiedText",
+                        "originX": 540.95,
+                        "originY": 17.15,
+                        "size": 46,
+                        "token": "epfhandbook_classified_text",
+                        "width": 363
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page18_text1",
+                        "originX": 80,
+                        "originY": 240.55,
+                        "size": 22,
+                        "token": "epfhandbook_page18_text1",
+                        "width": 364
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 256,
+                        "name": "page18_text2",
+                        "originX": 80,
+                        "originY": 290,
+                        "size": 18,
+                        "token": "epfhandbook_page18_text2",
+                        "width": 364
+                    }
+                ]
+            },
+            "name": "task19",
+            "originX": 17,
+            "originY": 44,
+            "width": 1007.65
+        },
+        {
+            "height": 690,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 690,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage17.png",
+                        "name": "backgroundPage17",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 1007.65
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaBoldItal",
+                        "height": 43,
+                        "name": "page17_subheader",
+                        "originX": 60,
+                        "originY": 152,
+                        "size": 24,
+                        "token": "epfhandbook_page17_subheader",
+                        "width": 380
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 43,
+                        "name": "page17_header",
+                        "originX": 58,
+                        "originY": 76,
+                        "size": 30,
+                        "token": "epfhandbook_classes_header",
+                        "width": 328.05
+                    },
+                    {
+                        "align": "center",
+                        "color": "#a6270f",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 64.9,
+                        "name": "page17_classifiedText",
+                        "originX": 540.95,
+                        "originY": 17.15,
+                        "size": 46,
+                        "token": "epfhandbook_classified_text",
+                        "width": 363
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 64,
+                        "name": "page17_text1",
+                        "originX": 80,
+                        "originY": 240,
+                        "size": 22,
+                        "token": "epfhandbook_page17_text1",
+                        "width": 364
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 256,
+                        "name": "page17_text2",
+                        "originX": 80,
+                        "originY": 316,
+                        "size": 18,
+                        "token": "epfhandbook_page17_text2",
+                        "width": 364
+                    }
+                ]
+            },
+            "name": "task18",
+            "originX": 17,
+            "originY": 44,
+            "width": 1007.65
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage16.png",
+                        "name": "backgroundPage16",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaBoldItal",
+                        "height": 44,
+                        "name": "page16_subheader",
+                        "originX": 60,
+                        "originY": 152,
+                        "size": 24,
+                        "token": "epfhandbook_page16_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 43,
+                        "name": "page16_header",
+                        "originX": 60,
+                        "originY": 76,
+                        "size": 30,
+                        "token": "epfhandbook_classes_header",
+                        "width": 328
+                    },
+                    {
+                        "align": "center",
+                        "color": "#a6270f",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 64.9,
+                        "name": "page16_classifiedText",
+                        "originX": 540.95,
+                        "originY": 17.15,
+                        "size": 46,
+                        "token": "epfhandbook_classified_text",
+                        "width": 363
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 64,
+                        "name": "page16_text1",
+                        "originX": 80,
+                        "originY": 240,
+                        "size": 22,
+                        "token": "epfhandbook_page16_text1",
+                        "width": 364
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 256,
+                        "name": "page16_text2",
+                        "originX": 80,
+                        "originY": 316,
+                        "size": 18,
+                        "token": "epfhandbook_page16_text2",
+                        "width": 364
+                    }
+                ]
+            },
+            "name": "task17",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage15.png",
+                        "name": "backgroundPage15",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaBoldItal",
+                        "height": 43,
+                        "name": "page15_subheader",
+                        "originX": 60,
+                        "originY": 154,
+                        "size": 24,
+                        "token": "epfhandbook_page15_subheader",
+                        "width": 378
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 43,
+                        "name": "page15_header",
+                        "originX": 60,
+                        "originY": 76,
+                        "size": 30,
+                        "token": "epfhandbook_classes_header",
+                        "width": 328
+                    },
+                    {
+                        "align": "center",
+                        "color": "#a6270f",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 64.9,
+                        "name": "page15_classifiedText",
+                        "originX": 532.45,
+                        "originY": 18,
+                        "size": 46,
+                        "token": "epfhandbook_classified_text",
+                        "width": 363
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 64,
+                        "name": "page15_text1",
+                        "originX": 80,
+                        "originY": 240,
+                        "size": 22,
+                        "token": "epfhandbook_page15_text1",
+                        "width": 364
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 256,
+                        "name": "page15_text2",
+                        "originX": 80,
+                        "originY": 318,
+                        "size": 18,
+                        "token": "epfhandbook_page15_text2",
+                        "width": 364
+                    }
+                ]
+            },
+            "name": "task16",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage14.png",
+                        "name": "backgroundPage14",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaBoldItal",
+                        "height": 44,
+                        "name": "page14_subheader",
+                        "originX": 60,
+                        "originY": 152,
+                        "size": 24,
+                        "token": "epfhandbook_page14_subheader",
+                        "width": 388
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 43,
+                        "name": "page14_header",
+                        "originX": 60,
+                        "originY": 74,
+                        "size": 30,
+                        "token": "epfhandbook_classes_header",
+                        "width": 328.05
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 64,
+                        "name": "page14_text1",
+                        "originX": 80,
+                        "originY": 240,
+                        "size": 22,
+                        "token": "epfhandbook_page14_text1",
+                        "width": 364
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 256,
+                        "name": "page14_text2",
+                        "originX": 80,
+                        "originY": 318,
+                        "size": 18,
+                        "token": "epfhandbook_page14_text2",
+                        "width": 364
+                    },
+                    {
+                        "align": "center",
+                        "color": "#a6270f",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 64.9,
+                        "name": "page14_classifiedText",
+                        "originX": 540.95,
+                        "originY": 17.15,
+                        "size": 46,
+                        "token": "epfhandbook_classified_text",
+                        "width": 363
+                    }
+                ]
+            },
+            "name": "task15",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage13.png",
+                        "name": "backgroundPage13",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaBold",
+                        "height": 78,
+                        "name": "page13_subheader3",
+                        "originX": 62,
+                        "originY": 526,
+                        "size": 18,
+                        "token": "epfhandbook_page13_subheader3",
+                        "width": 410
+                    },
+                    {
+                        "align": "left",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page13_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 36,
+                        "name": "page13_subheader2",
+                        "originX": 68,
+                        "originY": 478,
+                        "size": 24,
+                        "token": "epfhandbook_page13_subheader2",
+                        "width": 398
+                    },
+                    {
+                        "align": "center",
+                        "color": "#560000",
+                        "font": "cpProximaNovaXBold",
+                        "height": 44,
+                        "name": "page13_header",
+                        "originX": 74,
+                        "originY": 90,
+                        "size": 32,
+                        "token": "epfhandbook_page13_header",
+                        "width": 378
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 120,
+                        "name": "page13_text1",
+                        "originX": 550,
+                        "originY": 162,
+                        "size": 18,
+                        "token": "epfhandbook_page13_text1",
+                        "width": 366
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 270,
+                        "name": "page13_text2",
+                        "originX": 550,
+                        "originY": 294,
+                        "size": 18,
+                        "token": "epfhandbook_page13_text2",
+                        "width": 365
+                    }
+                ]
+            },
+            "name": "task14",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage12.png",
+                        "name": "backgroundPage12",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 36,
+                        "name": "page12_subheader2",
+                        "originX": 68,
+                        "originY": 477,
+                        "size": 26,
+                        "token": "epfhandbook_page12_subheader2",
+                        "width": 398
+                    },
+                    {
+                        "align": "left",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page12_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#560000",
+                        "font": "cpProximaNovaXBold",
+                        "height": 48,
+                        "name": "page12_header",
+                        "originX": 75,
+                        "originY": 89,
+                        "size": 36,
+                        "token": "epfhandbook_page12_header",
+                        "width": 368
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 138,
+                        "name": "page12_text1",
+                        "originX": 550,
+                        "originY": 162,
+                        "size": 18,
+                        "token": "epfhandbook_page12_text1",
+                        "width": 365
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 244,
+                        "name": "page12_text2",
+                        "originX": 550,
+                        "originY": 310,
+                        "size": 18,
+                        "token": "epfhandbook_page12_text2",
+                        "width": 365
+                    }
+                ]
+            },
+            "name": "task13",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage11.png",
+                        "name": "backgroundPage11",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 35.65,
+                        "name": "page11_subheader2",
+                        "originX": 68,
+                        "originY": 478,
+                        "size": 26,
+                        "token": "epfhandbook_page11_subheader2",
+                        "width": 398.1
+                    },
+                    {
+                        "align": "left",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page11_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#560000",
+                        "font": "cpProximaNovaXBold",
+                        "height": 47.85,
+                        "name": "page11_header",
+                        "originX": 74.65,
+                        "originY": 89.1,
+                        "size": 36,
+                        "token": "epfhandbook_page11_header",
+                        "width": 368
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 154,
+                        "name": "page11_text1",
+                        "originX": 549.65,
+                        "originY": 161.7,
+                        "size": 18,
+                        "token": "epfhandbook_page11_text1",
+                        "width": 365.2
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 228,
+                        "name": "page11_text2",
+                        "originX": 549.65,
+                        "originY": 325.95,
+                        "size": 18,
+                        "token": "epfhandbook_page11_text2",
+                        "width": 365.1
+                    }
+                ]
+            },
+            "name": "task12",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage10.png",
+                        "name": "backgroundPage10",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 35.65,
+                        "name": "page10_subheader2",
+                        "originX": 68,
+                        "originY": 478,
+                        "size": 26,
+                        "token": "epfhandbook_page10_subheader2",
+                        "width": 398.1
+                    },
+                    {
+                        "align": "left",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page10_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#560000",
+                        "font": "cpProximaNovaXBold",
+                        "height": 44,
+                        "name": "page10_header",
+                        "originX": 74,
+                        "originY": 90,
+                        "size": 30,
+                        "token": "epfhandbook_page10_header",
+                        "width": 378
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 114.7,
+                        "name": "page10_text1",
+                        "originX": 549.65,
+                        "originY": 161.7,
+                        "size": 18,
+                        "token": "epfhandbook_page10_text1",
+                        "width": 365.2
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 266.8,
+                        "name": "page10_text2",
+                        "originX": 549.65,
+                        "originY": 287.1,
+                        "size": 18,
+                        "token": "epfhandbook_page10_text2",
+                        "width": 365.1
+                    }
+                ]
+            },
+            "name": "task11",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage9.png",
+                        "name": "backgroundPage9",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 42,
+                        "name": "page9_subheader",
+                        "originX": 57,
+                        "originY": 186,
+                        "size": 30,
+                        "token": "epfhandbook_page9_subheader",
+                        "width": 434
+                    },
+                    {
+                        "align": "left",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaXBold",
+                        "height": 35.65,
+                        "name": "page9_header",
+                        "originX": 57.15,
+                        "originY": 130.25,
+                        "size": 24,
+                        "token": "epfhandbook_page9_header",
+                        "width": 328.05
+                    },
+                    {
+                        "align": "center",
+                        "color": "#a6270f",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 66.85,
+                        "name": "page9_classifiedText",
+                        "originX": 556.95,
+                        "originY": 67.15,
+                        "size": 50,
+                        "token": "epfhandbook_classified_text",
+                        "width": 396
+                    },
+                    {
+                        "align": "left",
+                        "color": "#fffd99",
+                        "font": "cpProximaNovaBold",
+                        "height": 126.1,
+                        "name": "page9_text1",
+                        "originX": 556.15,
+                        "originY": 183.55,
+                        "size": 18,
+                        "token": "epfhandbook_page9_text1",
+                        "width": 356.25
+                    },
+                    {
+                        "align": "left",
+                        "color": "#3b0000",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 278.05,
+                        "name": "page9_text2",
+                        "originX": 554,
+                        "originY": 330,
+                        "size": 18,
+                        "token": "epfhandbook_page9_text2",
+                        "width": 386.8
+                    }
+                ]
+            },
+            "name": "task10",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage8.png",
+                        "name": "backgroundpage8",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaBold",
+                        "height": 78.5,
+                        "name": "page8_subheader3",
+                        "originX": 62.9,
+                        "originY": 525.5,
+                        "size": 18,
+                        "token": "epfhandbook_page8_subheader3",
+                        "width": 410.25
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page8_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 38.1,
+                        "name": "page8_subheader2",
+                        "originX": 77,
+                        "originY": 476,
+                        "size": 28,
+                        "token": "epfhandbook_page8_subheader2",
+                        "width": 380
+                    },
+                    {
+                        "align": "center",
+                        "color": "#00224b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 48,
+                        "name": "page8_header",
+                        "originX": 75,
+                        "originY": 89,
+                        "size": 36,
+                        "token": "epfhandbook_page8_header",
+                        "width": 368
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 114,
+                        "name": "page8_text1",
+                        "originX": 549.65,
+                        "originY": 161.7,
+                        "size": 18,
+                        "token": "epfhandbook_page8_text1",
+                        "width": 365
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 204,
+                        "name": "page8_text2",
+                        "originX": 549.65,
+                        "originY": 287.1,
+                        "size": 18,
+                        "token": "epfhandbook_page8_text2",
+                        "width": 365
+                    }
+                ]
+            },
+            "name": "task9",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage7.png",
+                        "name": "backgroundPage7",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 38.1,
+                        "name": "page7_subheader2",
+                        "originX": 78.65,
+                        "originY": 476.15,
+                        "size": 28,
+                        "token": "epfhandbook_page7_subheader2",
+                        "width": 380
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page7_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#00224b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 47.85,
+                        "name": "page7_header",
+                        "originX": 74.65,
+                        "originY": 89.1,
+                        "size": 36,
+                        "token": "epfhandbook_page7_header",
+                        "width": 368
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 113.5,
+                        "name": "page7_text1",
+                        "originX": 549.65,
+                        "originY": 161.7,
+                        "size": 18,
+                        "token": "epfhandbook_page7_text1",
+                        "width": 375
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 266.8,
+                        "name": "page7_text2",
+                        "originX": 549.65,
+                        "originY": 287.1,
+                        "size": 18,
+                        "token": "epfhandbook_page7_text2",
+                        "width": 375
+                    }
+                ]
+            },
+            "name": "task8",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage6.png",
+                        "name": "backgroundPage6",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaBold",
+                        "height": 78.5,
+                        "name": "page6_subheader3",
+                        "originX": 62.9,
+                        "originY": 525.5,
+                        "size": 18,
+                        "token": "epfhandbook_page6_subheader3",
+                        "width": 410.25
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page6_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 38.1,
+                        "name": "page6_subheader2",
+                        "originX": 78.65,
+                        "originY": 476.15,
+                        "size": 28,
+                        "token": "epfhandbook_page6_subheader2",
+                        "width": 380
+                    },
+                    {
+                        "align": "center",
+                        "color": "#00224b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 47.85,
+                        "name": "page6_header",
+                        "originX": 74.55,
+                        "originY": 87.8,
+                        "size": 36,
+                        "token": "epfhandbook_page6_header",
+                        "width": 368
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 157.3,
+                        "name": "page6_text1",
+                        "originX": 549.65,
+                        "originY": 161.7,
+                        "size": 18,
+                        "token": "epfhandbook_page6_text1",
+                        "width": 366.25
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 244.9,
+                        "name": "page6_text2",
+                        "originX": 549.65,
+                        "originY": 330,
+                        "size": 18,
+                        "token": "epfhandbook_page6_text2",
+                        "width": 375
+                    }
+                ]
+            },
+            "name": "task7",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage5.png",
+                        "name": "backgroundpage5",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaBold",
+                        "height": 78.5,
+                        "name": "page5_subheader3",
+                        "originX": 62.9,
+                        "originY": 525.5,
+                        "size": 18,
+                        "token": "epfhandbook_page5_subheader3",
+                        "width": 410.25
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page5_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 38.1,
+                        "name": "page5_subheader2",
+                        "originX": 73,
+                        "originY": 476,
+                        "size": 28,
+                        "token": "epfhandbook_page5_subheader2",
+                        "width": 380
+                    },
+                    {
+                        "align": "center",
+                        "color": "#00224b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 48,
+                        "name": "page5_header",
+                        "originX": 75,
+                        "originY": 90,
+                        "size": 36,
+                        "token": "epfhandbook_page5_header",
+                        "width": 368
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 136.95,
+                        "name": "page5_text1",
+                        "originX": 550,
+                        "originY": 162,
+                        "size": 18,
+                        "token": "epfhandbook_page5_text1",
+                        "width": 364.8
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 266.8,
+                        "name": "page5_text2",
+                        "originX": 550,
+                        "originY": 310,
+                        "size": 18,
+                        "token": "epfhandbook_page5_text2",
+                        "width": 369.1
+                    }
+                ]
+            },
+            "name": "task6",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage4.png",
+                        "name": "backgroundPage4",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 78.5,
+                        "name": "page4_subheader3",
+                        "originX": 62.9,
+                        "originY": 525.5,
+                        "size": 18,
+                        "token": "epfhandbook_page4_subheader3",
+                        "width": 410.25
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 34,
+                        "name": "page4_subheader1",
+                        "originX": 58,
+                        "originY": 40,
+                        "size": 24,
+                        "token": "epfhandbook_page_intel_subheader",
+                        "width": 386
+                    },
+                    {
+                        "align": "center",
+                        "color": "#ffffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 38.1,
+                        "name": "page4_subheader2",
+                        "originX": 76,
+                        "originY": 476,
+                        "size": 28,
+                        "token": "epfhandbook_page4_subheader2",
+                        "width": 380
+                    },
+                    {
+                        "align": "center",
+                        "color": "#00224b",
+                        "font": "cpProximaNovaXBold",
+                        "height": 48,
+                        "name": "page4_header",
+                        "originX": 75,
+                        "originY": 88,
+                        "size": 36,
+                        "token": "epfhandbook_page4_header",
+                        "width": 368
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 158.3,
+                        "name": "page4_text1",
+                        "originX": 549.65,
+                        "originY": 161.7,
+                        "size": 18,
+                        "token": "epfhandbook_page4_text1",
+                        "width": 375
+                    },
+                    {
+                        "align": "left",
+                        "color": "#656565",
+                        "font": "cpProximaNova",
+                        "height": 223,
+                        "name": "page4_text2",
+                        "originX": 549.65,
+                        "originY": 335.65,
+                        "size": 18,
+                        "token": "epfhandbook_page4_text2",
+                        "width": 375
+                    }
+                ]
+            },
+            "name": "task5",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 676,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 675.65,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage3.png",
+                        "name": "backgroundPage3",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 42,
+                        "name": "page3_subheader",
+                        "originX": 57.15,
+                        "originY": 185.1,
+                        "size": 30,
+                        "token": "epfhandbook_page3_subheader",
+                        "width": 434
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaXBold",
+                        "height": 35.65,
+                        "name": "page3_header",
+                        "originX": 57.15,
+                        "originY": 130.25,
+                        "size": 24,
+                        "token": "epfhandbook_page3_header",
+                        "width": 331.8
+                    },
+                    {
+                        "align": "center",
+                        "color": "#a6270f",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 64.9,
+                        "name": "page3_classifiedText",
+                        "originX": 552.95,
+                        "originY": 57.15,
+                        "size": 50,
+                        "token": "epfhandbook_classified_text",
+                        "width": 397
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00ffff",
+                        "font": "cpProximaNovaBold",
+                        "height": 126.1,
+                        "name": "page3_text1",
+                        "originX": 556.15,
+                        "originY": 183.55,
+                        "size": 18,
+                        "token": "epfhandbook_page3_text1",
+                        "width": 356.25
+                    },
+                    {
+                        "align": "left",
+                        "color": "#00254b",
+                        "font": "cpProximaNovaSmBold",
+                        "height": 218.1,
+                        "name": "page3_text2",
+                        "originX": 556.15,
+                        "originY": 341.6,
+                        "size": 18,
+                        "token": "epfhandbook_page3_text2",
+                        "width": 373.2
+                    }
+                ]
+            },
+            "name": "task4",
+            "originX": 17,
+            "originY": 44,
+            "width": 994
+        },
+        {
+            "height": 681.25,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 681.25,
+                        "image": "parties/151118_november/EPFhandbook/backgroundpage1.png",
+                        "name": "backgroundPage1",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 992.9
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "left",
+                        "color": "#333333",
+                        "font": "cpProximaNova",
+                        "height": 274.5,
+                        "name": "page1_text",
+                        "originX": 64,
+                        "originY": 297.5,
+                        "size": 12,
+                        "token": "epfhandbook_page1_text1",
+                        "width": 377.95
+                    },
+                    {
+                        "align": "center",
+                        "color": "#990000",
+                        "font": "cpProximaNovaCndXBold",
+                        "height": 62,
+                        "name": "topSecretText",
+                        "originX": 65.5,
+                        "originY": 222,
+                        "size": 46,
+                        "token": "epfhandbook_topsecret_text",
+                        "width": 374
+                    }
+                ]
+            },
+            "name": "task2",
+            "originX": 17,
+            "originY": 38.5,
+            "width": 994
+        },
+        {
+            "height": 682,
+            "hint_ignoreCenter": true,
+            "layout": {
+                "images": [
+                    {
+                        "height": 682,
+                        "image": "parties/151118_november/EPFhandbook/pagecoverbg.png",
+                        "name": "pageCoverBg",
+                        "originX": 0,
+                        "originY": 0,
+                        "width": 564.2
+                    }
+                ]
+            },
+            "name": "task1",
+            "originX": 439.7,
+            "originY": 41.7,
+            "width": 564.2
+        }
+    ],
+    "layout": {
+        "buttons": [
+            {
+                "height": 148,
+                "luaCommand": "open_pagePrev",
+                "name": "prevBtn",
+                "originX": 27,
+                "originY": 560,
+                "width": 74.15
+            },
+            {
+                "height": 148,
+                "luaCommand": "open_pageNext",
+                "name": "nextBtn",
+                "originX": 925,
+                "originY": 560,
+                "width": 74.15
+            }
+        ]
+    },
+    "name": "EPFhandbook",
+    "namespace": "EPFhandbook",
+    "project-id": "cpUI",
+    "source-path": "/parties/151118_november/",
+    "sourceHeight": 768,
+    "sourceWidth": 1024
+}

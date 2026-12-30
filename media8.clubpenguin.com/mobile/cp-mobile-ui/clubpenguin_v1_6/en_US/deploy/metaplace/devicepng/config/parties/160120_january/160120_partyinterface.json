@@ -1,0 +1,154 @@
+{
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 4,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "global/close_btn_disabled.png",
+        "imageDown": "global/close_btn_down.png",
+        "imageUp": "global/close_btn_up.png",
+        "name": "close_btn",
+        "originX": 974,
+        "originY": 18,
+        "width": 40
+      },
+      {
+        "autoClose": true,
+        "height": 192,
+        "imageDown": "parties/160120_january/160120_partyinterface/adoptbtn_down.png",
+        "imageUp": "parties/160120_january/160120_partyinterface/adoptbtn_up.png",
+        "luaCommand": "player_showPopup",
+        "luaCommandArgs": "puffles/adoption/color/adoptpuffledino",
+        "name": "adoptBtn",
+        "originX": 43,
+        "originY": 558,
+        "width": 400
+      },
+      {
+        "autoClose": true,
+        "height": 60,
+        "imageDown": "parties/160120_january/160120_partyinterface/catalogbtn_down.png",
+        "imageUp": "parties/160120_january/160120_partyinterface/catalogbtn_up.png",
+        "luaCommand": "player_sendClientEvent",
+        "luaCommandArgs": "launchCatalog, penstyle",
+        "name": "catalogBtn",
+        "originX": 488,
+        "originY": 686,
+        "width": 252
+      },
+      {
+        "autoClose": true,
+        "height": 60,
+        "imageDown": "parties/160120_january/160120_partyinterface/gotherebtn_down.png",
+        "imageUp": "parties/160120_january/160120_partyinterface/gotherebtn_up.png",
+        "luaCommand": "player_gotoRoom",
+        "luaCommandArgs": "dock",
+        "name": "goThereBtn",
+        "originX": 763,
+        "originY": 686,
+        "width": 252
+      },
+      {
+        "autoClose": true,
+        "height": 62,
+        "luaCommand": "player_showDynamicQuestInterface",
+        "luaCommandArgs": "parties/151118_november/151118_partyinterface, parties/151118_november/151118_partyinterfacepanels, parties/151118_november/oops_catalog_clothing",
+        "name": "tabs_november",
+        "originX": 98,
+        "originY": 0,
+        "width": 382
+      }
+    ],
+    "images": [
+      {
+        "height": 768,
+        "image": "parties/160120_january/160120_partyinterface/questbg.png",
+        "name": "questbg",
+        "originX": -170,
+        "originY": 0,
+        "width": 1365
+      }
+    ],
+    "labels": [
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpProximaNovaBold",
+        "height": 39,
+        "name": "goThereBtnText",
+        "originX": 776,
+        "originY": 694,
+        "size": 24,
+        "token": "a6995d5b-ee37-4956-acba-86452e41b11c",
+        "width": 229
+      },
+      {
+        "align": "center",
+        "color": "#ffffff",
+        "font": "cpProximaNovaBold",
+        "height": 40,
+        "name": "catalogBtnText",
+        "originX": 498,
+        "originY": 694,
+        "size": 24,
+        "token": "penstyle.catalog_header.penstyle_text",
+        "width": 232
+      },
+      {
+        "align": "center",
+        "color": "#885b1a",
+        "font": "cpProximaNovaBold",
+        "height": 40,
+        "name": "adoptBtnText",
+        "originX": 200,
+        "originY": 696,
+        "size": 24,
+        "token": "puffleadoption.adopt_btn.__common_librarybuttonslib_gold_btn.gold_btn_up_text",
+        "width": 160
+      },
+      {
+        "align": "center",
+        "color": "#ccff00",
+        "font": "cpProximaNovaCndXBold",
+        "height": 40,
+        "name": "titleText1",
+        "originX": 44,
+        "originY": 5,
+        "size": 28,
+        "token": "generic.questui.header",
+        "width": 466
+      },
+      {
+        "align": "center",
+        "color": "#cccccc",
+        "font": "cpProximaNovaCndXBold",
+        "height": 40.55,
+        "name": "titleText2",
+        "originX": 594,
+        "originY": 10,
+        "size": 30,
+        "token": "generic.questui.header3",
+        "width": 360.6
+      }
+    ],
+    "scrollViews": [
+      {
+        "height": 386,
+        "name": "scrollView",
+        "originX": 39,
+        "originY": 88,
+        "width": 956
+      }
+    ]
+  },
+  "name": "160120_partyinterface",
+  "namespace": "160120_partyinterface",
+  "project-id": "cpUI",
+  "source-path": "/parties/160120_january/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024
+}

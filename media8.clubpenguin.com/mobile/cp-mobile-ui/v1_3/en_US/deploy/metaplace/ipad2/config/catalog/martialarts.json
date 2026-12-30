@@ -1,0 +1,864 @@
+{
+    "components": [
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page01_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page01_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 69,
+                        "size": "46",
+                        "color": "#000000d9",
+                        "width": 378.95,
+                        "token": "martialarts.martialarts_page01.ninja_outfit_text",
+                        "font": "cpCandombe",
+                        "originX": 52,
+                        "name": "ninja_outfit_text",
+                        "originY": 55
+                    },
+                    {
+                        "align": "center",
+                        "height": 72.8,
+                        "size": "18",
+                        "color": "#000000d9",
+                        "width": 327.95,
+                        "token": "martialarts.martialarts_page01.ninja_outfit_detail_text",
+                        "font": "cpBurbankSmall",
+                        "originX": 76,
+                        "name": "ninja_outfit_detail_text",
+                        "originY": 437
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 74,
+                        "width": 168,
+                        "originX": 154,
+                        "configurator_id": 4034,
+                        "name": "ninja_outfit",
+                        "originY": 522,
+                        "configurator_category": "paper_item"
+                    }
+                ]
+            },
+            "originX": 16,
+            "name": "martialarts_page01",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page03_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page03_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 62.35,
+                        "size": "56",
+                        "color": "#000000d9",
+                        "width": 248.95,
+                        "token": "martialarts.martialarts_page03.apron_text",
+                        "font": "cpCandombe",
+                        "originX": 226,
+                        "name": "apron_text",
+                        "originY": 109
+                    },
+                    {
+                        "align": "center",
+                        "height": 65.6,
+                        "size": "16",
+                        "color": "#000000d9",
+                        "width": 287.95,
+                        "token": "martialarts.martialarts_page03.apron_detail_text",
+                        "font": "cpBurbankSmall",
+                        "originX": 198,
+                        "name": "apron_detail_text",
+                        "originY": 163
+                    },
+                    {
+                        "align": "center",
+                        "height": 87.3,
+                        "size": "48",
+                        "color": "#000000d9",
+                        "width": 266,
+                        "token": "martialarts.martialarts_page03.gong_text",
+                        "font": "cpCandombe",
+                        "originX": 219.95,
+                        "name": "gong_text",
+                        "originY": 313
+                    },
+                    {
+                        "align": "center",
+                        "height": 65.6,
+                        "size": "16",
+                        "color": "#000000d9",
+                        "width": 251,
+                        "token": "martialarts.martialarts_page03.gong_detail_text",
+                        "font": "cpBurbankSmall",
+                        "originX": 232,
+                        "name": "gong_detail_text",
+                        "originY": 395
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 74,
+                        "width": 158,
+                        "originX": 268,
+                        "configurator_id": 4132,
+                        "name": "goldsmith_apron",
+                        "originY": 222,
+                        "configurator_category": "paper_item"
+                    },
+                    {
+                        "height": 74,
+                        "width": 158,
+                        "originX": 268,
+                        "configurator_id": 5012,
+                        "name": "hang_gong",
+                        "originY": 460,
+                        "configurator_category": "paper_item"
+                    }
+                ]
+            },
+            "originX": 16,
+            "name": "martialarts_page03",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page05_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page05_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 54.35,
+                        "size": "56",
+                        "color": "#000000d9",
+                        "width": 249,
+                        "token": "martialarts.martialarts_page05.quicksilver_text",
+                        "font": "cpCandombe",
+                        "originX": 12,
+                        "name": "quicksilver_text",
+                        "originY": 127
+                    },
+                    {
+                        "align": "center",
+                        "height": 96.85,
+                        "size": "56",
+                        "color": "#000000d9",
+                        "width": 237,
+                        "token": "martialarts.martialarts_page05.ceremony_robes_text",
+                        "font": "cpCandombe",
+                        "originX": 20,
+                        "name": "ceremony_robes_text",
+                        "originY": 350
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 74,
+                        "width": 152,
+                        "originX": 61,
+                        "configurator_id": 1232,
+                        "name": "the_quicksilver",
+                        "originY": 193,
+                        "configurator_category": "paper_item"
+                    },
+                    {
+                        "height": 74,
+                        "width": 152,
+                        "originX": 61,
+                        "configurator_id": 4337,
+                        "name": "ink_ceremony_robes",
+                        "originY": 446,
+                        "configurator_category": "paper_item"
+                    }
+                ]
+            },
+            "originX": 16,
+            "name": "martialarts_page05",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page07_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page07_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 54.35,
+                        "size": "56",
+                        "color": "#000000d9",
+                        "width": 278.95,
+                        "token": "martialarts.martialarts_page07.dojo_text",
+                        "font": "cpCandombe",
+                        "originX": 107,
+                        "name": "dojo_text",
+                        "originY": 85
+                    },
+                    {
+                        "align": "center",
+                        "height": 72.8,
+                        "size": "18",
+                        "color": "#000000d9",
+                        "width": 279.95,
+                        "token": "martialarts.martialarts_page07.dojo_detail_text",
+                        "font": "cpBurbankSmall",
+                        "originX": 103,
+                        "name": "dojo_detail_text",
+                        "originY": 423
+                    },
+                    {
+                        "align": "right",
+                        "height": 28.65,
+                        "size": "21",
+                        "color": "#ffffffd9",
+                        "width": 126.65,
+                        "token": "martialarts.martialarts_page07.igloo_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 359,
+                        "name": "igloo_text",
+                        "originY": 26
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 74,
+                        "width": 152,
+                        "originX": 175,
+                        "configurator_id": 24,
+                        "name": "dojo_igloo",
+                        "originY": 507,
+                        "configurator_category": "igloo"
+                    }
+                ]
+            },
+            "originX": 16,
+            "name": "martialarts_page07",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_bc_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_bc_bg",
+                        "originY": 0
+                    }
+                ]
+            },
+            "originX": 16,
+            "name": "martialarts_bc",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_fc_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_fc_bg",
+                        "originY": 0
+                    }
+                ],
+                "textFields": [
+                    {
+                        "align": "center",
+                        "height": 47.15,
+                        "size": "48",
+                        "color": "#000000",
+                        "width": 100,
+                        "token": "",
+                        "font": "cpCandombe",
+                        "originX": -50.44999999999999,
+                        "name": "",
+                        "originY": -37.15
+                    }
+                ]
+            },
+            "originX": 512,
+            "name": "martialarts_fc",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page02_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page02_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 86.7,
+                        "size": "46",
+                        "color": "#000000d9",
+                        "width": 420,
+                        "token": "martialarts.martialarts_page02.cloudwave_text",
+                        "font": "cpCandombe",
+                        "originX": 48.950000000000045,
+                        "name": "cloudwave_text",
+                        "originY": 55
+                    },
+                    {
+                        "align": "center",
+                        "height": 96.4,
+                        "size": "18",
+                        "color": "#000000d9",
+                        "width": 340,
+                        "token": "martialarts.martialarts_page02.bracers_detail_text",
+                        "font": "cpBurbankSmall",
+                        "originX": 90,
+                        "name": "bracers_detail_text",
+                        "originY": 419
+                    },
+                    {
+                        "align": "left",
+                        "height": 28.65,
+                        "size": "21",
+                        "color": "#ffffffd9",
+                        "width": 126.65,
+                        "token": "martialarts.martialarts_page02.clothing_04_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 13,
+                        "name": "clothing_04_text",
+                        "originY": 25
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 74,
+                        "width": 161,
+                        "originX": 170,
+                        "configurator_id": 5040,
+                        "name": "cloudwave_bracers",
+                        "originY": 521,
+                        "configurator_category": "paper_item"
+                    }
+                ]
+            },
+            "originX": 512,
+            "name": "martialarts_page02",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page04_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page04_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 54.35,
+                        "size": "56",
+                        "color": "#000000d9",
+                        "width": 229,
+                        "token": "martialarts.martialarts_page04.storm_text",
+                        "font": "cpCandombe",
+                        "originX": 257,
+                        "name": "storm_text",
+                        "originY": 117
+                    },
+                    {
+                        "align": "center",
+                        "height": 54.35,
+                        "size": "56",
+                        "color": "#000000d9",
+                        "width": 244,
+                        "token": "martialarts.martialarts_page04.lightning_text",
+                        "font": "cpCandombe",
+                        "originX": 250,
+                        "name": "lightning_text",
+                        "originY": 362
+                    },
+                    {
+                        "align": "left",
+                        "height": 28.65,
+                        "size": "21",
+                        "color": "#ffffffd9",
+                        "width": 126.65,
+                        "token": "martialarts.martialarts_page04.clothing_06_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 13,
+                        "name": "clothing_06_text",
+                        "originY": 25
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 74,
+                        "width": 160,
+                        "originX": 304,
+                        "configurator_id": 1230,
+                        "name": "the_storm",
+                        "originY": 176,
+                        "configurator_category": "paper_item"
+                    },
+                    {
+                        "height": 74,
+                        "width": 160,
+                        "originX": 304,
+                        "configurator_id": 4332,
+                        "name": "lightning_gi",
+                        "originY": 432,
+                        "configurator_category": "paper_item"
+                    }
+                ]
+            },
+            "originX": 512,
+            "name": "martialarts_page04",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page06_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page06_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 96.7,
+                        "size": "56",
+                        "color": "#000000d9",
+                        "width": 199,
+                        "token": "martialarts.martialarts_page06.sun_suit_text",
+                        "font": "cpCandombe",
+                        "originX": 277,
+                        "name": "sun_suit_text",
+                        "originY": 119
+                    },
+                    {
+                        "align": "center",
+                        "height": 82.3,
+                        "size": "42",
+                        "color": "#000000d9",
+                        "width": 221,
+                        "token": "martialarts.martialarts_page06.white_text",
+                        "font": "cpCandombe",
+                        "originX": 266,
+                        "name": "white_text",
+                        "originY": 353
+                    },
+                    {
+                        "align": "left",
+                        "height": 28.65,
+                        "size": "21",
+                        "color": "#ffffffd9",
+                        "width": 126.65,
+                        "token": "martialarts.martialarts_page06.clothing_08_text",
+                        "font": "cpBurbankSmallBold",
+                        "originX": 13,
+                        "name": "clothing_08_text",
+                        "originY": 25
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 74,
+                        "width": 152,
+                        "originX": 303,
+                        "configurator_id": 4335,
+                        "name": "golden_sun_suit",
+                        "originY": 213,
+                        "configurator_category": "paper_item"
+                    },
+                    {
+                        "height": 74,
+                        "width": 152,
+                        "originX": 303,
+                        "configurator_id": 4075,
+                        "name": "white_gi",
+                        "originY": 441,
+                        "configurator_category": "paper_item"
+                    }
+                ]
+            },
+            "originX": 512,
+            "name": "martialarts_page06",
+            "width": 496,
+            "originY": 82
+        },
+        {
+            "height": 616,
+            "layout": {
+                "images": [
+                    {
+                        "height": 616,
+                        "image": "catalog/martialarts/martialarts_page08_bg.png",
+                        "width": 496,
+                        "originX": 0,
+                        "name": "martialarts_page08_bg",
+                        "originY": 0
+                    }
+                ],
+                "labels": [
+                    {
+                        "align": "center",
+                        "height": 57.7,
+                        "size": "41",
+                        "color": "#000000d9",
+                        "width": 265,
+                        "token": "martialarts.martialarts_page08.cj_mat_text",
+                        "font": "cpCandombe",
+                        "originX": 230,
+                        "name": "cj_mat_text",
+                        "originY": 109
+                    },
+                    {
+                        "align": "center",
+                        "height": 64.3,
+                        "size": "38",
+                        "color": "#000000d9",
+                        "width": 134,
+                        "token": "martialarts.martialarts_page08.table_text",
+                        "font": "cpCandombe",
+                        "originX": 56.950000000000045,
+                        "name": "table_text",
+                        "originY": 321
+                    },
+                    {
+                        "align": "center",
+                        "height": 65.6,
+                        "size": "16",
+                        "color": "#000000d9",
+                        "width": 272,
+                        "token": "martialarts.martialarts_page08.mat_detail_text",
+                        "font": "cpBurbankSmall",
+                        "originX": 220,
+                        "name": "mat_detail_text",
+                        "originY": 165
+                    },
+                    {
+                        "align": "center",
+                        "height": 86.15,
+                        "size": "38",
+                        "color": "#000000d9",
+                        "width": 125,
+                        "token": "martialarts.martialarts_page08.screen_text",
+                        "font": "cpCandombe",
+                        "originX": 208,
+                        "name": "screen_text",
+                        "originY": 321.85
+                    },
+                    {
+                        "align": "center",
+                        "height": 76.15,
+                        "size": "38",
+                        "color": "#000000d9",
+                        "width": 116,
+                        "token": "martialarts.martialarts_page08.lantern_text",
+                        "font": "cpCandombe",
+                        "originX": 355.5,
+                        "name": "lantern_text",
+                        "originY": 321.85
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 47,
+                        "width": 96,
+                        "originX": 308,
+                        "configurator_id": 786,
+                        "name": "card_jitsu_mat",
+                        "originY": 232,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 47,
+                        "width": 96,
+                        "originX": 76,
+                        "configurator_id": 525,
+                        "name": "tea_table",
+                        "originY": 511,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 47,
+                        "width": 96,
+                        "originX": 225,
+                        "configurator_id": 461,
+                        "name": "ricepaper_wall_screen",
+                        "originY": 511,
+                        "configurator_category": "furniture_item"
+                    },
+                    {
+                        "height": 47,
+                        "width": 96,
+                        "originX": 364,
+                        "configurator_id": 460,
+                        "name": "stone_lantern",
+                        "originY": 511,
+                        "configurator_category": "furniture_item"
+                    }
+                ]
+            },
+            "originX": 512,
+            "name": "martialarts_page08",
+            "width": 496,
+            "originY": 82
+        }
+    ],
+    "configurator": [
+        {
+            "cost": "1000",
+            "category": "paper_item",
+            "label": "Items.paper_items.4034.label",
+            "is_member": "true",
+            "id": "4034",
+            "layer": "3000",
+            "type": "5",
+            "prompt": "Items.paper_items.4034.prompt"
+        },
+        {
+            "cost": "100",
+            "category": "paper_item",
+            "label": "Items.paper_items.4132.label",
+            "is_member": "true",
+            "id": "4132",
+            "layer": "3000",
+            "type": "5",
+            "prompt": "Items.paper_items.4132.prompt"
+        },
+        {
+            "cost": "400",
+            "category": "paper_item",
+            "label": "Items.paper_items.5012.label",
+            "is_member": "true",
+            "id": "5012",
+            "layer": "7000",
+            "type": "6",
+            "prompt": "Items.paper_items.5012.prompt"
+        },
+        {
+            "cost": "350",
+            "category": "paper_item",
+            "label": "Items.paper_items.1232.label",
+            "is_member": "true",
+            "id": "1232",
+            "layer": "6000",
+            "type": "2",
+            "prompt": "Items.paper_items.1232.prompt"
+        },
+        {
+            "cost": "550",
+            "category": "paper_item",
+            "label": "Items.paper_items.4337.label",
+            "is_member": "true",
+            "id": "4337",
+            "layer": "3000",
+            "type": "5",
+            "prompt": "Items.paper_items.4337.prompt"
+        },
+        {
+            "cost": "1300",
+            "category": "igloo",
+            "label": "items.igloo.24.label",
+            "is_member": "true",
+            "id": "24",
+            "layer": "0",
+            "type": "0",
+            "prompt": "items.igloo.24.prompt"
+        },
+        {
+            "cost": "250",
+            "category": "paper_item",
+            "label": "Items.paper_items.5040.label",
+            "is_member": "true",
+            "id": "5040",
+            "layer": "7000",
+            "type": "6",
+            "prompt": "Items.paper_items.5040.prompt"
+        },
+        {
+            "cost": "300",
+            "category": "paper_item",
+            "label": "Items.paper_items.1230.label",
+            "is_member": "true",
+            "id": "1230",
+            "layer": "6000",
+            "type": "2",
+            "prompt": "Items.paper_items.1230.prompt"
+        },
+        {
+            "cost": "450",
+            "category": "paper_item",
+            "label": "Items.paper_items.4332.label",
+            "is_member": "true",
+            "id": "4332",
+            "layer": "3000",
+            "type": "5",
+            "prompt": "Items.paper_items.4332.prompt"
+        },
+        {
+            "cost": "500",
+            "category": "paper_item",
+            "label": "Items.paper_items.4335.label",
+            "is_member": "true",
+            "id": "4335",
+            "layer": "3000",
+            "type": "5",
+            "prompt": "Items.paper_items.4335.prompt"
+        },
+        {
+            "cost": "800",
+            "category": "paper_item",
+            "label": "Items.paper_items.4075.label",
+            "is_member": "true",
+            "id": "4075",
+            "layer": "3000",
+            "type": "5",
+            "prompt": "Items.paper_items.4075.prompt"
+        },
+        {
+            "cost": "700",
+            "category": "furniture_item",
+            "label": "items.furniture_items.786.label",
+            "is_member": "true",
+            "id": "786",
+            "layer": "0",
+            "type": "3",
+            "prompt": "items.furniture_items.786.prompt"
+        },
+        {
+            "cost": "650",
+            "category": "furniture_item",
+            "label": "Tea Table",
+            "is_member": "true",
+            "id": "525",
+            "layer": "0",
+            "type": "1",
+            "prompt": "Tea Table"
+        },
+        {
+            "cost": "500",
+            "category": "furniture_item",
+            "label": "items.furniture_items.461.label",
+            "is_member": "true",
+            "id": "461",
+            "layer": "0",
+            "type": "1",
+            "prompt": "items.furniture_items.461.prompt"
+        },
+        {
+            "cost": "575",
+            "category": "furniture_item",
+            "label": "items.furniture_items.460.label",
+            "is_member": "true",
+            "id": "460",
+            "layer": "0",
+            "type": "1",
+            "prompt": "items.furniture_items.460.prompt"
+        }
+    ],
+    "layout": {
+        "frames": [
+            {
+                "height": 617,
+                "originX": 16,
+                "name": "martialarts",
+                "originY": 82,
+                "width": 992
+            }
+        ],
+        "labels": [
+            {
+                "align": "center",
+                "height": 29.85,
+                "size": "20",
+                "color": "#6a4e27",
+                "width": 273.8,
+                "token": "martialarts.catalog_header.martialarts_text",
+                "font": "cpBurbankSmallBold",
+                "originX": 132,
+                "name": "martialarts_text",
+                "originY": 43
+            }
+        ]
+    },
+    "dynamic": {
+        "images": [
+            {
+                "height": 53,
+                "image": "catalog/martialarts/martialarts_icon.png",
+                "width": 50,
+                "originX": 86,
+                "name": "martialarts_icon",
+                "originY": 34
+            }
+        ]
+    }
+}

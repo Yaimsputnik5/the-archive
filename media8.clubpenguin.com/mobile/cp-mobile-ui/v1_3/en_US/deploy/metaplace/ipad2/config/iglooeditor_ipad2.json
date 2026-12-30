@@ -1,0 +1,781 @@
+{
+    "components": [
+        {
+            "name": "oops_igloo_music",
+            "originX": -750,
+            "originY": -246,
+            "width": 1915,
+            "height": 1922,
+            "layout": {
+                "labels": [
+                    {
+                        "name": "unlock_igloo_text",
+                        "originX": 1124,
+                        "width": 403.95,
+                        "font": "cpBurbankBgWdBold",
+                        "color": "#ffffff",
+                        "height": 90.6,
+                        "token": "iglooeditor_ipad2.oops_igloo_music.unlock_igloo_text",
+                        "originY": 609,
+                        "size": "24",
+                        "align": "left"
+                    },
+                    {
+                        "name": "members_text",
+                        "originX": 1123,
+                        "width": 457.95,
+                        "font": "cpBurbankBgWdBold",
+                        "color": "#ffffff",
+                        "height": 25.15,
+                        "token": "iglooeditor_ipad2.oops_igloo_music.members_text",
+                        "originY": 701,
+                        "size": "18",
+                        "align": "left"
+                    },
+                    {
+                        "name": "unlock_igloo_details_text",
+                        "originX": 1123,
+                        "width": 571.95,
+                        "font": "cpBurbankSmallBold",
+                        "color": "#ffffff",
+                        "height": 87.45,
+                        "token": "iglooeditor_ipad2.oops_igloo_music.unlock_igloo_details_text",
+                        "originY": 726,
+                        "size": "18",
+                        "align": "left"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "name": "close_btn",
+                        "originX": 1689,
+                        "width": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "height": 40,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "originY": 356
+                    },
+                    {
+                        "tokenDown": "iglooeditor_ipad2.igloomusic_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_down_text",
+                        "tokenUp": "iglooeditor_ipad2.igloomusic_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_up_text",
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "nineSliceRectTop": 9.8,
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "nineSliceRectLeft": 27.6125,
+                        "tAlignUp": "center",
+                        "width": 475,
+                        "nineSliceRectBottom": 36,
+                        "height": 48,
+                        "imageDown": "global/ylw_btn_down.png",
+                        "imageDisabled": "global/ylw_btn_disabled.png",
+                        "nineSliceRectRight": 444.0325,
+                        "imageUp": "global/ylw_btn_up.png",
+                        "tColorDisabled": "#6a4e27",
+                        "tColorDown": "#6a4e27",
+                        "name": "igloomusic_learn_more_button",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorUp": "#6a4e27",
+                        "originX": 1121,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "originY": 829,
+                        "tSizeUp": "18",
+                        "tFontUp": "cpBurbankSmallBold",
+                        "tokenDisabled": "iglooeditor_ipad2.igloomusic_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_disabled_text"
+                    }
+                ],
+                "images": [
+                    {
+                        "name": "oops_igloo_music_bg",
+                        "originX": 808,
+                        "width": 910,
+                        "height": 523,
+                        "image": "iglooeditor_ipad2/oops_igloo_music_bg.png",
+                        "originY": 371
+                    }
+                ]
+            }
+        },
+        {
+            "name": "oops_igloo_unlock",
+            "originX": -11,
+            "originY": 40,
+            "width": 1260,
+            "height": 859,
+            "layout": {
+                "labels": [
+                    {
+                        "name": "unlock_igloo_text",
+                        "originX": 132,
+                        "width": 536.95,
+                        "font": "cpBurbankBgWdBold",
+                        "color": "#ffffff",
+                        "height": 65.95,
+                        "token": "iglooeditor_ipad2.oops_igloo_unlock.unlock_igloo_text",
+                        "originY": 336,
+                        "size": "24",
+                        "align": "left"
+                    },
+                    {
+                        "name": "members_text",
+                        "originX": 131,
+                        "width": 457.95,
+                        "font": "cpBurbankBgWdBold",
+                        "color": "#ffffff",
+                        "height": 25.15,
+                        "token": "iglooeditor_ipad2.oops_igloo_unlock.members_text",
+                        "originY": 402,
+                        "size": "18",
+                        "align": "left"
+                    },
+                    {
+                        "name": "unlock_igloo_details_text",
+                        "originX": 131,
+                        "width": 407.95,
+                        "font": "cpBurbankSmallBold",
+                        "color": "#ffffff",
+                        "height": 118.6,
+                        "token": "iglooeditor_ipad2.oops_igloo_unlock.unlock_igloo_details_text",
+                        "originY": 427,
+                        "size": "18",
+                        "align": "left"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "name": "close_btn",
+                        "originX": 950,
+                        "width": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "height": 40,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "originY": 68
+                    },
+                    {
+                        "tokenDown": "iglooeditor_ipad2.igloounlock_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_down_text",
+                        "tokenUp": "iglooeditor_ipad2.igloounlock_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_up_text",
+                        "tAlignDisabled": "center",
+                        "tAlignDown": "center",
+                        "nineSliceRectTop": 9.8,
+                        "tFontDisabled": "cpBurbankSmallBold",
+                        "nineSliceRectLeft": 27.6125,
+                        "tAlignUp": "center",
+                        "width": 475,
+                        "nineSliceRectBottom": 36,
+                        "height": 48,
+                        "imageDown": "global/ylw_btn_down.png",
+                        "imageDisabled": "global/ylw_btn_disabled.png",
+                        "nineSliceRectRight": 444.0325,
+                        "imageUp": "global/ylw_btn_up.png",
+                        "tColorDisabled": "#6a4e27",
+                        "tColorDown": "#6a4e27",
+                        "name": "igloounlock_learn_more_button",
+                        "tSizeDisabled": "18",
+                        "tSizeDown": "18",
+                        "tColorUp": "#6a4e27",
+                        "originX": 146,
+                        "tFontDown": "cpBurbankSmallBold",
+                        "originY": 541,
+                        "tSizeUp": "18",
+                        "tFontUp": "cpBurbankSmallBold",
+                        "tokenDisabled": "iglooeditor_ipad2.igloounlock_learn_more_button.__common_librarybuttonslib_ylw_btn.ylw_btn_disabled_text"
+                    }
+                ],
+                "images": [
+                    {
+                        "name": "igloo_unlock_bg",
+                        "originX": 68,
+                        "width": 911,
+                        "height": 524,
+                        "image": "iglooeditor_ipad2/igloo_unlock_bg.png",
+                        "originY": 82
+                    }
+                ]
+            }
+        },
+        {
+            "name": "placement_controls",
+            "originX": 451,
+            "originY": 234,
+            "height": 235,
+            "dynamic": {
+                "labels": [
+                    {
+                        "name": "changeoption_text",
+                        "originX": 0.05000000000001137,
+                        "width": 227.8,
+                        "font": "cpBurbankSmallBold",
+                        "color": "#ffffff",
+                        "height": 25.15,
+                        "token": "iglooeditor_ipad2.placement_controls.changeoption_text",
+                        "originY": 209,
+                        "size": "18",
+                        "align": "center"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "name": "version_btn",
+                        "originX": 29,
+                        "width": 45,
+                        "height": 45,
+                        "imageDown": "iglooeditor_ipad2/version_btn_down.png",
+                        "imageUp": "iglooeditor_ipad2/version_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "name": "rotate_btn",
+                        "originX": 159,
+                        "width": 45,
+                        "height": 45,
+                        "imageDown": "iglooeditor_ipad2/rotate_btn_down.png",
+                        "imageUp": "iglooeditor_ipad2/rotate_btn_up.png",
+                        "originY": 1
+                    }
+                ],
+                "images": [
+                    {
+                        "name": "tapdrag_horizontal_hint_icon",
+                        "originX": 61,
+                        "width": 112,
+                        "height": 64,
+                        "image": "iglooeditor_ipad2/tapdrag_horizontal_hint_icon.png",
+                        "originY": 140
+                    }
+                ]
+            },
+            "width": 228
+        },
+        {
+            "name": "igloomusic_list",
+            "originX": 101,
+            "originY": 59,
+            "width": 831,
+            "height": 466,
+            "layout": {
+                "labels": [
+                    {
+                        "name": "music_title_text",
+                        "originX": 16,
+                        "width": 344.95,
+                        "font": "cpBurbankSmallBold",
+                        "color": "#3d82c4",
+                        "height": 32.8,
+                        "token": "iglooeditor_ipad2.igloomusic_list.music_title_text",
+                        "originY": 30.200000000000003,
+                        "size": "24",
+                        "align": "left"
+                    }
+                ],
+                "buttons": [
+                    {
+                        "name": "close_btn",
+                        "originX": 791,
+                        "width": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "height": 40,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "originY": 1
+                    }
+                ],
+                "scrollViews": [
+                    {
+                        "height": 360,
+                        "name": "songlist_frame",
+                        "originX": 15,
+                        "width": 785,
+                        "originY": 81
+                    }
+                ],
+                "images": [
+                    {
+                        "name": "igloomusic_list_base",
+                        "originX": 0,
+                        "width": 822,
+                        "height": 453,
+                        "image": "iglooeditor_ipad2/igloomusic_list_base.png",
+                        "originY": 13
+                    }
+                ]
+            },
+            "components": [
+                {
+                    "name": "song_item",
+                    "originX": 16,
+                    "originY": 81,
+                    "height": 54,
+                    "dynamic": {
+                        "images": [
+                            {
+                                "name": "song_item_up",
+                                "originX": 0,
+                                "width": 383,
+                                "height": 54,
+                                "image": "iglooeditor_ipad2/song_item_up.png",
+                                "originY": 0
+                            },
+                            {
+                                "name": "song_item_down",
+                                "originX": 0,
+                                "width": 383,
+                                "height": 54,
+                                "image": "iglooeditor_ipad2/song_item_down.png",
+                                "originY": 0
+                            },
+                            {
+                                "name": "song_item_disabled",
+                                "originX": 0,
+                                "width": 383,
+                                "height": 54,
+                                "image": "iglooeditor_ipad2/song_item_disabled.png",
+                                "originY": 0
+                            }
+                        ]
+                    },
+                    "width": 383,
+                    "layout": {
+                        "labels": [
+                            {
+                                "name": "noloc_songitem_up_text",
+                                "originX": 60,
+                                "width": 315,
+                                "font": "cpBurbankSmall",
+                                "color": "#3d82c4",
+                                "height": 32.8,
+                                "token": "",
+                                "originY": 13,
+                                "size": "24",
+                                "align": "left"
+                            },
+                            {
+                                "name": "noloc_songitem_down_text",
+                                "originX": 60,
+                                "width": 315,
+                                "font": "cpBurbankSmall",
+                                "color": "#ffffff",
+                                "height": 32.8,
+                                "token": "",
+                                "originY": 13,
+                                "size": "24",
+                                "align": "left"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "name": "iglooinventory_panel",
+            "originX": 0,
+            "originY": 591,
+            "components": [
+                {
+                    "name": "buymore_prompts",
+                    "originX": 34,
+                    "originY": 83,
+                    "height": 70,
+                    "dynamic": {
+                        "labels": [
+                            {
+                                "name": "buymore_locations_text",
+                                "originX": 84,
+                                "width": 820,
+                                "font": "cpBurbankSmallBold",
+                                "color": "#1f5380",
+                                "height": 46.3,
+                                "token": "iglooeditor_ipad2.buymore_prompts.buymore_locations_text",
+                                "originY": 11,
+                                "size": "24",
+                                "align": "left"
+                            },
+                            {
+                                "name": "buymore_wallitems_text",
+                                "originX": 84,
+                                "width": 820,
+                                "font": "cpBurbankSmallBold",
+                                "color": "#1f5380",
+                                "height": 46.3,
+                                "token": "iglooeditor_ipad2.buymore_prompts.buymore_wallitems_text",
+                                "originY": 11,
+                                "size": "24",
+                                "align": "left"
+                            },
+                            {
+                                "name": "buymore_buildings_text",
+                                "originX": 84,
+                                "width": 820,
+                                "font": "cpBurbankSmallBold",
+                                "color": "#1f5380",
+                                "height": 46.3,
+                                "token": "iglooeditor_ipad2.buymore_prompts.buymore_buildings_text",
+                                "originY": 11,
+                                "size": "24",
+                                "align": "left"
+                            },
+                            {
+                                "name": "buymore_furniture_text",
+                                "originX": 84,
+                                "width": 820,
+                                "font": "cpBurbankSmallBold",
+                                "color": "#1f5380",
+                                "height": 46.3,
+                                "token": "iglooeditor_ipad2.buymore_prompts.buymore_furniture_text",
+                                "originY": 11,
+                                "size": "24",
+                                "align": "left"
+                            },
+                            {
+                                "name": "buymore_floorings_text",
+                                "originX": 84,
+                                "width": 820,
+                                "font": "cpBurbankSmallBold",
+                                "color": "#1f5380",
+                                "height": 46.3,
+                                "token": "iglooeditor_ipad2.buymore_prompts.buymore_floorings_text",
+                                "originY": 11,
+                                "size": "24",
+                                "align": "left"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "name": "catalog_igloos_icon",
+                                "originX": 0,
+                                "width": 68,
+                                "height": 68,
+                                "image": "iglooeditor_ipad2/catalog_igloos_icon.png",
+                                "originY": 0
+                            },
+                            {
+                                "name": "catalog_furniture_icon",
+                                "originX": 0,
+                                "width": 70,
+                                "height": 70,
+                                "image": "iglooeditor_ipad2/catalog_furniture_icon.png",
+                                "originY": 0
+                            }
+                        ]
+                    },
+                    "width": 904
+                },
+                {
+                    "name": "putback_overlay",
+                    "originX": 0,
+                    "originY": 49,
+                    "width": 1024,
+                    "height": 128,
+                    "layout": {
+                        "labels": [
+                            {
+                                "name": "putback_text",
+                                "originX": 78,
+                                "width": 844.95,
+                                "font": "cpBurbankSmallBold",
+                                "color": "#ffffff",
+                                "height": 46.3,
+                                "token": "iglooeditor_ipad2.putback_overlay.putback_text",
+                                "originY": 45,
+                                "size": "36",
+                                "align": "center"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "name": "putback_overlay_bg",
+                                "originX": 0,
+                                "width": 1024,
+                                "height": 128,
+                                "image": "iglooeditor_ipad2/putback_overlay_bg.png",
+                                "originY": 0
+                            },
+                            {
+                                "name": "recycle_icon",
+                                "originX": 33,
+                                "width": 94,
+                                "height": 76,
+                                "image": "iglooeditor_ipad2/recycle_icon.png",
+                                "originY": 28
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "igloo_inventory_list",
+                    "originX": 5,
+                    "originY": 62,
+                    "height": 100,
+                    "dynamic": {
+                        "labels": [
+                            {
+                                "name": "noloc_quantity_text",
+                                "originX": 71,
+                                "width": 24.1,
+                                "font": "cpBurbankSmallBold",
+                                "color": "#666666",
+                                "height": 21.6,
+                                "token": "",
+                                "originY": 1,
+                                "size": "15",
+                                "align": "center"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "name": "item_qty_icon_base",
+                                "originX": 71,
+                                "width": 26,
+                                "height": 26,
+                                "image": "iglooeditor_ipad2/item_qty_icon_base.png",
+                                "originY": 0
+                            },
+                            {
+                                "name": "igloo_itemholder_up",
+                                "originX": 1,
+                                "width": 92,
+                                "height": 92,
+                                "image": "iglooeditor_ipad2/igloo_itemholder_up.png",
+                                "originY": 6
+                            },
+                            {
+                                "name": "igloo_itemholder_down",
+                                "originX": 0,
+                                "width": 95,
+                                "height": 95,
+                                "image": "iglooeditor_ipad2/igloo_itemholder_down.png",
+                                "originY": 5
+                            }
+                        ]
+                    },
+                    "width": 97,
+                    "components": [
+                        {
+                            "name": "cpnextbusy_sm",
+                            "originX": 30,
+                            "originY": 37,
+                            "width": 33,
+                            "height": 29,
+                            "layout": {
+                                "images": [
+                                    {
+                                        "name": "lib_arrow_sm",
+                                        "originX": 0,
+                                        "width": 33,
+                                        "height": 29,
+                                        "image": "global/lib_arrow_sm.png",
+                                        "originY": 0
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ],
+            "height": 177,
+            "dynamic": {
+                "labels": [
+                    {
+                        "name": "locked_text",
+                        "originX": 821,
+                        "width": 77.25,
+                        "font": "cpBurbankSmallBold",
+                        "color": "#1f5380",
+                        "height": 37.9,
+                        "token": "iglooeditor_ipad2.friends_toggle_panel.locked_text",
+                        "originY": 8,
+                        "size": "14",
+                        "align": "center"
+                    }
+                ],
+                "images": [
+                    {
+                        "name": "lib_memberbadge_level1_icon",
+                        "originX": 785,
+                        "width": 37,
+                        "height": 32,
+                        "image": "global/lib_memberbadge_level1_icon.png",
+                        "originY": 13
+                    }
+                ]
+            },
+            "width": 1024,
+            "layout": {
+                "labels": [
+                    {
+                        "name": "friends_text",
+                        "originX": 608.05,
+                        "width": 106.95,
+                        "font": "cpBurbankSmallBold",
+                        "color": "#1f5380",
+                        "height": 25.15,
+                        "token": "iglooeditor_ipad2.friends_toggle_panel.friends_text",
+                        "originY": 18,
+                        "size": "18",
+                        "align": "center"
+                    },
+                    {
+                        "name": "everyone_text",
+                        "originX": 785,
+                        "width": 106.25,
+                        "font": "cpBurbankSmallBold",
+                        "color": "#1f5380",
+                        "height": 25.15,
+                        "token": "iglooeditor_ipad2.friends_toggle_panel.everyone_text",
+                        "originY": 18,
+                        "size": "18",
+                        "align": "center"
+                    }
+                ],
+                "frames": [
+                    {
+                        "height": 115,
+                        "name": "igloo_inventory_list_frame",
+                        "originX": 5,
+                        "width": 940,
+                        "originY": 61
+                    }
+                ],
+                "buttons": [
+                    {
+                        "imageSelected": "iglooeditor_ipad2/category_all_tab_btn_selected.png",
+                        "imageDown": "iglooeditor_ipad2/category_all_tab_btn_down.png",
+                        "originX": 1,
+                        "width": 80,
+                        "height": 51,
+                        "name": "category_all_tab_btn",
+                        "imageUp": "iglooeditor_ipad2/category_all_tab_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "imageSelected": "iglooeditor_ipad2/category_locations_tab_btn_selected.png",
+                        "imageDown": "iglooeditor_ipad2/category_locations_tab_btn_down.png",
+                        "originX": 83,
+                        "width": 80,
+                        "height": 51,
+                        "name": "category_locations_tab_btn",
+                        "imageUp": "iglooeditor_ipad2/category_locations_tab_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "imageSelected": "iglooeditor_ipad2/category_buildings_tab_btn_selected.png",
+                        "imageDown": "iglooeditor_ipad2/category_buildings_tab_btn_down.png",
+                        "originX": 165,
+                        "width": 80,
+                        "height": 51,
+                        "name": "category_buildings_tab_btn",
+                        "imageUp": "iglooeditor_ipad2/category_buildings_tab_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "imageSelected": "iglooeditor_ipad2/category_roomitems_tab_btn_selected.png",
+                        "imageDown": "iglooeditor_ipad2/category_roomitems_tab_btn_down.png",
+                        "originX": 329,
+                        "width": 80,
+                        "height": 51,
+                        "name": "category_roomitems_tab_btn",
+                        "imageUp": "iglooeditor_ipad2/category_roomitems_tab_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "imageSelected": "iglooeditor_ipad2/category_floorings_tab_btn_selected.png",
+                        "imageDown": "iglooeditor_ipad2/category_floorings_tab_btn_down.png",
+                        "originX": 247,
+                        "width": 80,
+                        "height": 51,
+                        "name": "category_floorings_tab_btn",
+                        "imageUp": "iglooeditor_ipad2/category_floorings_tab_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "imageSelected": "iglooeditor_ipad2/category_wallitems_tab_btn_selected.png",
+                        "imageDown": "iglooeditor_ipad2/category_wallitems_tab_btn_down.png",
+                        "originX": 410,
+                        "width": 80,
+                        "height": 51,
+                        "name": "category_wallitems_tab_btn",
+                        "imageUp": "iglooeditor_ipad2/category_wallitems_tab_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "imageSelected": "iglooeditor_ipad2/category_petitems_tab_btn_selected.png",
+                        "imageDown": "iglooeditor_ipad2/category_petitems_tab_btn_down.png",
+                        "originX": 492,
+                        "width": 80,
+                        "height": 51,
+                        "name": "category_petitems_tab_btn",
+                        "imageUp": "iglooeditor_ipad2/category_petitems_tab_btn_up.png",
+                        "originY": 1
+                    },
+                    {
+                        "name": "toggle_friends_btn",
+                        "originX": 720,
+                        "width": 65,
+                        "imageDisabled": "iglooeditor_ipad2/toggle_friends_btn_disabled.png",
+                        "height": 31,
+                        "imageDown": "iglooeditor_ipad2/toggle_friends_btn_down.png",
+                        "imageUp": "iglooeditor_ipad2/toggle_friends_btn_up.png",
+                        "originY": 15
+                    },
+                    {
+                        "name": "toggle_everyone_btn",
+                        "originX": 720,
+                        "width": 65,
+                        "height": 31,
+                        "imageDown": "iglooeditor_ipad2/toggle_everyone_btn_down.png",
+                        "imageUp": "iglooeditor_ipad2/toggle_everyone_btn_up.png",
+                        "originY": 15
+                    },
+                    {
+                        "name": "catalog_btn",
+                        "originX": 964,
+                        "width": 51,
+                        "height": 51,
+                        "imageDown": "iglooeditor_ipad2/catalog_btn_down.png",
+                        "imageUp": "iglooeditor_ipad2/catalog_btn_up.png",
+                        "originY": 61
+                    },
+                    {
+                        "name": "music_btn",
+                        "originX": 964,
+                        "width": 51,
+                        "height": 51,
+                        "imageDown": "iglooeditor_ipad2/music_btn_down.png",
+                        "imageUp": "iglooeditor_ipad2/music_btn_up.png",
+                        "originY": 119
+                    },
+                    {
+                        "name": "close_btn",
+                        "originX": 973,
+                        "width": 40,
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "height": 40,
+                        "imageDown": "global/close_btn_down.png",
+                        "imageUp": "global/close_btn_up.png",
+                        "originY": 0
+                    }
+                ],
+                "images": [
+                    {
+                        "name": "friends_toggle_base",
+                        "originX": 601,
+                        "width": 302,
+                        "height": 41,
+                        "image": "iglooeditor_ipad2/friends_toggle_base.png",
+                        "originY": 8
+                    },
+                    {
+                        "name": "igloo_inventory_base",
+                        "originX": 0,
+                        "width": 1024,
+                        "height": 128,
+                        "image": "iglooeditor_ipad2/igloo_inventory_base.png",
+                        "originY": 49
+                    }
+                ]
+            }
+        }
+    ]
+}

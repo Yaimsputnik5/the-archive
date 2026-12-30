@@ -1,0 +1,738 @@
+{
+  "components": [
+    {
+      "height": 384,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 99.05,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/gotherebtn4_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/gotherebtn4_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/gotherebtn4_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/gotherebtn4_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "party23",
+            "name": "goThereBtn4",
+            "questTaskId": 25004,
+            "originX": 32,
+            "originY": 30,
+            "width": 266.8
+          },
+          {
+            "height": 204,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn11_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn11_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn11_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn11_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "11",
+            "name": "itemBtn11",
+            "itemId": "5404",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 40,
+            "originY": 137.95,
+            "width": 163.25
+          },
+          {
+            "height": 215.55,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn12_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn12_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn12_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn12_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "12",
+            "name": "itemBtn12",
+            "itemId": "1532",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": true,
+            "originX": 210,
+            "originY": 123,
+            "width": 162.25
+          }
+        ],
+        "images": [
+          {
+            "height": 384,
+            "image": "parties/160120_january/160120_partyinterfacepanels/task_bg5.png",
+            "name": "task_bg4",
+            "originX": 0,
+            "originY": 0,
+            "width": 414
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#cccccc",
+            "font": "cpProximaNovaSmBold",
+            "height": 48,
+            "name": "descriptionText4",
+            "originX": 136,
+            "originY": 26,
+            "size": 18,
+            "token": "january2016.questui.description.task",
+            "width": 206
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText12",
+            "originX": 223,
+            "originY": 294,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText11",
+            "originX": 53,
+            "originY": 296,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#cccccc",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "goThereBtnText4",
+            "originX": 150,
+            "originY": 87,
+            "size": 20,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 136
+          }
+        ]
+      },
+      "name": "task4",
+      "originX": 0.75,
+      "originY": 0,
+      "width": 414
+    },
+    {
+      "height": 384,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 99.05,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/gotherebtn2_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/gotherebtn2_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/gotherebtn2_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/gotherebtn2_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "party21",
+            "name": "goThereBtn2",
+            "questTaskId": 25001,
+            "originX": 32,
+            "originY": 30,
+            "width": 266.8
+          },
+          {
+            "height": 204,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn7_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn7_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn7_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn7_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "7",
+            "name": "itemBtn7",
+            "itemId": "1771",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 40,
+            "originY": 138,
+            "width": 163.25
+          },
+          {
+            "height": 204,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn8_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn8_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn8_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn8_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "8",
+            "name": "itemBtn8",
+            "itemId": "6152",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": true,
+            "originX": 210,
+            "originY": 138,
+            "width": 163.25
+          }
+        ],
+        "images": [
+          {
+            "height": 384,
+            "image": "parties/160120_january/160120_partyinterfacepanels/task_bg5.png",
+            "name": "task_bg2",
+            "originX": 0,
+            "originY": 0,
+            "width": 414
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#cccccc",
+            "font": "cpProximaNovaSmBold",
+            "height": 48,
+            "name": "descriptionText2",
+            "originX": 136,
+            "originY": 26,
+            "size": 18,
+            "token": "january2016.questui.description.task",
+            "width": 206
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText8",
+            "originX": 223,
+            "originY": 296,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText7",
+            "originX": 53,
+            "originY": 296,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#cccccc",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "goThereBtnText2",
+            "originX": 150,
+            "originY": 87,
+            "size": 20,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 136
+          }
+        ]
+      },
+      "name": "task2",
+      "originX": 0,
+      "originY": 0,
+      "width": 414
+    },
+    {
+      "height": 384,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 99.05,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/gotherebtn3_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/gotherebtn3_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/gotherebtn3_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/gotherebtn3_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "party22",
+            "name": "goThereBtn3",
+            "questTaskId": 25003,
+            "originX": 32,
+            "originY": 30,
+            "width": 266.8
+          },
+          {
+            "height": 204,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn10_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn10_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn10_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn10_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "10",
+            "name": "itemBtn10",
+            "itemId": "4778",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": true,
+            "originX": 210,
+            "originY": 138,
+            "width": 163.25
+          },
+          {
+            "height": 204,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn9_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn9_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn9_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn9_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "9",
+            "name": "itemBtn9",
+            "itemId": "5199",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 40,
+            "originY": 138,
+            "width": 163.25
+          }
+        ],
+        "images": [
+          {
+            "height": 384,
+            "image": "parties/160120_january/160120_partyinterfacepanels/task_bg5.png",
+            "name": "task_bg3",
+            "originX": 0,
+            "originY": 0,
+            "width": 414
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#cccccc",
+            "font": "cpProximaNovaSmBold",
+            "height": 48,
+            "name": "descriptionText3",
+            "originX": 136,
+            "originY": 26,
+            "size": 18,
+            "token": "january2016.questui.description.task",
+            "width": 206
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText9",
+            "originX": 53,
+            "originY": 296,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText10",
+            "originX": 223,
+            "originY": 296,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#cccccc",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "goThereBtnText3",
+            "originX": 150,
+            "originY": 87,
+            "size": 20,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 136
+          }
+        ]
+      },
+      "name": "task3",
+      "originX": 0,
+      "originY": 0,
+      "width": 414
+    },
+    {
+      "height": 384,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 157.15,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn4_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn4_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn4_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn4_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "4",
+            "name": "itemBtn4",
+            "itemId": "5403",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 75.5,
+            "originY": 193.35,
+            "width": 168.4
+          },
+          {
+            "height": 167.1,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn2_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn2_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn2_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn2_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "2",
+            "name": "itemBtn2",
+            "itemId": "1767",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 219.9,
+            "originY": 54.4,
+            "width": 158.25
+          },
+          {
+            "height": 167.75,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn3_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn3_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn3_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn3_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "3",
+            "name": "itemBtn3",
+            "itemId": "5401",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 411.4,
+            "originY": 62.15,
+            "width": 158.25
+          },
+          {
+            "height": 157.15,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn1_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn1_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn1_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn1_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "1",
+            "name": "itemBtn1",
+            "itemId": "1765",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 45.15,
+            "originY": 40.5,
+            "width": 150.7
+          },
+          {
+            "height": 157.15,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn5_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn5_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn5_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn5_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "5",
+            "name": "itemBtn5",
+            "itemId": "5405",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 272.35,
+            "originY": 198.5,
+            "width": 179.8
+          },
+          {
+            "height": 157.15,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn6_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn6_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn6_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn6_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "6",
+            "name": "itemBtn6",
+            "itemId": "5407",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 489.85,
+            "originY": 185.1,
+            "width": 205.2
+          }
+        ],
+        "images": [
+          {
+            "height": 384,
+            "image": "parties/160120_january/160120_partyinterfacepanels/task_bg1.png",
+            "name": "task_bg1",
+            "originX": 0,
+            "originY": 0,
+            "width": 734
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#cccccc",
+            "font": "cpProximaNovaXBold",
+            "height": 28.35,
+            "name": "descriptionText1",
+            "originX": 145.5,
+            "originY": 29.75,
+            "size": 20,
+            "token": "catalog.questui.description",
+            "width": 483.75
+          }
+        ]
+      },
+      "name": "task1",
+      "originX": 0,
+      "originY": 0,
+      "width": 734
+    },
+    {
+      "height": 384,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 99.05,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/gotherebtn5_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/gotherebtn5_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/gotherebtn5_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/gotherebtn5_up.png",
+            "luaCommand": "player_gotoRoom",
+            "luaCommandArgs": "party13",
+            "name": "goThereBtn5",
+            "questTaskId": 25002,
+            "originX": 32,
+            "originY": 30,
+            "width": 266.8
+          },
+          {
+            "height": 204,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn13_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn13_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn13_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn13_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "13",
+            "name": "itemBtn13",
+            "itemId": "5406",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 37,
+            "originY": 133,
+            "width": 162.25
+          },
+          {
+            "height": 204.55,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn14_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn14_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn14_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn14_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "14",
+            "name": "itemBtn14",
+            "itemId": "24355",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": true,
+            "originX": 213,
+            "originY": 131,
+            "width": 162.25
+          }
+        ],
+        "images": [
+          {
+            "height": 384,
+            "image": "parties/160120_january/160120_partyinterfacepanels/task_bg5.png",
+            "name": "task_bg5",
+            "originX": 0,
+            "originY": 0,
+            "width": 414
+          }
+        ],
+        "labels": [
+          {
+            "align": "left",
+            "color": "#cccccc",
+            "font": "cpProximaNovaSmBold",
+            "height": 48,
+            "name": "descriptionText5",
+            "originX": 136,
+            "originY": 26,
+            "size": 18,
+            "token": "january2016.questui.description.task",
+            "width": 206
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText14",
+            "originX": 225,
+            "originY": 291,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText13",
+            "originX": 49.5,
+            "originY": 291,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#cccccc",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "goThereBtnText5",
+            "originX": 150,
+            "originY": 87,
+            "size": 20,
+            "token": "quest_task_template.tasks_quest_scavenger_task.quest_scavenger_task_gothere_text",
+            "width": 136
+          }
+        ]
+      },
+      "name": "task5",
+      "originX": 0.75,
+      "originY": 0,
+      "width": 414
+    },
+    {
+      "height": 384,
+      "hint_ignoreCenter": true,
+      "layout": {
+        "buttons": [
+          {
+            "height": 204.1,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn15_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn15_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn15_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn15_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "15",
+            "name": "itemBtn15",
+            "itemId": "1871",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": false,
+            "originX": 36,
+            "originY": 129.7,
+            "width": 162.25
+          },
+          {
+            "height": 198.75,
+            "imageDisabled": "parties/160120_january/160120_partyinterfacepanels/itembtn16_disabled.png",
+            "imageDown": "parties/160120_january/160120_partyinterfacepanels/itembtn16_down.png",
+            "imageSelected": "parties/160120_january/160120_partyinterfacepanels/itembtn16_selected.png",
+            "imageUp": "parties/160120_january/160120_partyinterfacepanels/itembtn16_up.png",
+            "luaCommand": "player_dynamicQuestUI_itemBtnTapped",
+            "luaCommandArgs": "16",
+            "name": "itemBtn16",
+            "itemId": "24093",
+            "itemType": "PAPER_ITEM",
+            "itemStartDate": "2016-01-20",
+            "itemEndDate": "2016-02-04",
+            "isMemberOnly": true,
+            "originX": 192,
+            "originY": 135,
+            "width": 196.75
+          }
+        ],
+        "images": [
+          {
+            "height": 384,
+            "image": "parties/160120_january/160120_partyinterfacepanels/task_bg6.png",
+            "name": "task_bg6",
+            "originX": 0,
+            "originY": 0,
+            "width": 414
+          }
+        ],
+        "labels": [
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText15",
+            "originX": 49,
+            "originY": 287.7,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#e8e6e2",
+            "font": "cpProximaNovaBold",
+            "height": 34,
+            "name": "collectBtnText16",
+            "originX": 224,
+            "originY": 290,
+            "size": 20,
+            "token": "5d8d7b8a-d13d-4579-b54d-86fec548ec71",
+            "width": 138
+          },
+          {
+            "align": "center",
+            "color": "#dcdcdc",
+            "font": "cpProximaNovaSmBold",
+            "height": 47.8,
+            "name": "descriptionText6",
+            "originX": 48,
+            "originY": 57,
+            "size": 18,
+            "token": "january2016.questui.description.task6",
+            "width": 315.95
+          }
+        ]
+      },
+      "name": "task6",
+      "originX": 0.75,
+      "originY": 0,
+      "width": 414
+    }
+  ],
+  "name": "160120_partyinterfacepanels",
+  "namespace": "160120_partyinterfacepanels",
+  "project-id": "cpUI",
+  "source-path": "/parties/160120_january/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024
+}

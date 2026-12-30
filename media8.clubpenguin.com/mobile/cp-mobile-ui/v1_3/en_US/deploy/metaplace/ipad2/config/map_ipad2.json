@@ -1,0 +1,749 @@
+{
+    "components": [
+        {
+            "layout": {
+                "buttons": [
+                    {
+                        "imageUp": "global/close_btn_up.png",
+                        "originX": 965,
+                        "width": 40,
+                        "originY": 18,
+                        "height": 40,
+                        "name": "close_btn",
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "imageDown": "global/close_btn_down.png"
+                    }
+                ]
+            },
+            "components": [
+                {
+                    "layout": {
+                        "buttons": [
+                            {
+                                "originY": 0,
+                                "imageUp": "global/places_btn_up.png",
+                                "originX": 85,
+                                "width": 75,
+                                "imageSelected": "global/places_btn_selected.png",
+                                "height": 85,
+                                "name": "places_btn",
+                                "imageDisabled": "global/places_btn_disabled.png",
+                                "imageDown": "global/places_btn_down.png"
+                            },
+                            {
+                                "originY": 3,
+                                "imageUp": "global/play_btn_up.png",
+                                "originX": 0,
+                                "width": 75,
+                                "imageSelected": "global/play_btn_selected.png",
+                                "height": 75,
+                                "name": "play_btn",
+                                "imageDisabled": "global/play_btn_disabled.png",
+                                "imageDown": "global/play_btn_down.png"
+                            }
+                        ],
+                        "images": [
+                            {
+                                "originX": 1,
+                                "width": 159,
+                                "originY": 4,
+                                "height": 74,
+                                "name": "filters_base",
+                                "image": "map_ipad2/filters_base.png"
+                            }
+                        ]
+                    },
+                    "originX": 24,
+                    "width": 160,
+                    "originY": 668,
+                    "height": 85,
+                    "name": "map_filter_tabs"
+                },
+                {
+                    "layout": {
+                        "buttons": [
+                            {
+                                "originY": 101,
+                                "imageUp": "map_ipad2/places_igloos_btn_up.png",
+                                "originX": 42,
+                                "width": 147,
+                                "place": "igloo_community",
+                                "height": 125,
+                                "name": "places_igloos_btn",
+                                "imageDisabled": "map_ipad2/places_igloos_btn_disabled.png",
+                                "imageDown": "map_ipad2/places_igloos_btn_down.png"
+                            },
+                            {
+                                "originY": 0,
+                                "imageUp": "map_ipad2/places_town_btn_up.png",
+                                "originX": 0,
+                                "width": 196,
+                                "place": "town",
+                                "height": 125,
+                                "name": "places_town_btn",
+                                "imageDisabled": "map_ipad2/places_town_btn_disabled.png",
+                                "imageDown": "map_ipad2/places_town_btn_down.png"
+                            },
+                            {
+                                "originY": 80,
+                                "imageUp": "map_ipad2/places_my_igloo_btn_up.png",
+                                "originX": 175,
+                                "width": 146,
+                                "place": "my_igloo",
+                                "height": 110,
+                                "name": "places_my_igloo_btn",
+                                "imageDisabled": "map_ipad2/places_my_igloo_btn_disabled.png",
+                                "imageDown": "map_ipad2/places_my_igloo_btn_down.png"
+                            }
+                        ],
+                        "labels": [
+                            {
+                                "align": "center",
+                                "font": "cpBurbankSmallBold",
+                                "size": "12",
+                                "originX": 48.25,
+                                "width": 126.55,
+                                "originY": 193,
+                                "color": "#ffffff",
+                                "height": 19.45,
+                                "name": "places_igloos_text",
+                                "token": "map_ipad2.places_igloos_btn.places_igloos_text"
+                            },
+                            {
+                                "align": "center",
+                                "font": "cpBurbankSmallBold",
+                                "size": "12",
+                                "originX": 36.05000000000001,
+                                "width": 126.55,
+                                "originY": 83.14999999999998,
+                                "color": "#ffffff",
+                                "height": 19.45,
+                                "name": "places_town_text",
+                                "token": "map_ipad2.places_town_btn.places_town_text"
+                            },
+                            {
+                                "align": "center",
+                                "font": "cpBurbankSmallBold",
+                                "size": "12",
+                                "originX": 182.05,
+                                "width": 126.55,
+                                "originY": 156,
+                                "color": "#ffffff",
+                                "height": 19.45,
+                                "name": "places_my_igloo_text",
+                                "token": "map_ipad2.places_my_igloo_btn.places_my_igloo_text"
+                            }
+                        ]
+                    },
+                    "originX": 296,
+                    "width": 321,
+                    "originY": 420,
+                    "height": 227,
+                    "name": "places_buttons"
+                },
+                {
+                    "components": [
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_pizzatron_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 125,
+                                        "name": "game_pizzatron_btn",
+                                        "imageDisabled": "map_ipad2/game_pizzatron_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_pizzatron_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 7.050000000000011,
+                                        "width": 126.55,
+                                        "originY": 92,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_pizzatron_text",
+                                        "token": "map_ipad2.buttonsgame_pizzatron_btn.game_pizzatron_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 97,
+                                        "height": 10,
+                                        "name": "game_pizzatron_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 126
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 86,
+                                    "width": 28,
+                                    "originY": 14,
+                                    "height": 29,
+                                    "name": "game_pizzatron_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 387,
+                            "width": 147,
+                            "originY": 114,
+                            "height": 125,
+                            "name": "game_pizzatron_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_smoothiesmash_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 3,
+                                        "height": 125,
+                                        "name": "game_smoothiesmash_btn",
+                                        "imageDisabled": "map_ipad2/game_smoothiesmash_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_smoothiesmash_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 7.050000000000011,
+                                        "width": 126.55,
+                                        "originY": 95,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_smoothiesmash_text",
+                                        "token": "map_ipad2.buttonsgame_smoothiesmash_btn.game_smoothiesmash_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 100,
+                                        "height": 10,
+                                        "name": "game_smoothiesmash_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 126
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 86,
+                                    "width": 28,
+                                    "originY": 17,
+                                    "height": 29,
+                                    "name": "game_smoothiesmash_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 302,
+                            "width": 147,
+                            "originY": 230,
+                            "height": 128,
+                            "name": "game_smoothiesmash_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_jetpackreboot_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 125,
+                                        "name": "game_jetpackreboot_btn",
+                                        "imageDisabled": "map_ipad2/game_jetpackreboot_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_jetpackreboot_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 7.049999999999997,
+                                        "width": 126.55,
+                                        "originY": 90,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_jetpackreboot_text",
+                                        "token": "map_ipad2.buttonsgame_jetpack_btn.game_jetpackreboot_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 95,
+                                        "height": 10,
+                                        "name": "game_jetpackreboot_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 125
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 96,
+                                    "width": 28,
+                                    "originY": 12,
+                                    "height": 29,
+                                    "name": "game_jetpackreboot_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 0,
+                            "width": 147,
+                            "originY": 200,
+                            "height": 125,
+                            "name": "game_jetpackreboot_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_beancounter_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 130,
+                                        "name": "game_beancounter_btn",
+                                        "imageDisabled": "map_ipad2/game_beancounter_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_beancounter_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 8.050000000000011,
+                                        "width": 126,
+                                        "originY": 96,
+                                        "color": "#ffffff",
+                                        "height": 18.5,
+                                        "name": "game_beancounter_text",
+                                        "token": "map_ipad2.buttonsgame_beancounter_btn.game_beancounter_text"
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 96,
+                                    "width": 28,
+                                    "originY": 18,
+                                    "height": 29,
+                                    "name": "game_beancounter_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 168,
+                            "width": 147,
+                            "originY": 175,
+                            "height": 130,
+                            "name": "game_beancounter_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_cjsnow_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 130,
+                                        "name": "game_cjsnow_btn",
+                                        "imageDisabled": "map_ipad2/game_cjsnow_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_cjsnow_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 8.049999999999955,
+                                        "width": 126.55,
+                                        "originY": 96,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_cjsnow_text",
+                                        "token": "map_ipad2.buttonsgame_cjsnow_btn.game_cjsnow_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 101,
+                                        "height": 10,
+                                        "name": "game_cjsnow_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 125
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 86,
+                                    "width": 28,
+                                    "originY": 18,
+                                    "height": 29,
+                                    "name": "game_cjsnow_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 512,
+                            "width": 147,
+                            "originY": 0,
+                            "height": 130,
+                            "name": "game_cjsnow_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_pufflescape_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 120,
+                                        "name": "game_pufflescape_btn",
+                                        "imageDisabled": "map_ipad2/game_pufflescape_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_pufflescape_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 8.050000000000011,
+                                        "width": 126.55,
+                                        "originY": 87,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_pufflescape_text",
+                                        "token": "map_ipad2.buttonsgame_pufflescape_btn.game_pufflescape_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 92,
+                                        "height": 10,
+                                        "name": "game_pufflescape_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 126
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 86,
+                                    "width": 28,
+                                    "originY": 9,
+                                    "height": 29,
+                                    "name": "game_pufflescape_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 461,
+                            "width": 147,
+                            "originY": 257,
+                            "height": 120,
+                            "name": "game_pufflescape_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_pufflerescue_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 125,
+                                        "name": "game_pufflerescue_btn",
+                                        "imageDisabled": "map_ipad2/game_pufflerescue_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_pufflerescue_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 8.049999999999955,
+                                        "width": 126.55,
+                                        "originY": 92,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_pufflerescue_text",
+                                        "token": "map_ipad2.buttonsgame_pufflerescue_btn.game_pufflerescue_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 97,
+                                        "height": 10,
+                                        "name": "game_pufflerescue_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 125
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 86,
+                                    "width": 28,
+                                    "originY": 14,
+                                    "height": 29,
+                                    "name": "game_pufflerescue_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 680,
+                            "width": 147,
+                            "originY": 93,
+                            "height": 125,
+                            "name": "game_pufflerescue_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_puffleroundup_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 125,
+                                        "name": "game_puffleroundup_btn",
+                                        "imageDisabled": "map_ipad2/game_puffleroundup_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_puffleroundup_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 7.0499999999999545,
+                                        "width": 126.55,
+                                        "originY": 92,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_puffleroundup_text",
+                                        "token": "map_ipad2.buttonsgame_puffleroundup_btn.game_puffleroundup_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 97,
+                                        "height": 10,
+                                        "name": "game_puffleroundup_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 125
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 86,
+                                    "width": 28,
+                                    "originY": 14,
+                                    "height": 29,
+                                    "name": "game_puffleroundup_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 613,
+                            "width": 147,
+                            "originY": 205,
+                            "height": 125,
+                            "name": "game_puffleroundup_btn"
+                        },
+                        {
+                            "layout": {
+                                "buttons": [
+                                    {
+                                        "imageUp": "map_ipad2/game_icefishing_btn_up.png",
+                                        "originX": 0,
+                                        "width": 147,
+                                        "originY": 0,
+                                        "height": 125,
+                                        "name": "game_icefishing_btn",
+                                        "imageDisabled": "map_ipad2/game_icefishing_btn_disabled.png",
+                                        "imageDown": "map_ipad2/game_icefishing_btn_down.png"
+                                    }
+                                ],
+                                "labels": [
+                                    {
+                                        "align": "center",
+                                        "font": "cpBurbankSmallBold",
+                                        "size": "12",
+                                        "originX": 7.050000000000011,
+                                        "width": 126.55,
+                                        "originY": 92,
+                                        "color": "#ffffff",
+                                        "height": 19.45,
+                                        "name": "game_icefishing_text",
+                                        "token": "map_ipad2.buttonsgame_icefishing_btn.game_icefishing_text"
+                                    }
+                                ],
+                                "frames": [
+                                    {
+                                        "originY": 97,
+                                        "height": 10,
+                                        "name": "game_icefishing_btn_loadbar_frame",
+                                        "originX": 8,
+                                        "width": 126
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "originX": 86,
+                                    "width": 28,
+                                    "originY": 14,
+                                    "height": 29,
+                                    "name": "game_icefishing_content_icon",
+                                    "dynamic": {
+                                        "images": [
+                                            {
+                                                "originX": 0,
+                                                "width": 28,
+                                                "originY": 0,
+                                                "height": 29,
+                                                "name": "lib_breadcrumb_icon",
+                                                "image": "global/lib_breadcrumb_icon.png"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            "originX": 236,
+                            "width": 147,
+                            "originY": 39,
+                            "height": 125,
+                            "name": "game_icefishing_btn"
+                        }
+                    ],
+                    "originX": 30,
+                    "width": 827,
+                    "originY": 220,
+                    "height": 377,
+                    "name": "games_buttons"
+                }
+            ],
+            "originX": 0,
+            "width": 1024,
+            "originY": 0,
+            "height": 768,
+            "name": "map",
+            "dynamic": {
+                "images": [
+                    {
+                        "originX": 14,
+                        "width": 996,
+                        "originY": 13,
+                        "height": 743,
+                        "name": "map_tint",
+                        "image": "map_ipad2/map_tint.png"
+                    }
+                ]
+            }
+        }
+    ]
+}

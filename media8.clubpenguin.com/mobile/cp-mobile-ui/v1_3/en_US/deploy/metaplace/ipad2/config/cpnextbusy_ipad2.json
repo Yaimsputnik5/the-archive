@@ -1,0 +1,35 @@
+{
+    "layout": {
+        "images": [
+            
+            {
+                "name": "lib_arrow_lg",
+                "originX": 476,
+                "image": "global/lib_arrow_lg.png",
+                "width": 74,
+                "height": 65,
+                "originY": 352
+            },
+		 {
+                "name": "cpnext_loadspinner_lg_base",
+                "originX": 459,
+                "image": "cpnextbusy_ipad2/cpnext_loadspinner_lg_base.png",
+                "width": 106,
+                "height": 106,
+                "originY": 331
+            }
+        ]
+    },
+    "dynamic": {
+        "images": [
+            {
+                "name": "lib_arrow_sm",
+                "originX": 591,
+                "image": "global/lib_arrow_sm.png",
+                "width": 33,
+                "height": 29,
+                "originY": 374
+            }
+        ]
+    }
+}

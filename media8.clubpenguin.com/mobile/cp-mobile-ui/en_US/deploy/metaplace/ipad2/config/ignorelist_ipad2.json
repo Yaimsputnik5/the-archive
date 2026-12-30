@@ -1,0 +1,185 @@
+{
+    "components": [
+        {
+            "height": 731,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "token": "ignorelist_ipad2.ignore_confirm_panel.confirm_ignore_text",
+                        "size": "20",
+                        "color": "#ffffff",
+                        "originX": 19,
+                        "height": 74.5,
+                        "font": "cpBurbankSmallBold",
+                        "originY": 219,
+                        "name": "confirm_ignore_text",
+                        "width": 388
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 34,
+                        "imageUp": "global/back_btn_up.png",
+                        "imageDisabled": "global/back_btn_disabled.png",
+                        "originX": 18,
+                        "imageDown": "global/back_btn_down.png",
+                        "originY": 15,
+                        "name": "back_btn",
+                        "width": 64
+                    },
+                    {
+                        "height": 46,
+                        "imageUp": "global/confirm_btn_up.png",
+                        "imageDisabled": "global/confirm_btn_disabled.png",
+                        "originX": 234,
+                        "imageDown": "global/confirm_btn_down.png",
+                        "originY": 484,
+                        "name": "confirm_btn",
+                        "width": 45
+                    },
+                    {
+                        "height": 46,
+                        "imageUp": "global/cancel_btn_up.png",
+                        "imageDisabled": "global/cancel_btn_disabled.png",
+                        "originX": 147,
+                        "imageDown": "global/cancel_btn_down.png",
+                        "originY": 484,
+                        "name": "cancel_btn",
+                        "width": 45
+                    }
+                ],
+                "frames": [
+                    {
+                        "originX": 138,
+                        "height": 150,
+                        "originY": 310,
+                        "name": "friendportrait_thumb_target",
+                        "width": 150
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "ignorelist_ipad2/friendportrait_stroke.png",
+                        "height": 157,
+                        "originX": 135,
+                        "originY": 308,
+                        "name": "friendportrait_stroke",
+                        "width": 156
+                    },
+                    {
+                        "image": "ignorelist_ipad2/friendportrait_thumb_base.png",
+                        "height": 150,
+                        "originX": 137,
+                        "originY": 310,
+                        "name": "friendportrait_thumb_base",
+                        "width": 150
+                    },
+                    {
+                        "image": "ignorelist_ipad2/ignored_friendslist_panel_base.png",
+                        "height": 731,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "ignored_friendslist_panel_base",
+                        "width": 424
+                    }
+                ]
+            },
+            "originX": 600,
+            "originY": 19,
+            "name": "ignore_confirm_panel",
+            "width": 424
+        },
+        {
+            "height": 731,
+            "layout": {
+                "labels": [
+                    {
+                        "align": "center",
+                        "token": "ignorelist_ipad2.ignorelist_panel.title_text",
+                        "size": "20",
+                        "color": "#ffffff",
+                        "originX": 25,
+                        "height": 27.5,
+                        "font": "cpBurbankSmallBold",
+                        "originY": 19,
+                        "name": "title_text",
+                        "width": 332.95
+                    }
+                ],
+                "scrollViews": [
+                    {
+                        "originX": 38,
+                        "height": 640,
+                        "originY": 65,
+                        "name": "ignorelist_scrollview",
+                        "width": 356
+                    }
+                ],
+                "buttons": [
+                    {
+                        "height": 40,
+                        "imageUp": "global/close_btn_up.png",
+                        "imageDisabled": "global/close_btn_disabled.png",
+                        "originX": 374,
+                        "imageDown": "global/close_btn_down.png",
+                        "originY": 10,
+                        "name": "close_btn",
+                        "width": 40
+                    }
+                ],
+                "images": [
+                    {
+                        "image": "ignorelist_ipad2/ignored_friendslist_panel_base.png",
+                        "height": 731,
+                        "originX": 0,
+                        "originY": 0,
+                        "name": "ignored_friendslist_panel_base",
+                        "width": 424
+                    }
+                ]
+            },
+            "components": [
+                {
+                    "height": 56,
+                    "layout": {
+                        "labels": [
+                            {
+                                "align": "left",
+                                "token": "",
+                                "size": "16",
+                                "color": "#ffffff",
+                                "originX": 58,
+                                "height": 22.8,
+                                "font": "cpBurbankSmallBold",
+                                "originY": 15,
+                                "name": "noloc_ignoredfriend_text",
+                                "width": 256
+                            }
+                        ],
+                        "buttons": [
+                            {
+                                "height": 56,
+                                "imageUp": "ignorelist_ipad2/ignored_friend_btn_up.png",
+                                "imageDisabled": "ignorelist_ipad2/ignored_friend_btn_disabled.png",
+                                "originX": 0,
+                                "imageDown": "ignorelist_ipad2/ignored_friend_btn_down.png",
+                                "originY": 0,
+                                "name": "ignored_friend_btn",
+                                "width": 356
+                            }
+                        ]
+                    },
+                    "originX": 38,
+                    "originY": 65,
+                    "name": "ignored_friend_btn",
+                    "width": 356
+                }
+            ],
+            "originX": 600,
+            "originY": 19,
+            "name": "ignorelist_panel",
+            "width": 424
+        }
+    ]
+}

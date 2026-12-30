@@ -1,0 +1,47 @@
+{
+  "namespace": "170104_partyinterface",
+  "project-id": "cpUI",
+  "source-path": "/parties/170104_january/",
+  "sourceHeight": 768,
+  "sourceWidth": 1024,
+  "layout": {
+    "buttons": [
+      {
+        "autoClose": true,
+        "height": 40,
+        "hint_floatRight": 1,
+        "hint_scaleComponent": 4,
+        "hint_xOffset": -10,
+        "hint_yOffset": 10,
+        "imageDisabled": "global/close_btn_disabled.png",
+        "imageDown": "global/close_btn_down.png",
+        "imageUp": "global/close_btn_up.png",
+        "name": "close_btn",
+        "depthOrder": "front",
+        "originX": 958,
+        "originY": 28,
+        "width": 40
+      }
+    ],
+    "images": [
+      {
+        "height": 766,
+        "image": "parties/170104_january/170104_partyinterface/questbg.png",
+        "name": "questbg",
+        "originX": -180.15,
+        "originY": -0.7,
+        "width": 1364.15
+      }
+    ],
+    "scrollViews": [
+      {
+        "height": 698.35,
+        "name": "scrollView",
+        "originX": -167.1,
+        "originY": 26.65,
+        "width": 1338.45
+      }
+    ]
+  },
+  "name": "170104_partyinterface"
+}

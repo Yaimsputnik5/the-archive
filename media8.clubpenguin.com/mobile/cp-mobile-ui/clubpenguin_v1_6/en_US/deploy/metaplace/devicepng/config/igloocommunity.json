@@ -1,0 +1,1069 @@
+{
+  "sourceWidth": 1024,
+  "components": [
+    {
+      "originX": 475,
+      "name": "busy_lg",
+      "width": 75,
+      "height": 66,
+      "originY": 391,
+      "layout": {
+        "images": [
+          {
+            "originX": 0,
+            "width": 75,
+            "height": 66,
+            "originY": 0,
+            "image": "global/lib_arrow_lg.png",
+            "name": "lib_arrow_lg"
+          }
+        ]
+      }
+    },
+    {
+      "components": [
+        {
+          "originX": 159,
+          "name": "busy_sm",
+          "width": 34,
+          "height": 30,
+          "originY": 101,
+          "layout": {
+            "images": [
+              {
+                "originX": 0,
+                "width": 34,
+                "height": 30,
+                "originY": 0,
+                "image": "global/lib_arrow_sm.png",
+                "name": "lib_arrow_sm"
+              }
+            ]
+          }
+        },
+        {
+          "originX": 20,
+          "name": "icons",
+          "width": 310,
+          "height": 198,
+          "originY": 18,
+          "layout": {
+            "images": [
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig97.png",
+                "name": "igloo_community_ig97"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig96.png",
+                "name": "igloo_community_ig96"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig95.png",
+                "name": "igloo_community_ig95"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig94.png",
+                "name": "igloo_community_ig94"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig93.png",
+                "name": "igloo_community_ig93"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig92.png",
+                "name": "igloo_community_ig92"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig91.png",
+                "name": "igloo_community_ig91"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig90.png",
+                "name": "igloo_community_ig90"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig89.png",
+                "name": "igloo_community_ig89"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig88.png",
+                "name": "igloo_community_ig88"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig87.png",
+                "name": "igloo_community_ig87"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig86.png",
+                "name": "igloo_community_ig86"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig85.png",
+                "name": "igloo_community_ig85"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig84.png",
+                "name": "igloo_community_ig84"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig83.png",
+                "name": "igloo_community_ig83"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig82.png",
+                "name": "igloo_community_ig82"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig79.png",
+                "name": "igloo_community_ig79"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig78.png",
+                "name": "igloo_community_ig78"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig77.png",
+                "name": "igloo_community_ig77"
+              },
+              {
+                "originX": 0,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig76.png",
+                "name": "igloo_community_ig76"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 0,
+                "image": "igloocommunity/igloo_community_ig75.png",
+                "name": "igloo_community_ig75"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig73.png",
+                "name": "igloo_community_ig73"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig71.png",
+                "name": "igloo_community_ig71"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig70.png",
+                "name": "igloo_community_ig70"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig69.png",
+                "name": "igloo_community_ig69"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig68.png",
+                "name": "igloo_community_ig68"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig67.png",
+                "name": "igloo_community_ig67"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig66.png",
+                "name": "igloo_community_ig66"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig65.png",
+                "name": "igloo_community_ig65"
+              },
+              {
+                "originX": 3,
+                "width": 306,
+                "height": 194,
+                "originY": 2,
+                "image": "igloocommunity/igloo_community_ig64.png",
+                "name": "igloo_community_ig64"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig63.png",
+                "name": "igloo_community_ig63"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig62.png",
+                "name": "igloo_community_ig62"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig1.png",
+                "name": "igloo_community_ig1"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig2.png",
+                "name": "igloo_community_ig2"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig3.png",
+                "name": "igloo_community_ig3"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig4.png",
+                "name": "igloo_community_ig4"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig5.png",
+                "name": "igloo_community_ig5"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig6.png",
+                "name": "igloo_community_ig6"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig8.png",
+                "name": "igloo_community_ig8"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig9.png",
+                "name": "igloo_community_ig9"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig10.png",
+                "name": "igloo_community_ig10"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig11.png",
+                "name": "igloo_community_ig11"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig12.png",
+                "name": "igloo_community_ig12"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig13.png",
+                "name": "igloo_community_ig13"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig14.png",
+                "name": "igloo_community_ig14"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig15.png",
+                "name": "igloo_community_ig15"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig16.png",
+                "name": "igloo_community_ig16"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig17.png",
+                "name": "igloo_community_ig17"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig18.png",
+                "name": "igloo_community_ig18"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig19.png",
+                "name": "igloo_community_ig19"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig20.png",
+                "name": "igloo_community_ig20"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig21.png",
+                "name": "igloo_community_ig21"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig22.png",
+                "name": "igloo_community_ig22"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig23.png",
+                "name": "igloo_community_ig23"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig24.png",
+                "name": "igloo_community_ig24"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig25.png",
+                "name": "igloo_community_ig25"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig26.png",
+                "name": "igloo_community_ig26"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig27.png",
+                "name": "igloo_community_ig27"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig28.png",
+                "name": "igloo_community_ig28"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig29.png",
+                "name": "igloo_community_ig29"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig30.png",
+                "name": "igloo_community_ig30"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig31.png",
+                "name": "igloo_community_ig31"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig32.png",
+                "name": "igloo_community_ig32"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig33.png",
+                "name": "igloo_community_ig33"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig35.png",
+                "name": "igloo_community_ig35"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig36.png",
+                "name": "igloo_community_ig36"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig37.png",
+                "name": "igloo_community_ig37"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig38.png",
+                "name": "igloo_community_ig38"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig39.png",
+                "name": "igloo_community_ig39"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig40.png",
+                "name": "igloo_community_ig40"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig41.png",
+                "name": "igloo_community_ig41"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig42.png",
+                "name": "igloo_community_ig42"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig43.png",
+                "name": "igloo_community_ig43"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig49.png",
+                "name": "igloo_community_ig49"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig50.png",
+                "name": "igloo_community_ig50"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig51.png",
+                "name": "igloo_community_ig51"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig52.png",
+                "name": "igloo_community_ig52"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig53.png",
+                "name": "igloo_community_ig53"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig54.png",
+                "name": "igloo_community_ig54"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig55.png",
+                "name": "igloo_community_ig55"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig56.png",
+                "name": "igloo_community_ig56"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig57.png",
+                "name": "igloo_community_ig57"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig58.png",
+                "name": "igloo_community_ig58"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig60.png",
+                "name": "igloo_community_ig60"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_ig61.png",
+                "name": "igloo_community_ig61"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc3.png",
+                "name": "igloo_community_loc3"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc1.png",
+                "name": "igloo_community_loc1"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc2.png",
+                "name": "igloo_community_loc2"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc4.png",
+                "name": "igloo_community_loc4"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 2,
+                "image": "igloocommunity/igloo_community_loc5.png",
+                "name": "igloo_community_loc5"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc6.png",
+                "name": "igloo_community_loc6"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc7.png",
+                "name": "igloo_community_loc7"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc8.png",
+                "name": "igloo_community_loc8"
+              },
+              {
+                "originX": 2,
+                "width": 308,
+                "height": 196,
+                "originY": 1,
+                "image": "igloocommunity/igloo_community_loc9.png",
+                "name": "igloo_community_loc9"
+              }
+            ]
+          }
+        }
+      ],
+      "originX": -1,
+      "name": "igloo_selector_btn",
+      "dynamic": {
+        "images": [
+          {
+            "originX": 27,
+            "width": 47,
+            "height": 40,
+            "originY": 25,
+            "image": "global/lib_memberbadge_level1_icon.png",
+            "name": "lib_memberbadge_level1_icon"
+          },
+          {
+            "originX": 76,
+            "width": 28,
+            "height": 28,
+            "originY": 229,
+            "image": "global/bestfriend_icon.png",
+            "name": "bestfriend_icon"
+          },
+          {
+            "originX": 30,
+            "width": 40,
+            "height": 43,
+            "originY": 237,
+            "image": "global/friends_icon.png",
+            "name": "friends_icon"
+          },
+          {
+            "originX": 29,
+            "width": 51,
+            "height": 45,
+            "originY": 234,
+            "image": "global/blank_icon.png",
+            "name": "blank_icon"
+          },
+          {
+            "originX": 28,
+            "width": 46,
+            "height": 41,
+            "originY": 234,
+            "image": "global/star_icon.png",
+            "name": "star_icon"
+          }
+        ]
+      },
+      "height": 303,
+      "originY": 128,
+      "width": 339,
+      "layout": {
+        "labels": [
+          {
+            "font": "cpBurbankSmallBold",
+            "originX": 104,
+            "width": 220,
+            "align": "left",
+            "height": 25.15,
+            "originY": 245.05,
+            "token": "",
+            "size": 18,
+            "name": "noloc_playername_text",
+            "color": "#4283c0"
+          }
+        ],
+        "frames": [
+          {
+            "height": 151,
+            "originY": 61,
+            "originX": 177,
+            "width": 150,
+            "name": "avatar_frame"
+          },
+          {
+            "height": 194,
+            "originY": 19,
+            "originX": 22,
+            "width": 307,
+            "name": "building_frame"
+          }
+        ],
+        "buttons": [
+          {
+            "originX": 15,
+            "width": 322,
+            "imageUp": "igloocommunity/igloo_selector_btn_up.png",
+            "imageDown": "igloocommunity/igloo_selector_btn_down.png",
+            "height": 290,
+            "originY": 12,
+            "name": "igloo_selector_btn"
+          }
+        ]
+      }
+    }
+  ],
+  "sourceHeight": 768,
+  "layout": {
+    "images": [
+      {
+        "hint_floatLeft": 1,
+        "originX": 0,
+        "width": 94,
+        "height": 615,
+        "originY": 127,
+        "image": "igloocommunity/shadow_left.png",
+        "name": "shadow_left"
+      },
+      {
+        "originX": 930,
+        "hint_floatRight": 1,
+        "width": 94,
+        "height": 615,
+        "originY": 127,
+        "image": "igloocommunity/shadow_right.png",
+        "name": "shadow_right"
+      },
+      {
+        "originX": 0,
+        "width": 1024,
+        "height": 615,
+        "originY": 127,
+        "image": "igloocommunity/list_base_bg.png",
+        "name": "list_base_bg"
+      },
+      {
+        "originX": 0,
+        "width": 1024,
+        "height": 768,
+        "originY": 0,
+        "image": "igloocommunity/blue_bg.png",
+        "name": "blue_bg"
+      }
+    ],
+    "labels": [
+      {
+        "font": "cpBurbankBgWdBold",
+        "originX": 245,
+        "width": 531.95,
+        "align": "center",
+        "height": 47.4,
+        "originY": 8.6,
+        "token": "igloocommunity.igloo_community.visit_title_text",
+        "size": 28,
+        "name": "visit_title_text",
+        "color": "#ffffff"
+      }
+    ],
+    "frames": [
+      {
+        "height": 619,
+        "originY": 129,
+        "originX": 0,
+        "width": 1024,
+        "name": "igloo_selector_list_frame"
+      }
+    ],
+    "buttons": [
+      {
+        "tAlignUp": "center",
+        "imageDown": "igloocommunity/igloo_friends_tab_btn_down.png",
+        "tSizeSelected": 18,
+        "tColorSelected": "#1088c0",
+        "tSizeDisabled": 18,
+        "tColorDisabled": "#005681",
+        "tSizeDown": 18,
+        "tColorDown": "#1e5380",
+        "imageUp": "igloocommunity/igloo_friends_tab_btn_up.png",
+        "tColorUp": "#1e5380",
+        "tFontSelected": "cpBurbankSmallBold",
+        "tSizeUp": 18,
+        "tFontDisabled": "cpBurbankSmallBold",
+        "tokenSelected": "igloocommunity.buttonsigloo_friends_tab_btn.igloo_friends_tab_btn_selected_text",
+        "tFontDown": "cpBurbankSmallBold",
+        "originX": 409,
+        "name": "igloo_friends_tab_btn",
+        "imageDisabled": "igloocommunity/igloo_friends_tab_btn_disabled.png",
+        "tokenDisabled": "igloocommunity.buttonsigloo_friends_tab_btn.igloo_friends_tab_btn_disabled_text",
+        "height": 67,
+        "originY": 62,
+        "tokenDown": "igloocommunity.buttonsigloo_friends_tab_btn.igloo_friends_tab_btn_down_text",
+        "tFontUp": "cpBurbankSmallBold",
+        "width": 206,
+        "tokenUp": "igloocommunity.buttonsigloo_friends_tab_btn.igloo_friends_tab_btn_up_text",
+        "tAlignSelected": "center",
+        "tAlignDisabled": "center",
+        "imageSelected": "igloocommunity/igloo_friends_tab_btn_selected.png",
+        "tAlignDown": "center"
+      },
+      {
+        "tAlignUp": "center",
+        "imageDown": "igloocommunity/igloo_popular_tab_btn_down.png",
+        "tSizeSelected": 18,
+        "tColorSelected": "#1088c0",
+        "tSizeDisabled": 18,
+        "tColorDisabled": "#0b5481",
+        "tSizeDown": 18,
+        "tColorDown": "#1e5380",
+        "imageUp": "igloocommunity/igloo_popular_tab_btn_up.png",
+        "tColorUp": "#1e5380",
+        "tFontSelected": "cpBurbankSmallBold",
+        "tSizeUp": 18,
+        "tFontDisabled": "cpBurbankSmallBold",
+        "tokenSelected": "igloocommunity.buttonsigloo_popular_tab_btn.igloo_popular_tab_btn_selected_text",
+        "tFontDown": "cpBurbankSmallBold",
+        "originX": 199,
+        "name": "igloo_popular_tab_btn",
+        "imageDisabled": "igloocommunity/igloo_popular_tab_btn_disabled.png",
+        "tokenDisabled": "igloocommunity.buttonsigloo_popular_tab_btn.igloo_popular_tab_btn_disabled_text",
+        "height": 67,
+        "originY": 62,
+        "tokenDown": "igloocommunity.buttonsigloo_popular_tab_btn.igloo_popular_tab_btn_down_text",
+        "tFontUp": "cpBurbankSmallBold",
+        "width": 206,
+        "tokenUp": "igloocommunity.buttonsigloo_popular_tab_btn.igloo_popular_tab_btn_up_text",
+        "tAlignSelected": "center",
+        "tAlignDisabled": "center",
+        "imageSelected": "igloocommunity/igloo_popular_tab_btn_selected.png",
+        "tAlignDown": "center"
+      },
+      {
+        "tAlignUp": "center",
+        "imageDown": "igloocommunity/igloo_everyone_tab_btn_down.png",
+        "tSizeSelected": 18,
+        "tColorSelected": "#4283c0",
+        "tSizeDisabled": 18,
+        "tColorDisabled": "#0b5481",
+        "tSizeDown": 18,
+        "tColorDown": "#1e5380",
+        "imageUp": "igloocommunity/igloo_everyone_tab_btn_up.png",
+        "tColorUp": "#1e5380",
+        "tFontSelected": "cpBurbankSmallBold",
+        "tSizeUp": 18,
+        "tFontDisabled": "cpBurbankSmallBold",
+        "tokenSelected": "igloocommunity.buttonsigloo_everyone_tab_btn.igloo_everyone_tab_btn_selected_text",
+        "tFontDown": "cpBurbankSmallBold",
+        "originX": 619,
+        "name": "igloo_everyone_tab_btn",
+        "imageDisabled": "igloocommunity/igloo_everyone_tab_btn_disabled.png",
+        "tokenDisabled": "igloocommunity.buttonsigloo_everyone_tab_btn.igloo_everyone_tab_btn_disabled_text",
+        "height": 67,
+        "originY": 62,
+        "tokenDown": "igloocommunity.buttonsigloo_everyone_tab_btn.igloo_everyone_tab_btn_down_text",
+        "tFontUp": "cpBurbankSmallBold",
+        "width": 206,
+        "tokenUp": "igloocommunity.buttonsigloo_everyone_tab_btn.igloo_everyone_tab_btn_up_text",
+        "tAlignSelected": "center",
+        "tAlignDisabled": "center",
+        "imageSelected": "igloocommunity/igloo_everyone_tab_btn_selected.png",
+        "tAlignDown": "center"
+      },
+      {
+        "originX": 965,
+        "width": 40,
+        "imageDisabled": "global/close_btn_disabled.png",
+        "imageDown": "global/close_btn_down.png",
+        "height": 40,
+        "originY": 18,
+        "name": "close_btn",
+        "imageUp": "global/close_btn_up.png"
+      }
+    ]
+  }
+}

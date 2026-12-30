@@ -1,0 +1,60 @@
+{
+	"namespace": "160210_partyinterface",
+	"project-id": "cpUI",
+	"source-path": "/parties/160210_february/",
+	"sourceHeight": 768,
+	"sourceWidth": 1024,
+	"layout": {
+		"buttons": [
+			{
+				"autoClose": true,
+				"height": 40,
+				"hint_floatRight": 1,
+				"hint_scaleComponent": 4,
+				"hint_xOffset": -10,
+				"hint_yOffset": 10,
+				"imageDisabled": "global/close_btn_disabled.png",
+				"imageDown": "global/close_btn_down.png",
+				"imageUp": "global/close_btn_up.png",
+				"name": "close_btn",
+				"originX": 970,
+				"originY": 16,
+				"width": 40
+			}
+		],
+		"images": [
+			{
+				"height": 782,
+				"image": "parties/160210_february/160210_partyinterface/questbg.png",
+				"name": "questbg",
+				"originX": -170,
+				"originY": 0,
+				"width": 1389
+			}
+		],
+		"labels": [
+			{
+				"align": "left",
+				"color": "#99ffff",
+				"font": "cpProximaNovaCndXBold",
+				"height": 40,
+				"name": "titleText",
+				"originX": 44,
+				"originY": 102,
+				"size": 28,
+				"token": "2016february.questui.header",
+				"width": 948
+			}
+		],
+		"scrollViews": [
+			{
+				"height": 522,
+				"name": "scrollView",
+				"originX": 38,
+				"originY": 154,
+				"width": 978
+			}
+		]
+	},
+	"name": "160210_partyinterface"
+}

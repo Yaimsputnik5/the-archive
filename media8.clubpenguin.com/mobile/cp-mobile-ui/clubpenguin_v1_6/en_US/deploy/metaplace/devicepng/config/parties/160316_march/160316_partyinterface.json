@@ -1,0 +1,116 @@
+{
+	"namespace": "160316_partyinterface",
+	"project-id": "cpUI",
+	"source-path": "/parties/160316_march/",
+	"sourceHeight": 768,
+	"sourceWidth": 1024,
+	"layout": {
+		"buttons": [
+			{
+				"autoClose": true,
+				"height": 40,
+				"hint_floatRight": 1,
+				"hint_scaleComponent": 4,
+				"hint_xOffset": -10,
+				"hint_yOffset": 10,
+				"imageDisabled": "global/close_btn_disabled.png",
+				"imageDown": "global/close_btn_down.png",
+				"imageUp": "global/close_btn_up.png",
+				"luaCommand": "",
+				"luaCommandArgs": "",
+				"name": "close_btn",
+				"originX": 958,
+				"originY": 28,
+				"width": 40
+			},
+			{
+				"autoClose": true,
+				"height": 62,
+				"imageDown": "parties/160316_march/160316_partyinterface/adoptbtn_down.png",
+				"imageUp": "parties/160316_march/160316_partyinterface/adoptbtn_up.png",
+				"luaCommand": "player_showPopup",
+				"luaCommandArgs": "parties/160316_march/puffle_adoption_prompt",
+				"name": "adoptBtn",
+				"originX": 278,
+				"originY": 612,
+				"width": 260
+			},
+			{
+				"autoClose": true,
+				"height": 62,
+				"imageDown": "parties/160316_march/160316_partyinterface/gotherebtn_down.png",
+				"imageUp": "parties/160316_march/160316_partyinterface/gotherebtn_up.png",
+				"luaCommand": "player_gotoRoom",
+				"luaCommandArgs": "town",
+				"name": "goThereBtn",
+				"originX": 570,
+				"originY": 612,
+				"width": 250
+			}
+		],
+		"images": [
+			{
+				"height": 537,
+				"image": "parties/160316_march/160316_partyinterface/phandpuffles.png",
+				"depthOrder": "front",
+				"name": "PHandpuffles",
+				"originX": -86,
+				"originY": 430,
+				"width": 340
+			},
+			{
+				"height": 223,
+				"image": "parties/160316_march/160316_partyinterface/pufflewhiterabbit.png",
+				"depthOrder": "front",
+				"name": "pufflewhiterabbit",
+				"originX": 848,
+				"originY": 552,
+				"width": 172
+			},
+			{
+				"height": 895,
+				"image": "parties/160316_march/160316_partyinterface/questbg.png",
+				"name": "questbg",
+				"originX": -291,
+				"originY": -44,
+				"width": 1604
+			}
+		],
+		"labels": [
+			{
+				"align": "center",
+				"color": "#885b1a",
+				"font": "cpProximaNovaBold",
+				"height": 44,
+				"name": "adoptBtnText",
+				"originX": 355.5,
+				"originY": 617.35,
+				"size": 28,
+				"token": "puffleadoption.adopt_btn.__common_librarybuttonslib_gold_btn.gold_btn_up_text",
+				"width": 164
+			},
+			{
+				"align": "center",
+				"color": "#ffffcc",
+				"font": "cpProximaNovaBold",
+				"height": 44,
+				"name": "gotoTownBtnText",
+				"originX": 580.7,
+				"originY": 617.95,
+				"size": 28,
+				"token": "65f97a68-844c-42fc-be55-bd0dcc98c28f",
+				"width": 230
+			}
+		],
+		"scrollViews": [
+			{
+				"height": 494,
+				"name": "scrollView",
+				"originX": 52,
+				"originY": 96,
+				"width": 920
+			}
+		]
+	},
+	"name": "160316_partyinterface"
+}
