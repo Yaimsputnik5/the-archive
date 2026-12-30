@@ -1,0 +1,241 @@
+{
+	"text" :
+	{
+		"goToButtonText" :  { 
+			"fontSize" : 9,
+			"translation": {
+				"de": "Zu DJ3K!",
+				"en": "Go to DJ3K!",
+				"es": "¡Ir a DJ3K!",
+				"fr": "Va à DJ3K !",
+				"pt": "Ir pro DJ3K!"			
+			}
+		},
+		"dialogDescription" : { 
+			"fontSize" : 12,
+			"translation": {
+				"de": "Nimm in DJ3K deine eigenen Musikmixes auf und speichere sie.",
+				"en": "Record and save your own music mixes in DJ3K.",
+				"es": "Graba y guarda tus temas en DJ3K.",
+				"fr": "Enregistre tes propres mix dans DJ3K.",
+				"pt": "Grave e salve sua própria música no DJ3K."		
+			}
+		},
+		"dialogButtonText" : { 
+			"fontSize" : 9,
+			"translation": {
+				"de": "Los geht's!",
+				"en": "Go There!",
+				"es": "¡Ir allí!",
+				"fr": "Vas-y !",
+				"pt": "Ir pra lá!"		
+			}
+		},
+		"savedMixesText" : { 
+			"fontSize" : 18,
+			"translation": {
+				"de": "Meine Mixes",
+				"en": "My Saved Mixes",
+				"es": "Mis temas mezclados",
+				"fr": "Mes Mix",
+				"pt": "Minhas Músicas"		
+			}
+		},
+		"musicListText" : { 
+			"fontSize" : 18,
+			"translation": {
+				"de": "Musikliste",
+				"en": "Music List",
+				"es": "Lista musical",
+				"fr": "Liste de Musiques",
+				"pt": "Lista de Músicas"		
+			}
+		}
+	},
+	"songs" : 	
+	[
+												{
+			"id" : 912,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Ferne Wolken	",
+				"en": "Distant Clouds",
+				"es": "Nubes distantes",
+				"fr": "Nuage Lointain",
+				"pt": "Nuvens Distantes",
+				"ru": "Далёкие облака"	
+			}
+		},	
+												{
+			"id" : 913,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Ferne Wolkenruhe	",
+				"en": "Distant Clouds Serenity",
+				"es": "Serenidad nubosa",
+				"fr": "Sérénité Nuageuse",
+				"pt": "Serenidade das Nuvens",
+				"ru": "Безмятежность"			
+			}
+		},
+												{
+			"id" : 914,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Der Rhythmus hat dich",
+				"en": "The Rhythm Takes Ye",
+				"es": "El ritmo te lleva",
+				"fr": "Emporté par le Rythme",
+				"pt": "Que o Ritmo Te Leve",
+				"ru": "Двигайся в ритме"		
+			}
+		},	
+												{
+			"id" : 915,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Burgchaos",
+				"en": "Castle Chaos",
+				"es": "Caos en el castillo",
+				"fr": "Chaos au Château",
+				"pt": "Caos no Castelo",
+				"ru": "Переполох в замке"		
+			}
+		},	
+												{
+			"id" : 596,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Volltreffer",
+				"en": "Bull's Eye",
+				"es": "Ojo de buey",
+				"fr": "En Plein Dans le Mille",
+				"pt": "Na Mira",
+				"ru": "Бычий глаз"		
+			}
+		},	
+												{
+			"id" : 595,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Wüstenstraßen",
+				"en": "Desert Roads",
+				"es": "Rutas desiertas",
+				"fr": "Routes Désertes",
+				"pt": "Ruas Desertas",
+				"ru": "Дороги пустыни"		
+			}
+		},	
+												{
+			"id" : 593,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "In den Orbit",
+				"en": "Into Orbit",
+				"es": "En órbita",
+				"fr": "En Orbite",
+				"pt": "Em Órbita",
+				"ru": "На орбиту"		
+			}
+		},	
+												{
+			"id" : 594,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Marsianer im Anflug",
+				"en": "Martian Landing",
+				"es": "Aterrizaje marciano",
+				"fr": "Atterissage sur Mars",
+				"pt": "Pouso Marciano",
+				"ru": "Приземление на Марс"		
+			}
+		},	
+												{
+			"id" : 275,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Watschelwelle",
+				"en": "Waddle Wave",
+				"es": "Pingüineando la ola",
+				"fr": "Salut de la Banquise",
+				"pt": "Onda para Pinguinar",
+				"ru": "Шлёп-волна"		
+			}
+		},	
+												{
+			"id" : 916,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Anchors Aweigh",
+				"en": "Anchors Aweigh",
+				"es": "Anchors Aweigh",
+				"fr": "Anchors Aweigh",
+				"pt": "Anchors Aweigh",
+				"ru": "Поднять якоря"		
+			}
+		},	
+												{
+			"id" : 32,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Die große Gerechtigkeit",
+				"en": "For Great Justice",
+				"es": "El justiciero",
+				"fr": "Hymne des Justiciers",
+				"pt": "Confronto Final",
+				"ru": "За справедливость!"		
+			}
+		},	
+												{
+			"id" : 351,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Herbert Style",
+				"en": "Herbert Style",
+				"es": "Herbert Style",
+				"fr": "Herbert Style",
+				"pt": "Herbert Style",
+				"ru": "Стиль Герберта"		
+			}
+		},	
+												{
+			"id" : 905,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Untergrund-Abenteuer",
+				"en": "Underground Adventure",
+				"es": "Aventura subterránea",
+				"fr": "Aventure Souterraine",
+				"pt": "Aventura Subterrânea",
+				"ru": "Авантюра под землёй"			
+			}
+		},	
+												{
+			"id" : 902,
+			"enabled": true,
+			"fontSize" : 12,
+			"translation": {
+				"de": "Arendelle",
+				"en": "Arendelle",
+				"es": "Arendelle",
+				"fr": "Arendelle",
+				"pt": "Arendelle",
+				"ru": "Эренделл"	
+			}
+		}
+
+	]
+}
