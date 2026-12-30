@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   height="55.999905"
+   width="56.021317"
+   version="1.1"
+   id="svg91"
+   sodipodi:docname="1.svg"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)">
+  <metadata
+     id="metadata95">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="640"
+     inkscape:window-height="480"
+     id="namedview93"
+     showgrid="false"
+     inkscape:zoom="3.7148465"
+     inkscape:cx="17.774961"
+     inkscape:cy="27.174944"
+     inkscape:window-x="474"
+     inkscape:window-y="100"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg91" />
+  <g
+     transform="translate(27.999962,27.999959)"
+     id="g8">
+    <use
+       height="56"
+       transform="translate(-28,-28)"
+       width="56"
+       xlink:href="#shape0"
+       id="use2"
+       x="0"
+       y="0" />
+    <use
+       height="18.35"
+       transform="translate(-13,-7.3)"
+       width="27.35"
+       xlink:href="#shape1"
+       id="use4"
+       x="0"
+       y="0" />
+    <use
+       height="12.35"
+       transform="matrix(0.976,-0.2109,0.6069,1.4798,-20.4746,-17.6969)"
+       width="30.4"
+       xlink:href="#text0"
+       id="use6"
+       x="0"
+       y="0" />
+  </g>
+  <defs
+     id="defs89">
+    <g
+       id="shape0"
+       transform="translate(3,3)">
+      <path
+         d="M 0,6.95 32.4,0 50,34.2 49.4,34.35 49.9,36.4 49.7,41.15 14.75,50 1.4,16.4 Z"
+         id="path10"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#ffffff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="M 50,34.2 49.4,34.35 15.05,42.8 0,6.95 32.4,0 50,34.2 M 4.25,8.55 16.45,38.9 45.5,31.7 30.95,2.8 4.25,8.55"
+         id="path12"
+         inkscape:connector-curvature="0"
+         style="fill:#855eaf;fill-rule:evenodd;stroke:none" />
+      <path
+         d="m 15.05,42.8 34.35,-8.45 0.5,2.05 -0.1,2.25 -0.1,2.5 -34.95,8.85 0.3,-7.2 m 1.4,1.35 33.45,-7.75 -33.45,7.75 m 0.3,2.55 33.05,-8.05 -33.05,8.05"
+         id="path14"
+         inkscape:connector-curvature="0"
+         style="fill:#ffffff;fill-rule:evenodd;stroke:none" />
+      <path
+         d="M 4.25,8.55 30.95,2.8 45.5,31.7 16.45,38.9 4.25,8.55"
+         id="path16"
+         inkscape:connector-curvature="0"
+         style="fill:#ad86d7;fill-rule:evenodd;stroke:none" />
+      <path
+         d="M 0,6.95 15.05,42.8 14.75,50 1.4,16.4 0,6.95"
+         id="path18"
+         inkscape:connector-curvature="0"
+         style="fill:#5d3687;fill-rule:evenodd;stroke:none" />
+      <path
+         d="M 50,34.2 32.4,0 0,6.95 M 49.9,36.4 50,34.2 m -0.1,2.2 -0.1,2.25 -0.1,2.5 L 14.75,50 1.4,16.4 0,6.95"
+         id="path20"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="M 49.8,38.65 16.75,46.7 M 49.9,36.4 16.45,44.15"
+         id="path22"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#666666;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+    <g
+       id="shape1"
+       transform="translate(0.5,0.5)">
+      <path
+         d="M 8.85,17.35 Q 8.6,11.6 9.45,8.2 L 9.55,7.75 Q 10.6,2.7 13.65,2.2 15.75,1.8 18.1,3.35 l 1.7,-0.4 q 1.35,0 2.35,0.5 L 22.2,4 q 0,0.85 -1.7,1.35 l 0.05,0.05 0.9,0.95 q 1.1,0.3 1.3,1.05 l 0.05,0.55 3.55,5.25 m -11.7,3.2 q 1.15,-2.55 1.65,-6 -0.8,-0.35 -1,-1 -0.15,-0.55 0.3,-1.15 L 16,7.7 q 0.95,-0.85 2.5,-1.25 l 2,-0.25 0.75,0.1 0.2,0.05 M 20.5,5.35 19.35,4.3 18.1,3.35 Q 16.85,3.85 15.3,5 12.35,7.25 9.55,7.75 M 20.5,0.9 24.85,0 M 0,6.05 4.35,5.15 M 0.9,8.45 5.25,7.55 m -3.45,3.3 4.35,-0.9 m 10.15,0.45 0.45,0.1 2.8,-0.1 0.2,-0.05 Q 21.15,9.9 22,9.1 l 0.8,-1.15 m 1,5.9 q -2.55,-1.25 -4.05,-3.5"
+         id="path25"
+         inkscape:connector-curvature="0"
+         style="fill:none;stroke:#362453;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+    <g
+       id="text0"
+       transform="translate(5.6,-0.15)">
+      <g
+         transform="translate(-5.9)"
+         id="g42">
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,0,5)"
+           width="30.4"
+           xlink:href="#font_Arial_S0"
+           id="use28"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,3.8,5)"
+           width="30.4"
+           xlink:href="#font_Arial_n0"
+           id="use30"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,7.3,5)"
+           width="30.4"
+           xlink:href="#font_Arial_o0"
+           id="use32"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,10.8,5)"
+           width="30.4"
+           xlink:href="#font_Arial_w0"
+           id="use34"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,16.9,5)"
+           width="30.4"
+           xlink:href="#font_Arial_a0"
+           id="use36"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,20.05,5)"
+           width="30.4"
+           xlink:href="#font_Arial_n0"
+           id="use38"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,23.55,5)"
+           width="30.4"
+           xlink:href="#font_Arial_d0"
+           id="use40"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+      </g>
+      <g
+         transform="translate(-5.9)"
+         id="g56">
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,5,10)"
+           width="30.4"
+           xlink:href="#font_Arial_S0"
+           id="use44"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,8.8,10)"
+           width="30.4"
+           xlink:href="#font_Arial_p0"
+           id="use46"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,12.3,10)"
+           width="30.4"
+           xlink:href="#font_Arial_o0"
+           id="use48"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,15.8,10)"
+           width="30.4"
+           xlink:href="#font_Arial_r0"
+           id="use50"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,18,10)"
+           width="30.4"
+           xlink:href="#font_Arial_t0"
+           id="use52"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+        <use
+           height="12.35"
+           transform="matrix(0.0056,0,0,0.0056,19.9,10)"
+           width="30.4"
+           xlink:href="#font_Arial_s0"
+           id="use54"
+           style="fill:#362453"
+           x="0"
+           y="0" />
+      </g>
+    </g>
+    <g
+       id="font_Arial_S0">
+      <path
+         d="m 37,-238.5 q 14.5,123 89,187.5 74.5,64 213.5,64 95.5,0 159.5,-26.5 64,-27 99,-82 35,-55 35,-118 0,-69.5 -29,-116.5 -29.5,-47.5 -81,-74.5 -52,-27.5 -160,-53 -108,-25.5 -136,-49 -22,-18.5 -22,-44.5 0,-28.5 23.5,-45.5 36.5,-26.5 101,-26.5 62.5,0 94,25 31,24.5 40.5,81 l 148,-6.5 q -3.5,-101 -73,-161.5 -70,-60.5 -208,-60.5 -84.5,0 -144,25.5 -60,25.5 -91.5,74.5 -32,48.5 -32,104.5 0,87 67.5,147.5 48,43 167,72.5 92.5,23 118.5,32 38,13.5 53.5,32 15,18 15,44 0,40.5 -36,71 -36.5,30 -108,30 -67.5,0 -107,-34 -40,-34 -53,-106.5 l -144,14"
+         id="path59"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_n0">
+      <path
+         d="m 556.5,0 v -330 q 0,-61.5 -7.5,-94.5 -8,-33 -27.5,-59 -20,-26 -58.5,-42.5 -38.5,-17 -85,-17 -105.5,0 -175,90 v -78 H 72.5 V 0 H 213 v -240.5 q 0,-89 11,-122 10.5,-33 39.5,-53 29,-20 65.5,-20 28.5,0 49,14 20,14 29,39.5 9,25 9,111 V 0 h 140.5"
+         id="path62"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_o0">
+      <path
+         d="m 185,-265.5 q 0,-79 37.5,-121 37.5,-42 92.5,-42 55,0 92.5,42 37,42 37,120 0,80 -37,122 -37.5,42 -92.5,42 -55,0 -92.5,-42 -37.5,-42 -37.5,-121 M 41,-273 q 0,91.5 34.5,155.5 34.5,63.5 101,96.5 66,33 139,33 118,0 196,-79 77.5,-79.5 77.5,-200 0,-119.5 -77,-197.5 -77,-78.5 -197.5,-78.5 -78,0 -141,34.5 -63.5,34.5 -98,100 Q 41,-343 41,-273"
+         id="path65"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_w0">
+      <path
+         d="M 172.5,0 H 309 L 399,-341.5 490.5,0 h 135 L 796,-531 H 657.5 L 556,-183 467.5,-531 H 332 L 240.5,-183 141,-531 H 4.5 l 168,531"
+         id="path68"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_a0">
+      <path
+         d="m 366.5,-255 v 28 q 0,50.5 -5.5,68.5 -8,27.5 -33.5,46.5 -34.5,25 -72.5,25 -34,0 -56,-21.5 -22,-21.5 -22,-51 0,-30 27.5,-49.5 18,-12 76.5,-24.5 58.5,-12.5 85.5,-21.5 m -188,-114 q 13,-37 34,-51.5 21,-15 58.5,-15 55.5,0 75.5,17.5 20,17 20,57.5 v 14 q -38,16 -136.5,34.5 -73,14 -111.5,33 -39,18.5 -60.5,54 -21.5,35 -21.5,80 0,68 47.5,112.5 47,44.5 129,44.5 46.5,0 87.5,-17.5 41,-17.5 77,-52.5 1.5,4 5,16.5 8,27.5 13.5,41.5 h 139 q -18.5,-38 -25,-71 -7,-33.5 -7,-103.5 l 1.5,-164 q 0,-91.5 -18.5,-125.5 -19,-34.5 -65,-56.5 -46,-22.5 -140,-22.5 -103.5,0 -156,37 -52.5,37 -74,114 l 127.5,23"
+         id="path71"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_d0">
+      <path
+         d="m 185.5,-277 q 0,-79 34,-118.5 33.5,-40 83.5,-40 51.5,0 84.5,40.5 33,40 33,131.5 0,82 -34,123.5 -34,41 -82.5,41 -61,0 -95,-55 -23.5,-38 -23.5,-123 M 560.5,0 V -733 H 420 v 264 q -65,-74 -154,-74 -97,0 -160.5,70.5 -63.5,70 -63.5,205 0,132 65.5,206 65,73.5 156.5,73.5 45,0 89.5,-22 44,-22.5 76.5,-68 V 0 h 130.5"
+         id="path74"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_p0">
+      <path
+         d="m 208.5,-274.5 q 0,-78 34,-117.5 34,-40 85.5,-40 49.5,0 83,40.5 33.5,40.5 33.5,124 0,89.5 -32.5,129 -32.5,39 -81.5,39 -51,0 -86.5,-42.5 -35.5,-43 -35.5,-132.5 M 69.5,-531 V 202 H 210 V -65.5 q 39.5,42.5 75.5,60 Q 321,12 365,12 q 92.5,0 157.5,-73.5 65,-74 65,-207 0,-129.5 -64.5,-202 -64.5,-72.5 -157,-72.5 -53,0 -96.5,25 -43.5,25 -69,65 v -78 h -131"
+         id="path77"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_r0">
+      <path
+         d="m 208,0 v -164 q 0,-135.5 12,-178 11.5,-42.5 32,-58.5 20.5,-16.5 50,-16.5 30.5,0 66,23 l 43.5,-122.5 Q 367,-543 319,-543 q -34,0 -60.5,17 -27,17 -60.5,70.5 V -531 H 67.5 V 0 H 208"
+         id="path80"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_t0">
+      <path
+         d="m 317,-531 h -96 v -187.5 l -141,82 V -531 H 15.5 v 112 H 80 v 231.5 q 0,74.5 4.5,99 5.5,34.5 20,55 14,20 44.5,33 30.5,12.5 68.5,12.5 62,0 111,-21 l -12,-109 q -37,13.5 -56.5,13.5 -14,0 -23.5,-7 -10,-7 -12.5,-17.5 -3,-11 -3,-76 v -214 h 96 v -112"
+         id="path83"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+    <g
+       id="font_Arial_s0">
+      <path
+         d="M 24,-151.5 Q 43.5,-76 107,-32 170,12 278.5,12 398,12 459,-40.5 520,-93 520,-166 520,-233 476,-270.5 431.5,-307.5 319.5,-333 207,-358.5 188,-372.5 174,-383 174,-398 q 0,-17.5 16,-28.5 24,-15.5 79.5,-15.5 44,0 68,16.5 23.5,16.5 32,47.5 L 502,-402.5 q -20,-69.5 -73,-105 -53,-35.5 -162,-35.5 -114.5,0 -169,47 -54.5,47 -54.5,116 0,76.5 63,119.5 45.5,31 215.5,68.5 36.5,8.5 47,18.5 10,10.5 10,26.5 0,23.5 -18.5,37.5 -27.5,20 -82,20 -49.5,0 -77,-21 Q 174,-132 165,-173 l -141,21.5"
+         id="path86"
+         inkscape:connector-curvature="0"
+         style="fill-rule:evenodd;stroke:none" />
+    </g>
+  </defs>
+</svg>
