@@ -1,0 +1,613 @@
+{
+  "dynamic" : {
+    "images" : [ {
+      "name" : "igloo_icon",
+      "originX" : 89,
+      "originY" : 35,
+      "width" : 47,
+      "height" : 49,
+      "image" : "catalog/igloo/igloo_icon.png"
+    } ]
+  },
+  "layout" : {
+    "labels" : [ {
+      "color" : "#6a4e27",
+      "originX" : 133,
+      "originY" : 43,
+      "width" : 273.8,
+      "size" : "20",
+      "name" : "igloo_text",
+      "token" : "igloo.catalog_header.igloo_text",
+      "align" : "center",
+      "height" : 29.85,
+      "font" : "cpBurbankSmallBold"
+    } ],
+    "frames" : [ {
+      "name" : "igloo",
+      "originX" : 15,
+      "originY" : 81,
+      "width" : 993,
+      "height" : 618,
+      "configurator_id" : 0
+    } ]
+  },
+  "sourceWidth" : 1024,
+  "sourceHeight" : 768,
+  "configurator" : [ {
+    "is_member" : "true",
+    "prompt" : "CP Airliner",
+    "category" : "igloo",
+    "id" : "70",
+    "label" : "CP Airliner",
+    "cost" : "1200"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Wildlife Den",
+    "category" : "igloo",
+    "id" : "50",
+    "label" : "Wildlife Den",
+    "cost" : "900"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Grey Ice Castle",
+    "category" : "igloo",
+    "id" : "33",
+    "label" : "Grey Ice Castle",
+    "cost" : "2400"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Cave Igloo",
+    "category" : "igloo",
+    "id" : "31",
+    "label" : "Cave Igloo",
+    "cost" : "1500"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Deluxe Snow Igloo",
+    "category" : "igloo",
+    "id" : "9",
+    "label" : "Deluxe Snow Igloo",
+    "cost" : "3000"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Snowy Backyard Igloo",
+    "category" : "igloo",
+    "id" : "30",
+    "label" : "Snowy Backyard Igloo",
+    "cost" : "3000"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Mountain",
+    "category" : "igloo_location",
+    "id" : "4",
+    "label" : "Mountain",
+    "cost" : "2800"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Beach",
+    "category" : "igloo_location",
+    "id" : "2",
+    "label" : "Beach",
+    "cost" : "2800"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Forest",
+    "category" : "igloo_location",
+    "id" : "3",
+    "label" : "Forest",
+    "cost" : "2700"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Stage Igloo",
+    "category" : "igloo",
+    "id" : "98",
+    "label" : "Stage Igloo",
+    "cost" : "1500"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Backyard Igloo",
+    "category" : "igloo",
+    "id" : "21",
+    "label" : "Backyard Igloo",
+    "cost" : "4200"
+  }, {
+    "is_member" : "true",
+    "prompt" : "Secret Deluxe Stone Igloo",
+    "category" : "igloo",
+    "id" : "8",
+    "label" : "Secret Deluxe Stone Igloo",
+    "cost" : "5000"
+  } ],
+  "components" : [ {
+    "name" : "igloo_fc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/695f4c3e-d3e9-4e5f-ad8d-8bb6f93b020b_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page01",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Wildlife Den",
+        "originX" : 290,
+        "originY" : 405,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 50,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/0c89c604-6898-4c4f-8ea5-a803be510247_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page02",
+    "layout" : {
+      "frames" : [ {
+        "name" : "CP Airliner",
+        "originX" : 278,
+        "originY" : 403,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 70,
+        "configurator_category" : "igloo"
+      }, {
+        "name" : "Wildlife Den",
+        "originX" : -207,
+        "originY" : 405,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 50,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/0c89c604-6898-4c4f-8ea5-a803be510247_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page03",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Grey Ice Castle",
+        "originX" : 295,
+        "originY" : 410,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 33,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/84acb03d-bf1b-4501-a07a-cd3afb03c0de_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page04",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Grey Ice Castle",
+        "originX" : -202,
+        "originY" : 410,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 33,
+        "configurator_category" : "igloo"
+      }, {
+        "name" : "Cave Igloo",
+        "originX" : 296,
+        "originY" : 410,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 31,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/84acb03d-bf1b-4501-a07a-cd3afb03c0de_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page05",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Snowy Backyard Igloo",
+        "originX" : 86,
+        "originY" : 394,
+        "width" : 352,
+        "height" : 162,
+        "configurator_id" : 30,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/a4ca220f-9fe1-4527-88e9-7fc52c69d7f9_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page06",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Deluxe Snow Igloo",
+        "originX" : 78,
+        "originY" : 388,
+        "width" : 343,
+        "height" : 160,
+        "configurator_id" : 9,
+        "configurator_category" : "igloo"
+      }, {
+        "name" : "Snowy Backyard Igloo",
+        "originX" : -411,
+        "originY" : 394,
+        "width" : 352,
+        "height" : 162,
+        "configurator_id" : 30,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/a4ca220f-9fe1-4527-88e9-7fc52c69d7f9_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page07",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Mountain",
+        "originX" : 107,
+        "originY" : 246,
+        "width" : 195,
+        "height" : 257,
+        "configurator_id" : 4,
+        "configurator_category" : "igloo_location"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/2ac43702-2eef-469f-9eca-cdb4253d5593_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page08",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Mountain",
+        "originX" : -390,
+        "originY" : 246,
+        "width" : 195,
+        "height" : 257,
+        "configurator_id" : 4,
+        "configurator_category" : "igloo_location"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/2ac43702-2eef-469f-9eca-cdb4253d5593_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page09",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Beach",
+        "originX" : 122,
+        "originY" : 256,
+        "width" : 197,
+        "height" : 242,
+        "configurator_id" : 2,
+        "configurator_category" : "igloo_location"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/1e7aced6-ecb6-4cf2-958e-48286b1a83b1_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page10",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Beach",
+        "originX" : -375,
+        "originY" : 256,
+        "width" : 197,
+        "height" : 242,
+        "configurator_id" : 2,
+        "configurator_category" : "igloo_location"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/1e7aced6-ecb6-4cf2-958e-48286b1a83b1_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page11",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Forest",
+        "originX" : 115,
+        "originY" : 260,
+        "width" : 205,
+        "height" : 242,
+        "configurator_id" : 3,
+        "configurator_category" : "igloo_location"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/22c6d3f4-e900-409a-831e-738e31caee10_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page12",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Forest",
+        "originX" : -382,
+        "originY" : 260,
+        "width" : 205,
+        "height" : 242,
+        "configurator_id" : 3,
+        "configurator_category" : "igloo_location"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/22c6d3f4-e900-409a-831e-738e31caee10_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page13",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/e078a9e3-9b03-47d8-94df-8d8c164f0a5f_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page14",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Stage Igloo",
+        "originX" : 278,
+        "originY" : 403,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 98,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/e078a9e3-9b03-47d8-94df-8d8c164f0a5f_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page15",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Backyard Igloo",
+        "originX" : 295,
+        "originY" : 385,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 21,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/a64c91be-099b-4643-925a-765658568a7e_left_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_page16",
+    "layout" : {
+      "frames" : [ {
+        "name" : "Backyard Igloo",
+        "originX" : -202,
+        "originY" : 385,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 21,
+        "configurator_category" : "igloo"
+      }, {
+        "name" : "Secret Deluxe Stone Igloo",
+        "originX" : 296,
+        "originY" : 385,
+        "width" : 118,
+        "height" : 140,
+        "configurator_id" : 8,
+        "configurator_category" : "igloo"
+      } ],
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/a64c91be-099b-4643-925a-765658568a7e_right_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  }, {
+    "name" : "igloo_bc",
+    "layout" : {
+      "images" : [ {
+        "name" : "page_background",
+        "originX" : 15,
+        "originY" : 80,
+        "width" : 497,
+        "height" : 618,
+        "image" : "catalog/igloo/79eebfb1-127e-4fc3-a91a-ba5bc59d2b82_bg_617.png"
+      } ]
+    },
+    "originX" : 15,
+    "originY" : 81,
+    "sourceWidth" : 497,
+    "sourceHeight" : 617,
+    "width" : 497,
+    "height" : 617
+  } ]
+}
